@@ -361,6 +361,15 @@ html.intro-on .intro{display:block;animation:introFail 0s linear 7s forwards}
 html.intro-on,html.intro-on body{overflow:hidden}
 @keyframes introFail{to{opacity:0;visibility:hidden;pointer-events:none}}
 
+/* Scroll cue on the intro */
+.intro .scroll-cue{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 26px);z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;opacity:0;animation:scrollCueIn .8s ease-out 2s forwards}
+.intro .scroll-cue span{font-size:11px;font-weight:700;letter-spacing:.34em;text-indent:.34em;color:#D8DCE2}
+.intro .scroll-cue i{width:14px;height:14px;border-right:2px solid #F2A34C;border-bottom:2px solid #F2A34C;transform:rotate(45deg);animation:scrollCueBounce 1.4s ease-in-out infinite}
+@keyframes scrollCueIn{to{opacity:1}}
+@keyframes scrollCueBounce{0%,100%{transform:rotate(45deg) translate(0,0);opacity:.55}50%{transform:rotate(45deg) translate(4px,4px);opacity:1}}
+@media (prefers-reduced-motion:reduce){.intro .scroll-cue,.intro .scroll-cue i{animation:none;opacity:1}}
+
+@media (max-width:560px){.subnav nav{flex-wrap:wrap;justify-content:flex-end;gap:8px 16px}}
 @media (max-width:400px){nav{gap:12px;font-size:12px}.subnav .wrap{padding:14px 16px}}
 @media (max-width:340px){nav{flex-wrap:wrap;justify-content:center;gap:6px 12px}}
 
@@ -406,6 +415,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
   <div class="stage"><div class="shake"><div class="zoom"><img class="L bg" data-src="/img/intro-bg.webp" alt="" style="left:0;top:0;width:941px;height:1672px"><img class="L pL" data-src="/img/intro-arcL.webp" alt="" style="left:190px;top:494px;width:361px;height:341px"><img class="L pR" data-src="/img/intro-arcR.webp" alt="" style="left:404px;top:587px;width:324px;height:329px"><img class="L pF" data-src="/img/intro-flame.webp" alt="" style="left:366px;top:538px;width:225px;height:310px"><img class="L tx" data-src="/img/intro-text.webp" alt="" style="left:126px;top:891px;width:699px;height:147px"><img class="L ln" data-src="/img/intro-line.webp" alt="" style="left:158px;top:1022px;width:587px;height:58px"><img class="L fin" data-src="/img/intro-final.webp" alt="" style="left:0;top:0;width:941px;height:1672px"><i class="fx flash"></i><i class="fx ring"></i><i class="fx bar"></i><i class="fx glwrap"></i></div></div></div>
   <i class="gf gf1"></i><i class="gf gf2" style="--p:.35"></i><i class="gf ga"></i>
   <canvas class="sp"></canvas>
+  <div class="scroll-cue" aria-hidden="true"><span>スクロール</span><i></i></div>
   <button class="skip" type="button">スキップ ›</button>
 </div>
 
@@ -421,6 +431,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
       <a href="/articles">記事一覧</a>
       <a href="/salon">&amp;NUTRITION CLUB</a>
       <a href="/staff">運営者プロフィール</a>
+      <a href="/contact">お問い合わせ</a>
     </nav>
   </div>
 </div>
@@ -592,6 +603,8 @@ html.intro-on,html.intro-on body{overflow:hidden}
  var root=document.documentElement;
  function finish(){root.classList.remove('intro-on');ov.style.display='none';ov.classList.remove('go');cancelAnimationFrame(raf);P=[]}
  ov.addEventListener('click',function(){end(true)});
+ ov.addEventListener('wheel',function(){end(true)},{passive:true});
+ ov.addEventListener('touchmove',function(){end(true)},{passive:true});
  window.addEventListener('resize',function(){if(!done)fit()});
  if(!root.classList.contains('intro-on')){ov.parentNode.removeChild(ov);return;}
  var ONCE=true;
