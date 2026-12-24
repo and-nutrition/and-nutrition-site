@@ -294,6 +294,8 @@ a:focus-visible{outline:2px solid var(--apricot,#F2A34C);outline-offset:3px}
 .tcard .d{display:block;font-size:13px;color:var(--ink-soft);line-height:1.6;margin-top:2px}
 .tcard i{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--apricot,#F2A34C)}
 .tcard:active{transform:scale(.985)}
+.topic-top .tcard{margin-bottom:12px}
+.topic-top .tcard:last-child{margin-bottom:0}
 .byline{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--ink-soft,var(--soft,#888));margin:14px 0 4px;line-height:1.7}
 .byline a{color:var(--apricot,var(--acc,#F2A34C));text-decoration:none;font-weight:700}
 .related{margin:48px auto 8px}
@@ -441,8 +443,14 @@ html.intro-on,html.intro-on body{overflow:hidden}
 <section id="topics" class="topic-top">
   <div class="wrap">
     <div class="tlabel"><span>TOPICS</span><a href="/topics">過去のトピックス &rarr;</a></div>
-    <a class="tcard" href="/protein-20g"><img src="/img/protein-20g.webp" alt="鶏むね肉、鮭、卵、豆腐、枝豆、ヨーグルトなど、たんぱく質を多く含む食品" loading="lazy" style="display:block;width:calc(100% + 26px);height:auto;border-radius:8px;margin-bottom:12px">
-<div class="meta"><time datetime="2026-11-25">2026.11.25</time><span class="tg">新着記事</span></div><b>「たんぱく質は1食20gまで」はもう古い？近年の研究で見直された1食の「上限」</b><span class="d">「20g以上は無駄になる」は本当？消化吸収と筋たんぱく質合成（MPS）の違いから、1食の考え方と毎日の摂り方を解説。</span><i>&rarr;</i></a>
+    <a class="tcard" href="/sleep-goods"><img src="/img/sleep-goods.webp" alt="暖かい灯りの寝室。ベッドと枕、ベッドサイドの温かいお茶" loading="lazy" style="display:block;width:calc(100% + 26px);height:auto;border-radius:8px;margin-bottom:12px">
+<div class="meta"><time datetime="2026-12-22">2026.12.22</time><span class="tg">睡眠と食事</span></div><b>睡眠グッズの選び方｜食欲を整える土台は、寝る前の環境づくりから</b><span class="d">睡眠不足は食欲を強めやすくします。アイマスク・耳栓・枕の選び方と、夕食から寝る前までの食卓の整え方を管理栄養士が整理します。【広告を含みます】</span><i>&rarr;</i></a>
+    <a class="tcard" href="/meal-delivery"><img src="/img/meal-delivery.webp" alt="宅食の弁当と、ミールキットの野菜や卵が並ぶ食卓" loading="lazy" style="display:block;width:calc(100% + 26px);height:auto;border-radius:8px;margin-bottom:12px">
+<div class="meta"><time datetime="2026-12-21">2026.12.21</time><span class="tg">食事のコツ</span></div><b>忙しい人の宅食・ミールキット活用術｜栄養バランスを崩さない選び方</b><span class="d">宅食（冷凍弁当）とミールキットの違い、目的別の選び方、エネルギー・たんぱく質・塩分の見方、コンビニや自炊との使い分けを管理栄養士が整理します。【広告を含みます】</span><i>&rarr;</i></a>
+    <a class="tcard" href="/body-composition-scale"><img src="/img/body-composition-scale.webp" alt="体組成計に乗る足と、記録グラフを表示したスマートフォン" loading="lazy" style="display:block;width:calc(100% + 26px);height:auto;border-radius:8px;margin-bottom:12px">
+<div class="meta"><time datetime="2026-12-21">2026.12.21</time><span class="tg">ダイエット・体づくり</span></div><b>体組成計の選び方｜体重だけでは分からない変化を、無理なく記録する</b><span class="d">体組成計は絶対値ではなく変化の傾向を見る道具。自動記録・測れる項目・家族共有・置き場所の4つの基準と、正しい測り方を管理栄養士が解説します。【広告を含みます】</span><i>&rarr;</i></a>
+    <a class="tcard" href="/protein-choice"><img src="/img/protein-choice.webp" alt="プロテインパウダーの容器とシェイカー、牛乳、大豆" loading="lazy" style="display:block;width:calc(100% + 26px);height:auto;border-radius:8px;margin-bottom:12px">
+<div class="meta"><time datetime="2026-12-20">2026.12.20</time><span class="tg">運動と栄養</span></div><b>プロテインの選び方｜ホエイ・ソイ・カゼインの違いと目的別の買い方</b><span class="d">ホエイ・ソイ・カゼインの特徴、目的別の選び方、成分表示の見方、1食あたりの価格の考え方を管理栄養士が解説します。【広告を含みます】</span><i>&rarr;</i></a>
   </div>
 </section>
 <!--/TOPICS-->
@@ -516,7 +524,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
 <footer>
   <div class="wrap">
     <div class="brand" style="font-size:15px;">&NUTRITION</div>
-    <nav class="flinks" aria-label="サイト情報"><a href="/about">運営者情報</a><a href="/contact">お問い合わせ</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer">note</a><a href="https://x.com/andnutrition88" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/andnutrition88/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://ameblo.jp/ray-smith/" target="_blank" rel="noopener noreferrer">アメブロ</a></nav>
+    <nav class="flinks" aria-label="サイト情報"><a href="/about">運営者情報</a><a href="/contact">お問い合わせ</a><a href="/privacy">プライバシーポリシー</a><a href="/disclaimer">免責事項</a><a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer">note</a><a href="https://x.com/andnutrition88" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/andnutrition88/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://ameblo.jp/ray-smith/" target="_blank" rel="noopener noreferrer">アメブロ</a><a href="https://lin.ee/Zu3Xf3E" target="_blank" rel="noopener noreferrer">LINE</a></nav>
     <div class="small">&copy; 2026 &NUTRITION. All rights reserved.</div>
   </div>
 </footer>
