@@ -55,7 +55,28 @@ th{background:#FFEFD6;color:var(--ink)}
 .sitefoot{border-top:1px solid var(--line);margin-top:40px;padding:20px 0 40px}
 .sitefoot .wrap{padding-top:0}
 .sitefoot .small{font-size:12px;color:var(--ink-soft,var(--soft,#888))}
-</style></head><body>
+</style><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MJCNLQY7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z8MJCNLQY7');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href]');
+    if(!a) return;
+    var href = a.href || '';
+    var label = (a.textContent || '').trim().slice(0, 80);
+    if(href.indexOf('amazon.co.jp') !== -1 || href.indexOf('a8.net') !== -1){
+      gtag('event', 'affiliate_click', {link_url: href, link_text: label});
+    } else if(href.indexOf('note.com') !== -1){
+      gtag('event', 'note_click', {link_url: href, link_text: label});
+    } else if(href.indexOf('ofuse.me') !== -1){
+      gtag('event', 'ofuse_click', {link_url: href, link_text: label});
+    }
+  });
+</script>
+</head><body>
 <div class="top"><div class="wrap"><a href="/">&larr; &amp;NUTRITION トップへ</a></div></div>
 <main class="wrap">
 <div class="tag">小児 ／ 肥満</div>
