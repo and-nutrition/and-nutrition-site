@@ -412,6 +412,14 @@ html.intro-on,html.intro-on body{overflow:hidden}
     z-index: 10000;
   }
    
+
+.cm-top{padding:28px 0 8px;border-bottom:none}
+.cm-top .tlabel{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;margin-bottom:12px}
+.cm-top .tlabel span{font-weight:700;letter-spacing:.14em;color:var(--apricot,#F2A34C)}
+.cm-wrap{position:relative;max-width:400px;margin:0 auto}
+.cm-wrap video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;object-fit:cover}
+.cm-sound{position:absolute;right:12px;bottom:12px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.62);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit}
+.cm-cap{text-align:center;color:var(--ink-soft);font-size:13px;margin:12px 0 0}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MJCNLQY7"></script>
@@ -460,6 +468,24 @@ html.intro-on,html.intro-on body{overflow:hidden}
     </nav>
   </div>
 </div>
+<!--CM-->
+<section id="cm" class="cm-top">
+  <div class="wrap">
+    <div class="tlabel"><span>&amp;NUTRITION CM</span></div>
+    <div class="cm-wrap">
+      <video id="cm-video" src="/video/and-nutrition-cm.mp4" poster="/img/and-nutrition-cm-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="&amp;NUTRITION ブランドCM"></video>
+      <button class="cm-sound" id="cm-sound" type="button" aria-pressed="false">音を出す</button>
+    </div>
+    <p class="cm-cap">食べるを、もっと自由に。</p>
+  </div>
+</section>
+<script>
+(function(){var v=document.getElementById('cm-video'),b=document.getElementById('cm-sound');if(!v||!b)return;
+b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.textContent=v.muted?'音を出す':'音を消す';b.setAttribute('aria-pressed',String(!v.muted));});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.play().catch(function(){});}else{v.pause();}});},{threshold:.35}).observe(v);}
+})();
+</script>
+<!--/CM-->
 <!--TOPICS-->
 <section id="topics" class="topic-top">
   <div class="wrap">
