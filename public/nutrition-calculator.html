@@ -33,7 +33,16 @@ label:first-child{margin-top:0}
 button{padding:12px 14px;border-radius:999px;border:1px solid rgba(255,220,180,.35);background:transparent;color:#f5efe6;font-size:15px;cursor:pointer}
 .seg button{flex:1;min-width:90px}
 #pal button,#act button{flex:1 1 0;min-width:0;padding:12px 4px;border-radius:18px;line-height:1.5;word-break:keep-all}
-#pal small{font-size:11px;letter-spacing:-.03em;white-space:nowrap}
+#pal small,#act small{font-size:11px;letter-spacing:-.03em;white-space:nowrap}
+#act{gap:6px}
+#act button{white-space:nowrap}
+@media(max-width:480px){
+#act button{font-size:min(15px,3.8vw);padding:12px 2px;letter-spacing:-.02em}
+#act button:nth-child(1){flex:.88 1 0}
+#act button:nth-child(2){flex:1.02 1 0}
+#act button:nth-child(3){flex:1.28 1 0}
+#act small{font-size:min(11px,2.95vw)}
+}
 button.on{background:#e8a558;color:#241608;font-weight:700;border-color:#e8a558}
 input[type=range]{width:100%;accent-color:#e8a558;height:32px}
 input[type=date],input[type=search],input[type=number]{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:16px}
@@ -166,9 +175,9 @@ button{min-height:44px}.chips button{min-height:44px;padding:10px 14px}.food .ad
 </div>
 <label>たんぱく質の目安</label>
 <div class="seg" id="act">
-<button data-v="base" class="on">ふだんの<br>生活</button>
-<button data-v="active">運動習慣<br>あり</button>
-<button data-v="train">筋トレ・<br>減量中</button>
+<button data-v="base" class="on">健康維持<br><small>ふだんの生活</small></button>
+<button data-v="active">運動する人<br><small>週に数回</small></button>
+<button data-v="train">筋トレ・減量中<br><small>しっかり摂る</small></button>
 </div>
 <div class="grid">
 <div class="box"><b id="kcalT">—</b><span>エネルギー目安／日（推定エネルギー必要量）</span></div>
