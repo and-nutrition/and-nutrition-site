@@ -4,53 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<title>必要栄養量を計算する | &amp;NUTRITION</title>
+<title>栄養計算＋食事記録 | &amp;NUTRITION</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/og.png">
-<meta name="description" content="年齢・性別・体重・活動量から、1日に必要なエネルギーとたんぱく質量の目安を計算できる無料ツールです。管理栄養士YASUNORI監修。">
+<meta name="description" content="1日のエネルギー・たんぱく質などの目安を計算し、344品目の食品から食事を記録できる無料ツールです。日本食品標準成分表（八訂）と公式表示に基づきます。管理栄養士YASUNORI監修。">
 <link rel="canonical" href="https://and-nutrition.com/nutrition-calculator">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="&amp;NUTRITION">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="必要栄養量を計算する | &amp;NUTRITION">
-<meta property="og:description" content="年齢・性別・体重・活動量から、1日に必要なエネルギーとたんぱく質量の目安を計算できる無料ツールです。">
+<meta property="og:title" content="栄養計算＋食事記録 | &amp;NUTRITION">
+<meta property="og:description" content="1日の目安を計算し、344品目から食事を記録できる無料ツール。記録はこの端末内のみに保存されます。">
 <meta property="og:url" content="https://and-nutrition.com/nutrition-calculator">
 <meta property="og:image" content="https://and-nutrition.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"必要栄養量を計算する","description":"年齢・性別・体重・活動量から、1日に必要なエネルギーとたんぱく質量の目安を計算できる無料ツールです。","url":"https://and-nutrition.com/nutrition-calculator","inLanguage":"ja","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"YASUNORI","jobTitle":"管理栄養士","url":"https://and-nutrition.com/staff"},"publisher":{"@type":"Organization","name":"&NUTRITION","url":"https://and-nutrition.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"栄養計算＋食事記録","description":"1日のエネルギー・たんぱく質などの目安を計算し、食品344品目から食事を記録できる無料ツールです。","url":"https://and-nutrition.com/nutrition-calculator","inLanguage":"ja","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"YASUNORI","jobTitle":"管理栄養士","url":"https://and-nutrition.com/staff"},"publisher":{"@type":"Organization","name":"&NUTRITION","url":"https://and-nutrition.com/"}}</script>
 <style>
-:root{--bg:#0f1115;--card:#161a20;--line:#2a2f38;--text:#f2f3f5;--sub:#9aa1ac;--acc:#f0a04b;--accfg:#1a1206;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
-html{background:#0f1115}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
-main{max-width:640px;margin:0 auto;padding:28px 20px 56px}
-h1{font-size:1.6rem;margin:0 0 8px;padding-left:14px;border-left:5px solid var(--acc)}
-.lead{color:var(--sub);margin:0 0 28px;font-size:.95rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:20px}
-label,.lb{display:block;font-weight:700;font-size:.9rem;margin:16px 0 6px}
-label:first-child,.lb:first-child{margin-top:0}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-input[type=number],select{width:100%;font:inherit;font-size:1rem;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
-.seg{display:flex;gap:8px}
-.seg button{flex:1;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--acc);color:var(--accfg);border-color:var(--acc);font-weight:700}
-.exr{display:grid;grid-template-columns:1fr 92px 44px;gap:8px;margin-bottom:8px}
-.exr button{font:inherit;font-size:1.2rem;color:var(--sub);background:var(--bg);border:1px solid var(--line);border-radius:12px;cursor:pointer}
-.add{width:100%;font:inherit;font-size:.95rem;color:var(--acc);background:transparent;border:1px dashed var(--acc);border-radius:12px;padding:10px;cursor:pointer;margin-top:2px}
-.go{width:100%;margin-top:22px;font:inherit;font-weight:700;font-size:1.05rem;color:var(--accfg);background:var(--acc);border:0;border-radius:14px;padding:15px;cursor:pointer}
-.err{color:#ff7a7a;font-size:.9rem;margin:12px 0 0;min-height:1.2em}
-#res{display:none}
-.big{text-align:center;padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:8px}
-.big b{font-size:2.6rem;color:var(--acc);line-height:1.2}
-.big small{display:block;color:var(--sub)}
-.item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.item:last-child{border:0}
-.item span{color:var(--sub);font-size:.88rem;display:block}
-.item strong{white-space:nowrap;text-align:right}
-.note{color:var(--sub);font-size:.8rem}
-</style>
-<!-- Google tag (gtag.js) -->
+:root{color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#5a3410 0%,#171310 55%,#0d0b09 100%);color:#f5efe6;padding:28px 18px 110px}
+main{max-width:680px;margin:auto}
+.kicker{letter-spacing:.25em;font-size:12px;color:#e8a558}
+h1{font-size:30px;line-height:1.35;margin:10px 0 8px}
+h2{font-size:20px;margin:0 0 6px}
+.lead,.sub{color:#cfc4b4;line-height:1.8}
+.card{background:rgba(255,250,240,.06);border:1px solid rgba(255,220,180,.18);border-radius:20px;padding:22px;margin-top:20px;backdrop-filter:blur(6px)}
+label{display:block;font-size:14px;color:#e8dcc8;margin:16px 0 8px}
+label:first-child{margin-top:0}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+button{padding:12px 14px;border-radius:999px;border:1px solid rgba(255,220,180,.35);background:transparent;color:#f5efe6;font-size:15px;cursor:pointer}
+.seg button{flex:1;min-width:90px}
+button.on{background:#e8a558;color:#241608;font-weight:700;border-color:#e8a558}
+input[type=range]{width:100%;accent-color:#e8a558;height:32px}
+input[type=date],input[type=search],input[type=number]{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:16px}
+.num{font-size:30px;font-weight:800}.num small{font-size:15px;color:#cfc4b4}
+.big{font-size:40px;font-weight:800;color:#ffb86b;line-height:1.2}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:rgba(0,0,0,.28);border-radius:14px;padding:14px}
+.box b{display:block;font-size:21px;color:#ffd9a8}
+.box span{font-size:13px;color:#cfc4b4;line-height:1.6}
+.bar{height:12px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e8a558,#ffd9a8);transition:width .3s}
+.bar.over i{background:linear-gradient(90deg,#d96b4f,#ffb86b)}
+.meter{margin-top:14px;font-size:14px}
+.meter .row{display:flex;justify-content:space-between;color:#e8dcc8}
+.meter .diff{color:#a99c8a;font-size:13px}
+.food{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 2px;border-bottom:1px solid rgba(255,220,180,.14)}
+.food:last-child{border-bottom:none}
+.food .meta{font-size:12px;color:#a99c8a;line-height:1.5}
+.food .add{flex:none;padding:8px 16px;font-size:14px}.gram{width:76px;padding:9px;border-radius:10px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:15px;text-align:right}.rec .gram{width:70px;padding:7px}.unit{font-size:12px;color:#a99c8a}
+.rec{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(255,220,180,.1);font-size:14px}
+.rec:last-child{border-bottom:none}
+.rec .del{flex:none;padding:5px 12px;font-size:13px;border-color:rgba(255,180,150,.4);color:#ffb59b}
+.mealhead{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px}
+.mealhead b{font-size:16px;color:#ffd9a8}
+.mealhead span{font-size:13px;color:#a99c8a}
+.empty{color:#a99c8a;font-size:14px;padding:6px 2px}
+.note{font-size:13px;color:#a99c8a;line-height:1.8;margin-top:18px}
+a{color:#ffb86b}
+.tabs{display:flex;gap:8px;margin:14px 0}
+.tabs button{flex:1;padding:14px 4px;font-size:16px;border-radius:14px}
+.tabs button.on{background:#e8a558;color:#241608;font-weight:700}
+.tabs small{display:block;font-size:12px;font-weight:400;opacity:.8}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.chips button{padding:8px 12px;font-size:13px}
+input[type=text]{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:16px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.formgrid label{margin:8px 0 4px}
+.badge{font-size:11px;border:1px solid rgba(255,220,180,.5);border-radius:999px;padding:1px 7px;color:#ffd9a8}
+.mini{padding:5px 10px;font-size:12px}
+details{margin-top:16px}summary{cursor:pointer;color:#ffd9a8;font-size:15px;padding:8px 0}
+.msg{color:#ffb86b;font-size:14px;min-height:20px;margin-top:8px}
+select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:16px}
+.mode{display:inline-flex;border:1px solid rgba(255,220,180,.35);border-radius:999px;overflow:hidden;margin-bottom:6px}
+.mode button{padding:5px 11px;font-size:12px;border:none;border-radius:0}
+.mode button.on{background:#e8a558;color:#241608;font-weight:700}
+.qtywrap{text-align:right;flex:none}
+input[type=file]{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.3);color:#f5efe6;font-size:15px}
+#backupBox summary{font-size:18px;font-weight:700}
+
+/* PHOTO-AI */
+#photoPreview{display:none;width:100%;max-height:320px;object-fit:cover;border-radius:12px;margin-top:10px}
+.photorow{display:grid;grid-template-columns:1fr;gap:6px;padding:12px 0;border-bottom:1px solid rgba(255,220,180,.14)}
+.photorow:last-child{border-bottom:none}
+.photorow .rowline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.photorow .rowline .gram{width:80px}
+.photorow select{flex:1;min-width:180px}
+.demobadge{display:inline-block;font-size:11px;border:1px solid #e8a558;color:#ffb86b;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+
+
+button{min-height:44px}.chips button{min-height:44px;padding:10px 14px}.food .add{min-height:48px;padding:12px 18px;font-size:15px;font-weight:700;background:#e8a558;color:#241608;border-color:#e8a558}
+.mini{min-height:40px}.mode button{min-height:36px}.rec .del{min-height:40px}
+#stickyBar{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;max-width:660px;margin:auto;background:rgba(32,24,16,.96);border:1px solid rgba(255,220,180,.4);border-radius:16px;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 8px 30px rgba(0,0,0,.5);font-size:14px}
+#stickyBar b{color:#ffd9a8}#undoBtn{flex:none;background:#e8a558;color:#241608;font-weight:700;border-color:#e8a558}
+#undoBtn:disabled{opacity:.35}
+.presets{display:flex;gap:6px;justify-content:flex-end;margin-top:6px}.presets button{min-height:36px;padding:6px 10px;font-size:12px}
+.quickrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.quickrow button{flex:1;min-width:140px}
+.setchip{display:inline-flex;gap:4px;align-items:center}.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.steps span{border:1px solid rgba(255,220,180,.35);border-radius:999px;padding:8px 12px;font-size:13px;color:#e8dcc8}
+@media(max-width:480px){h1{font-size:26px}.card{padding:18px 14px}.food{align-items:flex-start}}
+.profilehead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.profilehead h2{margin:0}
+#profileToggle{flex:none;padding:8px 14px;font-size:13px}
+#profileSummary{margin:8px 0 0}
+#foodMore{width:100%;margin-top:14px;font-weight:700}
+</style><style>
+.topnav{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px;font-size:14px}
+.topnav a{color:#e8a558;text-decoration:none}
+.relcard{display:block;background:rgba(255,250,240,.06);border:1px solid rgba(255,220,180,.18);border-radius:16px;padding:16px 18px;margin-top:12px;color:#f5efe6;text-decoration:none}
+.relcard b{display:block;font-size:16px}
+.relcard span{color:#cfc4b4;font-size:13px;line-height:1.6}
+.footlinks{margin-top:28px;font-size:13px;color:#a99c8a;line-height:2}
+.footlinks a{color:#e8a558;text-decoration:none;margin-right:14px}
+</style><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MJCNLQY7"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -72,118 +135,721 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   });
 </script>
 </head>
-<body>
-<main>
-<h1>必要栄養量を計算する</h1>
-<p class="lead">年齢・体格・活動量から、1日のエネルギーとたんぱく質・脂質・炭水化物などの目安を算出します。</p>
-<div class="byline"><span>監修:<a href="/staff">管理栄養士 YASUNORI</a></span><span>更新日:<time datetime="2026-12-29">2026.12.29</time></span></div>
+<body><main>
+<nav class="topnav"><a href="/">トップ</a><a href="/articles">記事一覧</a><a href="/diet">ダイエットの科学</a><a href="/diet-therapy">病気別の食事療法</a></nav>
+<div class="kicker">&amp;NUTRITION ／ 無料ツール</div>
+<h1>栄養計算＋食事記録</h1>
+<p class="lead">食べたものを選んで追加するだけ。量はあとから直せます。</p><div class="steps"><span>1 食事区分は時刻で自動選択</span><span>2 食品をタップして追加</span><span>3 量は記録欄で調整</span></div>
 
-<div class="card">
-  <div class="lb">性別</div>
-  <div class="seg" id="sex"><button type="button" data-v="m" aria-pressed="true">男性</button><button type="button" data-v="f" aria-pressed="false">女性</button></div>
-  <div class="row">
-    <div><label for="age">年齢</label><input id="age" type="number" inputmode="numeric" placeholder="35" min="18" max="120"></div>
-    <div><label for="h">身長 (cm)</label><input id="h" type="number" inputmode="decimal" placeholder="170"></div>
-  </div>
-  <label for="w">体重 (kg)</label><input id="w" type="number" inputmode="decimal" placeholder="65">
-  <label for="pal">日常の活動量（運動は除く）</label>
-  <select id="pal">
-    <option value="0">低い：ほぼ座位、デスクワーク中心</option>
-    <option value="1" selected>ふつう：座位中心だが通勤・家事などで適度に動く</option>
-    <option value="2">高い：立ち仕事・移動が多い</option>
-  </select>
-  <div class="lb">運動習慣（種目と、1週間の合計時間・分）</div>
-  <div id="exs"></div>
-  <button type="button" class="add" id="addEx">＋ 種目を追加</button>
-  <p class="note" style="margin:6px 0 0">運動で消費するエネルギーを加算します。筋トレがある場合はたんぱく質の目安も上がります。</p>
-  <button class="go" id="calc" type="button">計算する</button>
-  <p class="err" id="err" role="alert"></p>
+<section class="card" id="profileCard">
+<div class="profilehead"><h2>あなたの目安</h2><button id="profileToggle" type="button" aria-expanded="true" aria-controls="profileBody">閉じる</button></div>
+<p class="sub" id="profileSummary" style="display:none"></p>
+<div id="profileBody">
+<label>性別</label>
+<div class="seg" id="sex"><button data-v="m" class="on">男性</button><button data-v="f">女性</button></div>
+<label>年齢</label>
+<div class="num"><span id="av">40</span><small> 歳</small></div>
+<input type="range" id="age" min="18" max="85" value="40">
+<label>身長</label>
+<div class="num"><span id="hv">170</span><small> cm</small></div>
+<input type="range" id="height" min="140" max="195" value="170">
+<label>体重</label>
+<div class="num"><span id="wv">65</span><small> kg</small></div>
+<input type="range" id="weight" min="40" max="110" value="65">
+<label>身体活動レベル</label>
+<div class="seg" id="pal">
+<button data-v="0">低い<br><small>座位中心</small></button>
+<button data-v="1" class="on">ふつう<br><small>通勤・家事あり</small></button>
+<button data-v="2">高い<br><small>立位・運動習慣</small></button>
 </div>
-
-<div class="card" id="res">
-  <div class="big"><small>1日の推定エネルギー必要量</small><b id="kcal">-</b> <span>kcal</span><small id="bmr"></small></div>
-  <div class="item"><div>たんぱく質<span id="pnote"></span></div><strong id="p"></strong></div>
-  <div class="item"><div>脂質<span>エネルギーの20〜30%</span></div><strong id="f"></strong></div>
-  <div class="item"><div>炭水化物<span>エネルギーの50〜65%</span></div><strong id="c"></strong></div>
-  <div class="item"><div>食物繊維<span>目標量（下限）</span></div><strong id="fi"></strong></div>
-  <div class="item"><div>食塩相当量<span>目標量（上限）</span></div><strong id="na"></strong></div>
-  <p class="note">※「日本人の食事摂取基準（2025年版）」の考え方に基づく目安です。腎臓病などで食事制限がある方、妊娠・授乳中の方、持病のある方は、必ず医師・管理栄養士にご相談ください。</p>
+<label>たんぱく質の目安</label>
+<div class="seg" id="act">
+<button data-v="base" class="on">ふだんの生活</button>
+<button data-v="active">運動習慣あり</button>
+<button data-v="train">筋トレ・減量中</button>
 </div>
-<section aria-label="あわせて読みたい" style="margin:32px 0 8px"><h2 style="font-size:16px;margin:0 0 12px">あわせて読みたい</h2><a href="/protein" style="display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit"><b style="display:block;font-size:15px">たんぱく質の適量ガイド</b><span style="display:block;font-size:12px;color:var(--sub)">体重別の目安量を解説</span></a><a href="/protein-20g" style="display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit"><b style="display:block;font-size:15px">「たんぱく質は1食20gまで」はもう古い？</b><span style="display:block;font-size:12px;color:var(--sub)">近年の研究で見直された1食の「上限」</span></a><a href="/diet-02" style="display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit"><b style="display:block;font-size:15px">自分の現在地を知る｜本当に痩せる必要がありますか？</b><span style="display:block;font-size:12px;color:var(--sub)">BMI計算付き。体組成の見方も解説</span></a></section>
-</main>
-<section style="max-width:720px;margin:40px auto 8px;padding:0 24px">
-<div style="border:1px solid #272B31;border-radius:14px;padding:24px 20px;text-align:center">
-<p style="font-size:12px;letter-spacing:.2em;color:#F2A34C;margin:0 0 8px">SUPPORT</p>
-<p style="font-size:17px;font-weight:700;margin:0 0 8px;color:#F4F4F2">記事が役に立ったら、応援してもらえると嬉しいです</p>
-<p style="font-size:13px;color:#A8ADB4;line-height:1.8;margin:0 0 16px">皆さまのお気持ちは、栄養に関する確かな情報を届ける活動の励みになります。ご支援は任意です。</p>
-<a href="https://ofuse.me/andnutrition" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#F2A34C;color:#0E1013;font-size:14px;font-weight:700;padding:11px 28px;border-radius:999px;text-decoration:none">OFUSEで応援する</a>
-<p style="font-size:12px;color:#A8ADB4;margin:14px 0 0">もっと深く学びたい方は <a href="/salon" style="color:#F2A34C;font-weight:700">&amp;NUTRITION CLUB</a> もご覧ください。noteでも発信しています（<a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer" style="color:#F2A34C;font-weight:700">note</a>）。</p>
+<div class="grid">
+<div class="box"><b id="kcalT">—</b><span>エネルギー目安／日（推定エネルギー必要量）</span></div>
+<div class="box"><b id="proT">—</b><span id="proLabel">たんぱく質目安／日</span></div>
+<div class="box"><b id="bmi">—</b><span>BMI（体重÷身長²）</span></div>
+<div class="box"><b id="saltT">—</b><span>食塩相当量の目標量（未満／日）</span></div>
+</div>
+<p class="sub" id="why" style="margin-top:14px"></p>
 </div>
 </section>
+
+<section class="card">
+<h2>今日の記録</h2>
+<label>日付</label>
+<input type="date" id="date">
+<div id="meters"></div>
+<p class="sub" id="advice" style="margin-top:14px"></p>
+<div id="records"></div>
+</section>
+
+<section class="card">
+<h2>食品を追加</h2>
+<p class="sub">食事区分を選んで、食品を検索して、量を決めて追加します。</p>
+<div class="tabs" id="meal">
+<button data-v="朝" class="on">朝食<small data-mealkcal="朝"></small></button>
+<button data-v="昼">昼食<small data-mealkcal="昼"></small></button>
+<button data-v="夕">夕食<small data-mealkcal="夕"></small></button>
+<button data-v="間食">間食<small data-mealkcal="間食"></small></button>
+</div>
+<div class="quickrow"><button id="copyYesterday">昨日と同じ食事を記録</button><button id="saveSet">今の食事をセット保存</button></div>
+<label for="setName">セット名（任意・空欄なら自動で名前が付きます）</label>
+<input type="text" id="setName" maxlength="40" placeholder="例：いつもの朝ごはん" autocomplete="off">
+<div id="sets" class="chips" aria-label="保存した食事セット"></div>
+<div class="msg" id="quickMsg" role="status" aria-live="polite"></div>
+<label>バーコードで探す（この端末に登録した商品のみ）</label>
+<p class="sub">商品のバーコードを読み取るか、番号を入力してください。登録済みの商品なら自動で選択されます。未登録なら、その番号のまま登録フォームへ進みます。バーコードと登録食品はこの端末内にのみ保存され、外部へ送信されません。</p>
+<button id="bcScan" style="background:#e8a558;color:#241608;font-weight:700">カメラでバーコードを読み取る</button>
+<button id="bcStop" style="display:none">カメラを止める</button>
+<video id="bcVideo" playsinline muted style="display:none;width:100%;max-height:300px;border-radius:12px;margin-top:8px;background:#000"></video>
+<div class="formgrid" style="margin-top:8px">
+<div><label>バーコード番号（手入力）</label><input type="text" id="bcInput" inputmode="numeric" autocomplete="off" placeholder="例：4901234567894"></div>
+<div><label>&nbsp;</label><button id="bcSearch">番号で探す</button></div>
+</div>
+<div class="msg" id="bcMsg" role="status" aria-live="polite"></div>
+<label>食品を検索</label>
+<input type="search" id="q" placeholder="例：納豆、鶏、ごはん、商品名">
+<div id="cats" class="chips" aria-label="食品カテゴリ"></div>
+<p class="sub" id="foodCount" style="margin:4px 0"></p>
+<div id="recent"></div>
+<div id="foods" style="margin-top:8px"></div>
+<button id="foodMore" type="button" style="display:none">もっと見る</button>
+<details id="customBox">
+<summary>データにない食品・商品を登録する</summary>
+<p class="sub">商品表示の栄養量をそのまま入力してください。登録すると次回から検索・選択できます。</p>
+<label>商品名・食品名</label>
+<input type="text" id="cName" placeholder="例：〇〇プロテインバー">
+<label>バーコード番号（任意）</label>
+<input type="text" id="cBarcode" inputmode="numeric" autocomplete="off" placeholder="例：4901234567894">
+<label>入力の単位</label>
+<select id="cUnit">
+<option value="">グラム基準（基準量gあたり）</option>
+<option value="個">1個あたり</option>
+<option value="本">1本あたり</option>
+<option value="パック">1パックあたり</option>
+<option value="枚">1枚あたり</option>
+<option value="杯">1杯あたり</option>
+<option value="缶">1缶あたり</option>
+</select>
+<div class="formgrid">
+<div><label id="cBaseLabel">基準量（g）</label><input type="number" id="cBase" min="1" step="any" value="100"></div>
+<div><label>エネルギー（kcal）</label><input type="number" id="cKcal" min="0" step="any"></div>
+<div><label>たんぱく質（g）</label><input type="number" id="cPro" min="0" step="any"></div>
+<div><label>脂質（g）</label><input type="number" id="cFat" min="0" step="any"></div>
+<div><label>炭水化物（g）</label><input type="number" id="cCarb" min="0" step="any"></div>
+<div><label>食塩相当量（g）</label><input type="number" id="cSalt" min="0" step="any"></div>
+</div>
+<p class="sub" id="cBaseNote">栄養量は基準量あたりの値です（例：1個60gあたりの表示なら基準量60）。分からない項目は空欄で0として扱います。</p>
+<button id="cSave" style="background:#e8a558;color:#241608;font-weight:700">登録して記憶する</button>
+<button id="cCancel" style="display:none">編集をやめる</button>
+<div class="msg" id="cMsg"></div>
+<div id="customList"></div>
+</details>
+</section>
+
+
+<!-- PHOTO-AI: 写真判定の補助（候補確認フロー）。AI判定そのものは未接続 -->
+<section class="card" id="photoBox">
+<h2>写真から記録する<span class="demobadge">デモ表示</span></h2>
+<p class="sub">食事の写真を撮るか選ぶと、候補食品と量を確認・修正して、まとめて記録できる形です。</p>
+<p class="sub"><b>写真のAI判定はまだ接続されていません。</b>下の候補は表示確認用のデモです。本物のAI判定ではありません。</p>
+<p class="sub">AIの推定は目安です。食塩・油・砂糖の量は写真では分かりません。候補と量は必ずご自身で確認・修正してから記録してください。</p>
+<label for="photoFile">食事の写真を撮る／選ぶ</label>
+<input type="file" id="photoFile" accept="image/*" capture="environment">
+<img id="photoPreview" alt="選んだ食事の写真（この端末内での表示のみ）">
+<p class="sub">写真はこの端末内での表示のみで、外部へ送信されません。保存もされません。</p>
+<div class="msg" id="photoMsg" role="status" aria-live="polite"></div>
+<label>候補食品（デモ表示）— 検索・選択と量を確認・修正してください</label>
+<div id="photoRows"></div>
+<div class="rowline" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+<button id="photoAddRow">候補の行を追加</button>
+<button id="photoDemo">デモ候補に戻す</button>
+<button id="photoCommit" style="background:#e8a558;color:#241608;font-weight:700">確認した候補をまとめて記録する</button>
+</div>
+<p class="sub" id="photoTotal"></p>
+</section>
+<!-- /PHOTO-AI -->
+
+<section class="card">
+<details id="backupBox">
+<summary>記録と登録食品のバックアップ</summary>
+<p class="sub">記録と登録した食品は、この端末のブラウザ内にのみ保存されます。そのため、機種変更やブラウザの履歴・データの削除、別のブラウザへの乗り換えで消えてしまいます。ときどき「書き出す」でファイルを保存しておくと、新しい端末や別のブラウザで「読み込む」から戻せます。アカウント登録やサーバーへの送信はありません。</p>
+<button id="bExport" style="background:#e8a558;color:#241608;font-weight:700">バックアップを書き出す</button>
+<label for="bFile">バックアップを読み込む</label>
+<input type="file" id="bFile" accept=".json,application/json">
+<p class="sub">読み込むと、現在の登録食品・食事記録・使用履歴は、バックアップの内容に置き換わります。置き換える前に、登録食品の件数と記録の日数を確認します。</p>
+<div class="msg" id="bMsg" role="status" aria-live="polite"></div>
+</details>
+</section>
+
+<p class="note">根拠：エネルギーは日本人の食事摂取基準（2025年版）の推定エネルギー必要量（年齢・性別・身体活動レベル別の参考表。参照体重の人の値のため、体格で前後します）。たんぱく質は同基準の推奨量（成人男性65g・女性50g／日）を出発点とし、運動する人は国際スポーツ栄養学会（ISSN）声明の1.4〜2.0g/kg/日を範囲として示しています。脂質はエネルギー比20〜30％、炭水化物は50〜65％、食塩相当量は男性7.5g未満・女性6.5g未満／日が同基準の目標量です。<br><br>外食・コンビニの定番メニューは各社公式表示（2026年12月確認）に基づく1食・1個あたりの値です。メニュー改定・地域・時期で変わる場合があります。公式に公表されていない項目（サイゼリヤのたんぱく質・脂質・炭水化物、大戸屋の炭水化物など）は0として計算するため、合計は実際より少なく出ます。各メニューの出典URLは食品リストに表示しています。ラーメンは種類別（しょうゆ・味噌・塩・とんこつ・担々麺・タンメン・麻婆麺・マーラータン・つけ麺・油そばなど）に、各社公式表示で確認できたものを1杯あたりで収載しています。公式に公表されていない項目は0として計算するため、合計は実際より少なく出ます。スープを飲む量で食塩相当量やエネルギーは変わります（残す量が多いほど少なくなる傾向がありますが、麺や具に付く分もあるため単純な比例ではありません）。<br><br>食品データは日本食品標準成分表2020年版（八訂）に基づきます（文部科学省公表データ、可食部100gあたり。食品名に八訂の食品番号を併記）。1個・1本・1パックなどの標準重量（卵1個約50g、納豆1パック40g、バナナ1本可食部約100g、みかん1個可食部約80gなど）は一般的な目安量に基づく目安で、実際の大きさで変わります。大きさが分かる場合はグラム入力に切り替えてください。調理済み食品の値は八訂の推定値を含み、実際の部位・商品・調理・味付けで変わります。表示のある食品は表示をご確認ください。数値は目安であり、診断や治療の代わりではありません。腎臓病・糖尿病など持病のある方、妊娠・授乳中の方は医師・管理栄養士の指示に従ってください。記録と登録した食品はこの端末のブラウザ内（localStorage）にのみ保存されます。「記録と登録食品のバックアップ」から書き出しておくと、機種変更や別のブラウザでも読み込んで移行できます。登録食品の栄養量は入力された表示値に基づきます。バーコード番号と登録食品はこの端末内にのみ保存され、外部へ送信されません（共有データベースではありません）。<br><br>アルコール飲料の純アルコール量は、公式表示または容量×アルコール分（％）÷100×0.8、八訂のアルコール量からの計算値です（各食品名に明記）。20歳未満の飲酒は法律で禁止されています。飲酒量の目安は性別・年齢・体格・体調・持病・服薬などにより異なります。厚生労働省「健康に配慮した飲酒に関するガイドライン」等を参考にし、体調に不安がある場合は医師にご相談ください。妊娠中・授乳中の飲酒は避けてください。<br><br>管理栄養士 YASUNORI ／ <a href="https://and-nutrition.com">＆NUTRITION</a></p>
+<section class="card" aria-label="あわせて読みたい">
+<h2>記録したら、次に読む</h2>
+<p class="sub">目安との差が見えたら、食卓での整え方はこちらです。</p>
+<a class="relcard" href="/protein-20g"><b>たんぱく質は1食20gまで、はもう古い？</b><span>1日の総量と分け方の考え方</span></a>
+<a class="relcard" href="/protein"><b>たんぱく質、結局どれくらい？</b><span>推奨量・運動・減量で変わる目安と食卓での摂り方</span></a>
+<a class="relcard" href="/diet-03"><b>食べていないのに痩せない？</b><span>記録で見えてくる「見えない摂取」</span></a>
+<a class="relcard" href="/diet-05"><b>筋肉を守って脂肪を落とす</b><span>減量中のたんぱく質と食事の組み立て</span></a>
+<a class="relcard" href="/health-checkup-diet"><b>健康診断の数値を整える食事の考え方</b><span>血糖・脂質・血圧・尿酸を横断して見る</span></a>
+<a class="relcard" href="/convenience"><b>コンビニで主食・主菜・副菜をそろえる</b><span>一週間の組み合わせ例</span></a>
+<a class="relcard" href="/articles"><b>記事一覧</b><span>&NUTRITIONの記事をカテゴリから探す</span></a>
+</section>
+<p class="footlinks"><a href="/">トップ</a><a href="/articles">記事一覧</a><a href="/staff">運営者情報</a><a href="/contact">お問い合わせ</a><a href="/privacy">プライバシーポリシー</a><a href="/tokushoho">特定商取引法に基づく表記</a></p>
+</main>
+<div id="stickyBar"><span id="stickyText">今日の合計 —</span><button id="undoBtn" disabled>取り消す</button></div>
 <script>
-(function(){
-  var sex='m';
-  var btns=document.querySelectorAll('#sex button');
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    sex=b.dataset.v;btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-  })});
-  var $=function(i){return document.getElementById(i)};
-  function r(n,u){return Math.round(n/u)*u}
-  var G=[
-   ['歩く・走る',[['ウォーキング（ふつう）',3],['ウォーキング（やや速め）',4.3],['ウォーキング（速め）',5],['ハイキング',5.3],['山登り（軽い荷物）',6.5],['ジョギング（ゆっくり）',6],['ジョギング',7],['ランニング（時速8km）',8.3],['ランニング（時速10km）',9.8],['階段の昇り降り（ゆっくり）',4],['階段の昇り降り（速く）',8.8]]],
-   ['筋トレ・体づくり',[['筋トレ（ウェイト・ふつう）',3.5,1],['筋トレ（ウェイト・高強度）',6,1],['スクワットなど（自重）',5],['腕立て・腹筋（ほどほど）',3.8],['ストレッチ',2.3],['ヨガ',2.5],['ピラティス・太極拳',3],['ラジオ体操第1',4],['ラジオ体操第2',4.5],['エアロビクス',7.3],['縄跳び（ゆっくり）',8.8],['縄跳び（速い）',12.3]]],
-   ['自転車・水泳',[['サイクリング（ゆったり）',4],['サイクリング（ふつう）',6.8],['サイクリング（速い）',8],['水泳（ゆっくり）',5.8],['水泳（ふつう）',8.3],['水泳（速い）',10],['水中ウォーキング',4.5],['アクアビクス',5.3]]],
-   ['球技',[['野球・ソフトボール',5],['テニス（ダブルス）',4.5],['テニス（シングルス）',7.3],['バドミントン',5.5],['卓球',4],['サッカー',7],['バスケットボール',6],['バレーボール',3],['ハンドボール',7],['ラグビー',8.3],['ゴルフ（カート使用）',3.5],['ゴルフ（クラブを担いで歩く）',4.3],['ボウリング',3]]],
-   ['武道・ダンス',[['柔道・空手・キックボクシングなど',10.3],['社交ダンス（ゆっくり）',3],['バレエ・ジャズダンス',5]]],
-   ['その他',[['スキー',5.3],['スケート',7],['サーフィン',5],['ロッククライミング（低〜中難度）',5.8],['ロッククライミング（高難度）',7.5]]]
-  ];
-  var EX=[];G.forEach(function(g){g[1].forEach(function(e){e.k=EX.length;EX.push(e)})});
-  var exs=$('exs');
-  function addRow(){
-    var d=document.createElement('div');d.className='exr';
-    var sel=document.createElement('select');sel.setAttribute('aria-label','種目');
-    var o0=document.createElement('option');o0.value='';o0.textContent='種目を選ぶ';sel.appendChild(o0);
-    G.forEach(function(g){var og=document.createElement('optgroup');og.label=g[0];
-      g[1].forEach(function(e){var o=document.createElement('option');o.value=e.k;o.textContent=e[0];og.appendChild(o)});
-      sel.appendChild(og)});
-    var m=document.createElement('input');m.type='number';m.min='0';m.setAttribute('inputmode','numeric');m.placeholder='分/週';m.setAttribute('aria-label','週の合計分');
-    var x=document.createElement('button');x.type='button';x.textContent='×';x.setAttribute('aria-label','この行を削除');
-    x.addEventListener('click',function(){if(exs.children.length>1)exs.removeChild(d);else{sel.value='';m.value=''}});
-    d.appendChild(sel);d.appendChild(m);d.appendChild(x);exs.appendChild(d);
-  }
-  addRow();
-  $('addEx').addEventListener('click',addRow);
-  $('calc').addEventListener('click',function(){
-    var age=+$('age').value,w=+$('w').value,h=+$('h').value;
-    if(!(age>=18)||!(w>0)||!(h>0)){$('err').textContent='年齢（18歳以上）・身長・体重を入力してください。';$('res').style.display='none';return}
-    $('err').textContent='';
-    // 基礎代謝基準値 (kcal/kg/日)
-    var tbl={m:[23.7,22.5,21.8,21.6,21.5],f:[22.1,21.9,20.7,20.7,20.7]};
-    var i=age<30?0:age<50?1:age<65?2:age<75?3:4;
-    var bmr=tbl[sex][i]*w;
-    var pals=age<65?[1.5,1.75,2.0]:[1.45,1.7,1.95];
-    var met=0,strength=0;
-    Array.prototype.forEach.call(exs.children,function(d){
-      var k=d.children[0].value,mn=+d.children[1].value||0;
-      if(k===''||mn<=0)return;
-      met+=EX[k][1]*mn;if(EX[k][2])strength+=mn;
-    });
-    var ex=met/60*w*1.05/7;
-    var kcal=bmr*pals[+$('pal').value]+ex;
-    var pLo,pHi,pn;
-    if(strength>0){pLo=1.2*w;pHi=1.6*w;pn='筋トレ習慣あり：体重×1.2〜1.6g'}
-    else{var lo=age<50?.13:age<65?.14:.15;pLo=kcal*lo/4;pHi=kcal*.2/4;pn='エネルギーの'+Math.round(lo*100)+'〜20%'}
-    $('kcal').textContent=r(kcal,10).toLocaleString();
-    $('bmr').textContent='基礎代謝量の目安 約'+r(bmr,10).toLocaleString()+' kcal'+(ex>0?'／運動分 約'+r(ex,10)+' kcal':'');
-    $('p').textContent=r(pLo,5)+'〜'+r(pHi,5)+' g';$('pnote').textContent=pn;
-    $('f').textContent=r(kcal*.2/9,1)+'〜'+r(kcal*.3/9,1)+' g';
-    $('c').textContent=r(kcal*.5/4,5)+'〜'+r(kcal*.65/4,5)+' g';
-    $('fi').textContent=(sex==='m'?(age<65?22:21):18)+' g以上';
-    $('na').textContent=(sex==='m'?7.5:6.5)+' g未満';
-    $('res').style.display='block';
-    $('res').scrollIntoView({behavior:'smooth',block:'start'});
-  });
+// 推定エネルギー必要量 kcal/日（食事摂取基準2025年版 参考表） [低い,ふつう,高い]
+const EER={m:[[18,2250,2600,3000],[30,2350,2750,3150],[50,2250,2650,3000],[65,2100,2350,2650],[75,1850,2250,2250]],
+           f:[[18,1700,1950,2250],[30,1750,2050,2350],[50,1700,1950,2250],[65,1650,1850,2050],[75,1450,1750,1750]]};
+// 食品: [表示名, 初期グラム, 八訂食品番号, 八訂食品名, kcal, たんぱく質, 脂質, 炭水化物, 食塩相当量, カテゴリ]（100gあたり、日本食品標準成分表2020年版（八訂））
+const FOODS=[["ごはん（精白米・うるち米）", 150, "01088", "こめ ［水稲めし］ 精白米 うるち米", 156.0, 2.5, 0.3, 37.1, 0.0, "主食"], ["玄米ごはん", 150, "01085", "こめ ［水稲めし］ 玄米", 152.0, 2.8, 1.0, 35.6, 0.0, "主食"], ["食パン", 60, "01026", "こむぎ ［パン類］ 角形食パン 食パン", 248.0, 8.9, 4.1, 46.4, 1.2, "主食"], ["うどん（ゆで）", 200, "01039", "こむぎ ［うどん・そうめん類］ うどん ゆで", 95.0, 2.6, 0.4, 21.6, 0.3, "主食"], ["そば（ゆで）", 200, "01128", "そば そば ゆで", 130.0, 4.8, 1.0, 26.0, 0.0, "主食"], ["スパゲッティ（ゆで）", 200, "01064", "こむぎ ［マカロニ・スパゲッティ類］ マカロニ・スパゲッティ ゆで", 150.0, 5.8, 0.9, 32.2, 1.2, "主食"], ["オートミール", 40, "01004", "えんばく オートミール", 350.0, 13.7, 5.7, 69.1, 0.0, "主食"], ["もち", 50, "01117", "こめ ［もち米製品］ もち", 223.0, 4.0, 0.6, 50.8, 0.0, "主食"], ["おにぎり（塩むすび）", 100, "01111", "こめ ［うるち米製品］ おにぎり", 170.0, 2.7, 0.3, 39.4, 0.5, "主食"], ["鶏むね肉（皮なし・生）", 100, "11220", "＜鳥肉類＞ にわとり ［若どり・主品目］ むね 皮なし 生", 105.0, 23.3, 1.9, 0.1, 0.1, "主菜"], ["鶏もも肉（皮つき・生）", 100, "11221", "＜鳥肉類＞ にわとり ［若どり・主品目］ もも 皮つき 生", 190, 16.6, 14.2, 0, 0.2, "主菜"], ["鶏ささみ（生）", 100, "11227", "＜鳥肉類＞ にわとり ［若どり・副品目］ ささみ 生", 98.0, 23.9, 0.8, 0.1, 0.1, "主菜"], ["鶏ももから揚げ（皮つき）", 90, "11289", "＜鳥肉類＞ にわとり ［若どり・主品目］ もも 皮つき から揚げ", 307.0, 24.2, 18.1, 13.3, 2.5, "主菜"], ["豚ロース（脂身つき・生）", 100, "11123", "＜畜肉類＞ ぶた ［大型種肉］ ロース 脂身つき 生", 248.0, 19.3, 19.2, 0.2, 0.1, "主菜"], ["豚ばら（脂身つき・生）", 100, "11129", "＜畜肉類＞ ぶた ［大型種肉］ ばら 脂身つき 生", 366.0, 14.4, 35.4, 0.1, 0.1, "主菜"], ["牛もも（和牛・脂身つき・生）", 100, "11019", "＜畜肉類＞ うし ［和牛肉］ もも 脂身つき 生", 235.0, 19.2, 18.7, 0.5, 0.1, "主菜"], ["牛ひき肉（生）", 100, "11089", "＜畜肉類＞ うし ［ひき肉］ 生", 251.0, 17.1, 21.1, 0.3, 0.2, "主菜"], ["まさば（生）", 100, "10154", "＜魚類＞ （さば類） まさば 生", 211.0, 20.6, 16.8, 0.3, 0.3, "主菜"], ["しろさけ（生）", 100, "10134", "＜魚類＞ （さけ・ます類） しろさけ 生", 124.0, 22.3, 4.1, 0.1, 0.2, "主菜"], ["くろまぐろ赤身（生）", 100, "10253", "＜魚類＞ （まぐろ類） くろまぐろ 天然 赤身 生", 115.0, 26.4, 1.4, 0.1, 0.1, "主菜"], ["さんま（皮つき・生）", 100, "10173", "＜魚類＞ さんま 皮つき 生", 287.0, 18.1, 25.6, 0.1, 0.4, "主菜"], ["まぐろ缶詰（油漬フレーク・ライト）", 70, "10263", "＜魚類＞ （まぐろ類） 缶詰 油漬 フレーク ライト", 265.0, 17.7, 21.7, 0.1, 0.9, "主菜"], ["鶏卵（全卵・生）", 50, "12004", "鶏卵 全卵 生", 142.0, 12.2, 10.2, 0.4, 0.4, "主菜"], ["糸引き納豆", 40, "04046", "だいず ［納豆類］ 糸引き納豆", 190.0, 16.5, 10.0, 12.1, 0.0, "主菜"], ["木綿豆腐", 150, "04032", "だいず ［豆腐・油揚げ類］ 木綿豆腐", 73.0, 7.0, 4.9, 1.5, 0.0, "主菜"], ["絹ごし豆腐", 150, "04033", "だいず ［豆腐・油揚げ類］ 絹ごし豆腐", 56.0, 5.3, 3.5, 2.0, 0.0, "主菜"], ["生揚げ（厚揚げ）", 100, "04039", "だいず ［豆腐・油揚げ類］ 生揚げ", 143.0, 10.7, 11.3, 0.9, 0.0, "主菜"], ["豆乳", 200, "04052", "だいず ［その他］ 豆乳 豆乳", 44.0, 3.6, 2.0, 3.1, 0.0, "主菜"], ["普通牛乳", 200, "13003", "＜牛乳及び乳製品＞ （液状乳類） 普通牛乳", 61.0, 3.3, 3.8, 4.8, 0.1, "乳製品"], ["ヨーグルト（全脂無糖）", 100, "13025", "＜牛乳及び乳製品＞ （発酵乳・乳酸菌飲料） ヨーグルト 全脂無糖", 56.0, 3.6, 3.0, 4.9, 0.1, "乳製品"], ["ヨーグルト（無脂肪無糖）", 100, "13054", "＜牛乳及び乳製品＞ （発酵乳・乳酸菌飲料） ヨーグルト 無脂肪無糖", 37.0, 4.0, 0.3, 5.7, 0.1, "乳製品"], ["プロセスチーズ", 20, "13040", "＜牛乳及び乳製品＞ （チーズ類） プロセスチーズ", 313.0, 22.7, 26.0, 1.3, 2.8, "乳製品"], ["とん汁", 200, "18028", "和風料理 汁物類 とん汁", 26.0, 1.5, 1.5, 2.0, 0.6, "調理済み"], ["キャベツ（生）", 100, "06061", "（キャベツ類） キャベツ 結球葉 生", 21.0, 1.3, 0.2, 5.2, 0.0, "副菜"], ["ブロッコリー（ゆで）", 100, "06264", "ブロッコリー 花序 ゆで", 30.0, 3.9, 0.4, 5.2, 0.0, "副菜"], ["ほうれんそう（ゆで）", 80, "06268", "ほうれんそう 葉 通年平均 ゆで", 23.0, 2.6, 0.5, 4.0, 0.0, "副菜"], ["赤色トマト（生）", 100, "06182", "（トマト類） 赤色トマト 果実 生", 20.0, 0.7, 0.1, 4.7, 0.0, "副菜"], ["きんぴらごぼう", 80, "18033", "和風料理 煮物類 きんぴらごぼう", 84.0, 1.4, 4.5, 11.3, 0.9, "調理済み"], ["肉じゃが", 200, "18036", "和風料理 煮物類 肉じゃが", 78.0, 4.3, 1.3, 13.0, 1.2, "調理済み"], ["ビーフカレー", 200, "18001", "洋風料理 カレー類 ビーフカレー", 119.0, 2.4, 9.0, 8.1, 1.7, "調理済み"], ["親子丼の具", 150, "18030", "和風料理 煮物類 親子丼の具", 101.0, 8.4, 5.2, 5.6, 1.0, "調理済み"], ["合いびきハンバーグ", 120, "18050", "洋風料理 ハンバーグステーキ類 合いびきハンバーグ", 197.0, 13.4, 12.2, 10.0, 0.9, "調理済み"], ["ぎょうざ", 100, "18002", "中国料理 点心類 ぎょうざ", 209.0, 6.9, 11.3, 22.3, 1.2, "調理済み"], ["バナナ（生）", 100, "07107", "バナナ 生", 93.0, 1.1, 0.2, 22.5, 0.0, "果物"], ["りんご（皮つき・生）", 150, "07176", "りんご 皮つき 生", 56.0, 0.2, 0.3, 16.2, 0.0, "果物"], ["アーモンド（いり・無塩）", 25, "05040", "アーモンド いり 無塩", 608.0, 20.3, 54.1, 20.7, 0.0, "間食"], ["ミルクチョコレート", 25, "15116", "＜チョコレート類＞ ミルクチョコレート", 550.0, 6.9, 34.1, 55.8, 0.2, "間食"], ["ビール（淡色）", 350, "16006", "＜アルコール飲料類＞ （醸造酒類） ビール 淡色", 39.0, 0.3, 0.0, 3.1, 0.0, "飲み物"], ["せん茶（浸出液）", 200, "16037", "＜茶類＞ （緑茶類） せん茶 浸出液", 2.0, 0.2, 0.0, 0.2, 0.0, "飲み物"], ["コーヒー（浸出液）", 200, "16045", "＜コーヒー・ココア類＞ コーヒー 浸出液", 4.0, 0.2, 0, 0.7, 0.0, "飲み物"], ["うんしゅうみかん（じょうのう・生）", 80, "07027", "（かんきつ類） うんしゅうみかん じょうのう 普通 生", 49.0, 0.7, 0.1, 12.0, 0.0, "果物"], ["ロールパン", 30, "01034", "こむぎ ［パン類］ ロールパン", 309.0, 10.1, 9.0, 48.6, 1.2, "主食"], ["全粒粉パン", 60, "01208", "こむぎ ［パン類］ 全粒粉パン", 251.0, 7.9, 5.7, 45.5, 1.0, "主食"], ["ベーグル", 90, "01148", "こむぎ ［パン類］ ベーグル", 270.0, 9.6, 2.0, 54.6, 1.2, "主食"], ["クロワッサン", 50, "01209", "こむぎ ［パン類］ クロワッサン レギュラータイプ", 406.0, 6.5, 20.4, 51.5, 1.4, "主食"], ["中華めん（ゆで）", 200, "01048", "こむぎ ［中華めん類］ 中華めん ゆで", 133.0, 4.9, 0.6, 29.2, 0.2, "主食"], ["そうめん・ひやむぎ（ゆで）", 200, "01044", "こむぎ ［うどん・そうめん類］ そうめん・ひやむぎ ゆで", 114.0, 3.5, 0.4, 25.8, 0.2, "主食"], ["即席中華めん（調理後全体）", 400, "01198", "こむぎ ［即席めん類］ 即席中華めん 油揚げ 調理後全体 （添付調味料等を含むもの）", 100.0, 2.3, 4.4, 13.4, 1.1, "主食"], ["カップめん しょうゆ味（調理後全体）", 400, "01200", "こむぎ ［即席めん類］ 中華スタイル即席カップめん 油揚げ しょうゆ味 調理後全体 （添付調味料等を含むもの）", 90.0, 2.3, 4.5, 12.9, 1.5, "主食"], ["赤飯", 150, "01118", "こめ ［もち米製品］ 赤飯", 186.0, 4.3, 0.6, 41.9, 0.0, "主食"], ["押麦ごはん", 150, "01170", "おおむぎ 押麦 めし", 118.0, 2.2, 0.5, 28.5, 0.0, "主食"], ["コーンフレーク", 40, "01137", "とうもろこし コーンフレーク", 380.0, 7.8, 1.7, 83.6, 2.1, "主食"], ["おかゆ（精白米・全かゆ）", 250, "01093", "こめ ［水稲全かゆ］ 精白米", 65.0, 1.1, 0.1, 15.7, 0.0, "主食"], ["鶏ひき肉（生）", 100, "11230", "＜鳥肉類＞ にわとり ［二次品目］ ひき肉 生", 171.0, 17.5, 12.0, 0.0, 0.1, "主菜"], ["豚もも（脂身つき・生）", 100, "11130", "＜畜肉類＞ ぶた ［大型種肉］ もも 脂身つき 生", 171.0, 20.5, 10.2, 0.2, 0.1, "主菜"], ["豚ヒレ（赤肉・生）", 100, "11140", "＜畜肉類＞ ぶた ［大型種肉］ ヒレ 赤肉 生", 118.0, 22.2, 3.7, 0.3, 0.1, "主菜"], ["豚ひき肉（生）", 100, "11163", "＜畜肉類＞ ぶた ［ひき肉］ 生", 209.0, 17.7, 17.2, 0.1, 0.1, "主菜"], ["牛ヒレ（輸入・赤肉・生）", 100, "11085", "＜畜肉類＞ うし ［輸入牛肉］ ヒレ 赤肉 生", 123.0, 20.5, 4.8, 0.3, 0.1, "主菜"], ["ベーコン（ばら）", 20, "11183", "＜畜肉類＞ ぶた ［ベーコン類］ ばらベーコン", 400.0, 12.9, 39.1, 0.3, 2.0, "主菜"], ["ロースハム", 20, "11176", "＜畜肉類＞ ぶた ［ハム類］ ロースハム ロースハム", 211.0, 18.6, 14.5, 2.0, 2.3, "主菜"], ["ウインナーソーセージ", 20, "11186", "＜畜肉類＞ ぶた ［ソーセージ類］ ウインナーソーセージ ウインナーソーセージ", 319.0, 11.5, 30.6, 3.3, 1.9, "主菜"], ["まあじ（皮つき・焼き）", 80, "10005", "＜魚類＞ （あじ類） まあじ 皮つき 焼き", 157.0, 25.9, 6.4, 0.1, 0.4, "主菜"], ["まいわし（焼き）", 80, "10049", "＜魚類＞ （いわし類） まいわし 焼き", 199.0, 25.3, 9.4, 0.2, 0.3, "主菜"], ["まだら（焼き）", 80, "10206", "＜魚類＞ （たら類） まだら 焼き", 103.0, 25.2, 0.2, 0.2, 0.4, "主菜"], ["ぶり（焼き）", 80, "10242", "＜魚類＞ ぶり 成魚 焼き", 260.0, 26.2, 20.4, 0.3, 0.1, "主菜"], ["たいせいようさけ（養殖・焼き）", 80, "10145", "＜魚類＞ （さけ・ます類） たいせいようさけ 養殖 皮つき 焼き", 270.0, 24.5, 19.7, 0.3, 0.1, "主菜"], ["するめいか（焼き）", 80, "10347", "＜いか・たこ類＞ （いか類） するめいか 焼き", 108.0, 23.6, 1.0, 0.1, 0.8, "主菜"], ["くるまえび（養殖・ゆで）", 50, "10322", "＜えび・かに類＞ （えび類） くるまえび 養殖 ゆで", 116.0, 28.2, 0.5, 0, 0.5, "主菜"], ["かき（養殖・水煮）", 50, "10293", "＜貝類＞ かき 養殖 水煮", 90.0, 9.9, 3.6, 7.1, 0.9, "主菜"], ["蒸しかまぼこ", 50, "10379", "＜水産練り製品＞ 蒸しかまぼこ", 93.0, 12.0, 0.9, 9.7, 2.5, "主菜"], ["焼き竹輪", 30, "10381", "＜水産練り製品＞ 焼き竹輪", 119.0, 12.2, 2.0, 13.5, 2.1, "主菜"], ["はんぺん", 50, "10385", "＜水産練り製品＞ はんぺん", 93.0, 9.9, 1.0, 11.4, 1.5, "主菜"], ["さつま揚げ", 50, "10386", "＜水産練り製品＞ さつま揚げ", 135.0, 12.5, 3.7, 13.9, 1.9, "主菜"], ["ゆで卵", 50, "12005", "鶏卵 全卵 ゆで", 134.0, 12.5, 10.4, 0.3, 0.3, "主菜"], ["目玉焼き", 50, "12021", "鶏卵 全卵 目玉焼き", 205.0, 14.8, 17.6, 0.3, 0.5, "主菜"], ["だし巻きたまご", 50, "12019", "鶏卵 たまご焼 だし巻きたまご", 123.0, 11.0, 9.2, 0.5, 1.2, "主菜"], ["油揚げ（生）", 30, "04040", "だいず ［豆腐・油揚げ類］ 油揚げ 生", 377.0, 23.4, 34.4, 0.4, 0.0, "主菜"], ["がんもどき", 50, "04041", "だいず ［豆腐・油揚げ類］ がんもどき", 223.0, 15.3, 17.8, 1.6, 0.5, "主菜"], ["蒸し大豆", 50, "04081", "だいず ［全粒・全粒製品］ 蒸し大豆 黄大豆", 186.0, 16.6, 9.8, 13.8, 0.6, "主菜"], ["えだまめ（ゆで）", 50, "06016", "えだまめ ゆで", 118.0, 11.5, 6.1, 8.9, 0.0, "主菜"], ["レタス（生）", 50, "06312", "（レタス類） レタス 土耕栽培 結球葉 生", 11.0, 0.6, 0.1, 2.8, 0.0, "副菜"], ["きゅうり（生）", 100, "06065", "きゅうり 果実 生", 13.0, 1.0, 0.1, 3.0, 0.0, "副菜"], ["たまねぎ（生）", 100, "06153", "（たまねぎ類） たまねぎ りん茎 生", 33.0, 1.0, 0.1, 8.4, 0.0, "副菜"], ["にんじん（皮つき・生）", 50, "06212", "（にんじん類） にんじん 根 皮つき 生", 35.0, 0.7, 0.2, 9.3, 0.1, "副菜"], ["だいこん（皮なし・生）", 100, "06134", "（だいこん類） だいこん 根 皮なし 生", 15.0, 0.4, 0.1, 4.1, 0.0, "副菜"], ["はくさい（生）", 100, "06233", "はくさい 結球葉 生", 13.0, 0.8, 0.1, 3.2, 0.0, "副菜"], ["青ピーマン（生）", 30, "06245", "（ピーマン類） 青ピーマン 果実 生", 20.0, 0.9, 0.2, 5.1, 0.0, "副菜"], ["なす（生）", 80, "06191", "（なす類） なす 果実 生", 18.0, 1.1, 0.1, 5.1, 0.0, "副菜"], ["西洋かぼちゃ（生）", 80, "06048", "（かぼちゃ類） 西洋かぼちゃ 果実 生", 78.0, 1.9, 0.3, 20.6, 0.0, "副菜"], ["さつまいも（皮つき・蒸し）", 100, "02046", "＜いも類＞ （さつまいも類） さつまいも 塊根 皮つき 蒸し", 129.0, 0.9, 0.2, 33.7, 0.1, "副菜"], ["じゃがいも（皮なし・生）", 100, "02017", "＜いも類＞ じゃがいも 塊茎 皮なし 生", 59.0, 1.8, 0.1, 17.3, 0.0, "副菜"], ["ながいも（生）", 50, "02023", "＜いも類＞ （やまのいも類） ながいも ながいも 塊根 生", 64.0, 2.2, 0.3, 13.9, 0.0, "副菜"], ["スイートコーン（ゆで）", 100, "06176", "（とうもろこし類） スイートコーン 未熟種子 ゆで", 95.0, 3.5, 1.7, 18.6, 0.0, "副菜"], ["だいずもやし（生）", 100, "06287", "（もやし類） だいずもやし 生", 29.0, 3.7, 1.5, 2.3, 0.0, "副菜"], ["こまつな（ゆで）", 80, "06087", "こまつな 葉 ゆで", 14.0, 1.6, 0.1, 3.0, 0.0, "副菜"], ["チンゲンサイ（ゆで）", 80, "06161", "チンゲンサイ 葉 ゆで", 11.0, 0.9, 0.1, 2.4, 0.1, "副菜"], ["アスパラガス（ゆで）", 50, "06008", "アスパラガス 若茎 ゆで", 25.0, 2.6, 0.1, 4.6, 0.0, "副菜"], ["オクラ（ゆで）", 30, "06033", "オクラ 果実 ゆで", 29.0, 2.1, 0.1, 7.6, 0.0, "副菜"], ["ごぼう（生）", 50, "06084", "ごぼう 根 生", 58.0, 1.8, 0.1, 15.4, 0.0, "副菜"], ["ぶなしめじ（生）", 50, "08016", "（しめじ類） ぶなしめじ 生", 26.0, 2.7, 0.5, 4.8, 0.0, "副菜"], ["えのきたけ（生）", 50, "08001", "えのきたけ 生", 34.0, 2.7, 0.2, 7.6, 0.0, "副菜"], ["生しいたけ（生）", 30, "08039", "しいたけ 生しいたけ 菌床栽培 生", 25.0, 3.1, 0.3, 6.4, 0.0, "副菜"], ["まいたけ（生）", 50, "08028", "まいたけ 生", 22.0, 2.0, 0.5, 4.4, 0.0, "副菜"], ["カットわかめ（水煮）", 30, "09058", "わかめ カットわかめ 水煮 （沸騰水で短時間加熱したもの）", 17.0, 1.3, 0.8, 3.8, 0.8, "副菜"], ["ひじき（ゆで）", 30, "09051", "ひじき ほしひじき ステンレス釜 ゆで", 11.0, 0.7, 0.3, 3.4, 0.1, "副菜"], ["焼きのり", 3, "09004", "あまのり 焼きのり", 297.0, 41.4, 3.7, 44.3, 1.3, "副菜"], ["もずく（塩蔵・塩抜き）", 50, "09038", "（もずく類） もずく 塩蔵 塩抜き", 4.0, 0.2, 0.1, 1.4, 0.2, "副菜"], ["板こんにゃく", 100, "02003", "＜いも類＞ こんにゃく 板こんにゃく 精粉こんにゃく", 5.0, 0.1, 0, 2.3, 0.0, "副菜"], ["しらたき", 100, "02005", "＜いも類＞ こんにゃく しらたき", 7.0, 0.2, 0, 3.0, 0.0, "副菜"], ["キムチ（はくさい）", 50, "06236", "はくさい 漬物 キムチ", 27.0, 2.3, 0.1, 5.4, 2.9, "副菜"], ["梅干し（調味漬）", 10, "07023", "うめ 梅干し 調味漬", 90.0, 1.5, 0.6, 21.1, 7.6, "副菜"], ["さやいんげん（ゆで）", 50, "06011", "いんげんまめ さやいんげん 若ざや ゆで", 25.0, 1.8, 0.2, 5.5, 0.0, "副菜"], ["低脂肪加工乳", 200, "13005", "＜牛乳及び乳製品＞ （液状乳類） 加工乳 低脂肪", 42.0, 3.8, 1.0, 5.5, 0.2, "乳製品"], ["ヨーグルト（低脂肪無糖）", 100, "13053", "＜牛乳及び乳製品＞ （発酵乳・乳酸菌飲料） ヨーグルト 低脂肪無糖", 40.0, 3.7, 1.0, 5.2, 0.1, "乳製品"], ["モッツァレラチーズ", 30, "13056", "＜牛乳及び乳製品＞ （チーズ類） ナチュラルチーズ モッツァレラ", 269.0, 18.4, 19.9, 4.2, 0.2, "乳製品"], ["カッテージチーズ", 50, "13033", "＜牛乳及び乳製品＞ （チーズ類） ナチュラルチーズ カテージ", 99.0, 13.3, 4.5, 1.9, 1.0, "乳製品"], ["いちご（生）", 100, "07012", "いちご 生", 31.0, 0.9, 0.1, 8.5, 0.0, "果物"], ["キウイフルーツ（緑肉種・生）", 80, "07054", "キウイフルーツ 緑肉種 生", 51.0, 1.0, 0.2, 13.4, 0.0, "果物"], ["オレンジ（ネーブル・生）", 150, "07040", "（かんきつ類） オレンジ ネーブル 砂じょう 生", 48.0, 0.9, 0.1, 11.8, 0.0, "果物"], ["かき（甘がき・生）", 150, "07049", "かき 甘がき 生", 63.0, 0.4, 0.2, 15.9, 0.0, "果物"], ["日本なし（生）", 150, "07088", "（なし類） 日本なし 生", 38.0, 0.3, 0.1, 11.3, 0.0, "果物"], ["ぶどう（皮つき・生）", 100, "07178", "ぶどう 皮つき 生", 69.0, 0.6, 0.2, 16.9, 0.0, "果物"], ["もも（白肉種・生）", 150, "07136", "（もも類） もも 白肉種 生", 38.0, 0.6, 0.1, 10.2, 0.0, "果物"], ["パインアップル（生）", 100, "07097", "パインアップル 生", 54.0, 0.6, 0.1, 13.7, 0.0, "果物"], ["すいか（赤肉種・生）", 200, "07077", "すいか 赤肉種 生", 41.0, 0.6, 0.1, 9.5, 0.0, "果物"], ["アボカド（生）", 100, "07006", "アボカド 生", 176.0, 2.1, 17.5, 7.9, 0.0, "果物"], ["牛飯の具", 150, "18031", "和風料理 煮物類 牛飯の具", 122.0, 4.1, 9.4, 6.4, 1.0, "調理済み"], ["筑前煮", 150, "18035", "和風料理 煮物類 筑前煮", 85.0, 4.4, 3.5, 10.2, 1.1, "調理済み"], ["ひじきのいため煮", 50, "18037", "和風料理 煮物類 ひじきのいため煮", 75.0, 3.1, 4.0, 9.9, 1.4, "調理済み"], ["切り干し大根の煮物", 50, "18032", "和風料理 煮物類 切り干し大根の煮物", 48.0, 2.3, 2.5, 5.7, 0.9, "調理済み"], ["チキンカレー", 200, "18040", "洋風料理 カレー類 チキンカレー", 131.0, 5.6, 8.8, 8.4, 1.4, "調理済み"], ["ビーフシチュー", 200, "18011", "洋風料理 シチュー類 ビーフシチュー", 153.0, 4.1, 12.6, 7.1, 1.0, "調理済み"], ["ポテトコロッケ", 70, "18018", "洋風料理 コロッケ類 ポテトコロッケ", 226.0, 5.3, 12.6, 25.2, 0.7, "調理済み"], ["えびフライ", 60, "18020", "洋風料理 フライ類 えびフライ", 236.0, 15.9, 11.6, 20.5, 0.9, "調理済み"], ["メンチカツ", 80, "18022", "洋風料理 フライ類 メンチカツ", 273.0, 10.7, 18.7, 18.7, 0.9, "調理済み"], ["しゅうまい", 60, "18012", "中国料理 点心類 しゅうまい", 191.0, 9.1, 9.2, 19.5, 1.3, "調理済み"], ["酢豚", 150, "18047", "中国料理 菜類 酢豚", 77.0, 4.6, 3.3, 7.6, 0.5, "調理済み"], ["八宝菜", 150, "18048", "中国料理 菜類 八宝菜", 64.0, 5.8, 3.2, 3.8, 0.8, "調理済み"], ["麻婆豆腐", 150, "18049", "中国料理 菜類 麻婆豆腐", 104.0, 7.8, 6.8, 3.8, 1.0, "調理済み"], ["えびピラフ", 250, "18014", "洋風料理 その他 えびピラフ", 146.0, 3.3, 2.3, 29.8, 1.4, "調理済み"], ["コーンクリームスープ", 200, "18005", "洋風料理 スープ類 コーンクリームスープ コーンクリームスープ", 62.0, 1.7, 2.6, 8.5, 0.9, "調理済み"], ["あんパン（こしあん）", 80, "15069", "＜菓子パン類＞ あんパン こしあん入り", 267.0, 6.8, 3.6, 53.5, 0.3, "間食"], ["メロンパン", 80, "15132", "＜菓子パン類＞ メロンパン", 349.0, 8.0, 10.5, 59.9, 0.5, "間食"], ["カレーパン", 100, "15127", "＜菓子パン類＞ カレーパン 皮及び具", 302.0, 6.6, 18.3, 32.3, 1.2, "間食"], ["肉まん", 100, "15035", "＜和生菓子・和半生菓子類＞ まんじゅう 中華まんじゅう 肉まん", 242.0, 10.0, 5.1, 43.4, 1.2, "間食"], ["大福もち（こしあん）", 60, "15023", "＜和生菓子・和半生菓子類＞ 大福もち こしあん入り", 223.0, 4.6, 0.5, 53.2, 0.1, "間食"], ["どら焼（つぶしあん）", 60, "15027", "＜和生菓子・和半生菓子類＞ どら焼 つぶしあん入り", 292.0, 6.6, 3.2, 57.9, 0.4, "間食"], ["しょうゆせんべい", 20, "15060", "＜和干菓子類＞ 米菓 しょうゆせんべい", 368.0, 7.3, 1.0, 83.9, 1.3, "間食"], ["ポテトチップス", 60, "15103", "＜スナック類＞ ポテトチップス ポテトチップス", 541.0, 4.7, 35.2, 54.7, 1.0, "間食"], ["シュークリーム", 60, "15073", "＜ケーキ・ペストリー類＞ シュークリーム", 211.0, 6.0, 11.4, 25.5, 0.2, "間食"], ["ショートケーキ（いちご）", 100, "15170", "＜ケーキ・ペストリー類＞ ショートケーキ いちご", 314.0, 6.9, 14.7, 42.7, 0.2, "間食"], ["イーストドーナッツ（プレーン）", 60, "15077", "＜ケーキ・ペストリー類＞ ドーナッツ イーストドーナッツ プレーン", 379.0, 7.2, 20.2, 43.9, 0.8, "間食"], ["カスタードプリン", 80, "15086", "＜デザート菓子類＞ カスタードプリン", 116.0, 5.7, 5.5, 14.0, 0.2, "間食"], ["アイスクリーム（普通脂肪）", 100, "13043", "＜牛乳及び乳製品＞ （アイスクリーム類） アイスクリーム 普通脂肪", 178.0, 3.9, 8.0, 23.2, 0.3, "間食"], ["ラクトアイス（低脂肪）", 100, "13046", "＜牛乳及び乳製品＞ （アイスクリーム類） ラクトアイス 低脂肪", 108.0, 1.8, 2.0, 20.6, 0.1, "間食"], ["らっかせい（いり）", 25, "05035", "らっかせい 大粒種 いり", 613.0, 25.0, 49.6, 21.3, 0.0, "間食"], ["ほうじ茶（浸出液）", 200, "16040", "＜茶類＞ （緑茶類） ほうじ茶 浸出液", 0.0, 0, 0.0, 0.1, 0.0, "飲み物"], ["麦茶（浸出液）", 200, "16055", "＜その他＞ 麦茶 浸出液", 1.0, 0, 0.0, 0.3, 0.0, "飲み物"], ["紅茶（浸出液）", 200, "16044", "＜茶類＞ （発酵茶類） 紅茶 浸出液", 1.0, 0.1, 0.0, 0.1, 0.0, "飲み物"], ["コーラ", 350, "16053", "＜その他＞ （炭酸飲料類） コーラ", 46.0, 0.1, 0, 11.4, 0.0, "飲み物"], ["スポーツドリンク", 500, "16057", "＜その他＞ スポーツドリンク", 21.0, 0.0, 0, 5.1, 0.1, "飲み物"], ["オレンジジュース（濃縮還元）", 200, "07044", "（かんきつ類） オレンジ バレンシア 果実飲料 50%果汁入り飲料", 46.0, 0.4, 0.2, 10.8, 0.0, "飲み物"], ["りんごジュース（濃縮還元）", 200, "07150", "りんご 果実飲料 濃縮還元ジュース", 47.0, 0.1, 0.2, 11.4, 0.0, "飲み物"], ["清酒（普通酒）", 180, "16001", "＜アルコール飲料類＞ （醸造酒類） 清酒 普通酒", 107.0, 0.4, 0, 4.9, 0.0, "飲み物"], ["赤ワイン", 120, "16011", "＜アルコール飲料類＞ （醸造酒類） ぶどう酒 赤", 68.0, 0.2, 0, 1.5, 0.0, "飲み物"], ["缶チューハイ（レモン風味）", 350, "16059", "＜アルコール飲料類＞ （混成酒類） 缶チューハイ レモン風味", 51.0, 0.0, 0, 2.9, 0.0, "飲み物"], ["こいくちしょうゆ", 15, "17007", "＜調味料類＞ （しょうゆ類） こいくちしょうゆ", 76.0, 7.7, 0.0, 7.9, 14.5, "調味料"], ["米みそ（淡色辛みそ）", 18, "17045", "＜調味料類＞ （みそ類） 米みそ 淡色辛みそ", 182.0, 12.5, 6.0, 21.9, 12.4, "調味料"], ["マヨネーズ（全卵型）", 12, "17042", "＜調味料類＞ （ドレッシング類） 半固形状ドレッシング マヨネーズ 全卵型", 668.0, 1.4, 76.0, 3.6, 1.9, "調味料"], ["和風ドレッシング", 15, "17116", "＜調味料類＞ （ドレッシング類） 分離液状ドレッシング 和風ドレッシング 分離液状", 179.0, 1.9, 14.5, 9.3, 3.5, "調味料"], ["ごまドレッシング", 15, "17117", "＜調味料類＞ （ドレッシング類） 乳化液状ドレッシング ごまドレッシング", 399.0, 2.7, 38.3, 15.0, 4.4, "調味料"], ["トマトケチャップ", 15, "17036", "＜調味料類＞ （トマト加工品類） トマトケチャップ", 104.0, 1.6, 0.2, 27.6, 3.1, "調味料"], ["中濃ソース", 15, "17002", "＜調味料類＞ （ウスターソース類） 中濃ソース", 129.0, 0.8, 0.1, 30.9, 5.8, "調味料"], ["めんつゆ（ストレート）", 50, "17029", "＜調味料類＞ （だし類） めんつゆ ストレート", 44.0, 2.2, 0.0, 8.7, 3.3, "調味料"], ["焼き肉のたれ", 20, "17113", "＜調味料類＞ （調味ソース類） 焼き肉のたれ", 164.0, 4.3, 2.2, 32.3, 8.3, "調味料"], ["カレールウ", 20, "17051", "＜調味料類＞ （ルウ類） カレールウ", 474.0, 6.5, 34.1, 44.7, 10.6, "調味料"], ["いちごジャム（低糖度）", 20, "07014", "いちご ジャム 低糖度", 194.0, 0.5, 0.1, 48.4, 0.0, "調味料"], ["はちみつ", 10, "03022", "（その他） はちみつ", 329.0, 0.3, 0, 81.9, 0.0, "調味料"], ["有塩バター", 10, "14017", "（バター類） 無発酵バター 有塩バター", 700.0, 0.6, 81.0, 0.2, 1.9, "調味料"], ["オリーブ油", 12, "14001", "（植物油脂類） オリーブ油", 894.0, 0.0, 100.0, 0.0, 0.0, "調味料"], ["ごま油", 12, "14002", "（植物油脂類） ごま油", 890.0, 0.0, 100.0, 0.0, 0.0, "調味料"], ["アーモンドチョコレート", 25, "15137", "＜チョコレート類＞ アーモンドチョコレート", 562.0, 11.4, 40.4, 43.3, 0.1, "間食"], ["ホワイトチョコレート", 25, "15115", "＜チョコレート類＞ ホワイトチョコレート", 588.0, 7.2, 39.5, 50.9, 0.2, "間食"], ["ソフトビスケット（クッキー）", 30, "15098", "＜ビスケット類＞ ビスケット ソフトビスケット", 512.0, 5.7, 27.6, 62.6, 0.6, "間食"], ["ハードビスケット", 30, "15097", "＜ビスケット類＞ ビスケット ハードビスケット", 422.0, 7.6, 10.0, 77.8, 0.8, "間食"], ["サブレ", 30, "15095", "＜ビスケット類＞ サブレ", 459.0, 6.1, 16.6, 73.5, 0.2, "間食"], ["クラッカー（オイルスプレー）", 30, "15093", "＜ビスケット類＞ クラッカー オイルスプレークラッカー", 481.0, 8.5, 22.5, 63.9, 1.5, "間食"], ["ウエハース", 20, "15092", "＜ビスケット類＞ ウエハース", 439.0, 7.6, 13.6, 75.3, 1.2, "間食"], ["コーンスナック", 60, "15102", "＜スナック類＞ コーンスナック", 516.0, 5.2, 27.1, 65.3, 1.2, "間食"], ["成形ポテトチップス", 60, "15104", "＜スナック類＞ ポテトチップス 成形ポテトチップス", 515.0, 5.8, 32.0, 57.3, 0.9, "間食"], ["小麦粉あられ", 30, "15101", "＜スナック類＞ 小麦粉あられ", 472.0, 7.6, 19.5, 68.8, 1.8, "間食"], ["揚げせんべい", 20, "15057", "＜和干菓子類＞ 米菓 揚げせんべい", 458.0, 5.6, 17.4, 71.3, 1.2, "間食"], ["あられ（米菓）（純アルコール約0.1g／30ml・八訂アルコール量から計算）", 30, "15059", "＜和干菓子類＞ 米菓 あられ", 378.0, 7.5, 1.0, 84.9, 1.7, "間食"], ["南部せんべい（ごま入り）", 30, "15051", "＜和干菓子類＞ 小麦粉せんべい 南部せんべい ごま入り", 423.0, 11.2, 11.1, 72.0, 1.1, "間食"], ["かりんとう（黒）", 30, "15045", "＜和干菓子類＞ かりんとう 黒", 420.0, 7.5, 11.6, 76.3, 0.0, "間食"], ["芋かりんとう", 30, "15042", "＜和干菓子類＞ 芋かりんとう", 465.0, 1.4, 20.6, 71.3, 0.0, "間食"], ["あめ玉", 10, "15041", "＜和干菓子類＞ あめ玉", 385.0, 0.0, 0.0, 97.5, 0.0, "間食"], ["キャラメル", 20, "15105", "＜キャンデー類＞ キャラメル", 426.0, 4.0, 11.7, 77.9, 0.3, "間食"], ["ゼリーキャンデー（グミ）", 30, "15107", "＜キャンデー類＞ ゼリーキャンデー", 334.0, 0.0, 0.0, 83.9, 0.0, "間食"], ["マシュマロ", 30, "15113", "＜キャンデー類＞ マシュマロ", 324.0, 2.1, 0.0, 79.3, 0.0, "間食"], ["ラムネ", 20, "15106", "＜キャンデー類＞ ラムネ", 373.0, 0.0, 0.5, 92.2, 0.2, "間食"], ["オレンジゼリー", 100, "15087", "＜デザート菓子類＞ ゼリー オレンジ", 80.0, 2.1, 0.1, 19.8, 0.0, "間食"], ["こんにゃくゼリー", 20, "15142", "＜デザート菓子類＞ こんにゃくゼリー", 65.0, 0.0, 0.1, 16.4, 0.1, "間食"], ["牛乳寒天", 100, "15136", "＜デザート菓子類＞ 牛乳寒天", 61.0, 1.1, 1.3, 12.2, 0.0, "間食"], ["ババロア", 80, "15091", "＜デザート菓子類＞ ババロア", 204.0, 5.6, 12.9, 19.9, 0.1, "間食"], ["ベイクドチーズケーキ", 80, "15134", "＜ケーキ・ペストリー類＞ チーズケーキ ベイクドチーズケーキ", 299.0, 8.5, 21.2, 23.3, 0.5, "間食"], ["バターケーキ", 50, "15082", "＜ケーキ・ペストリー類＞ バターケーキ", 422.0, 5.8, 25.3, 48.0, 0.6, "間食"], ["ホットケーキ", 100, "15083", "＜ケーキ・ペストリー類＞ ホットケーキ", 253.0, 7.7, 5.4, 45.3, 0.7, "間食"], ["アップルパイ", 80, "15080", "＜ケーキ・ペストリー類＞ パイ アップルパイ", 294.0, 4.0, 17.5, 32.8, 0.4, "間食"], ["スポンジケーキ", 50, "15074", "＜ケーキ・ペストリー類＞ スポンジケーキ", 283.0, 7.9, 7.5, 52.1, 0.2, "間食"], ["クリームパン", 80, "15070", "＜菓子パン類＞ クリームパン", 286.0, 7.9, 7.4, 48.3, 0.4, "間食"], ["ジャムパン", 80, "15071", "＜菓子パン類＞ ジャムパン", 285.0, 5.3, 3.9, 58.1, 0.3, "間食"], ["チョココロネ", 80, "15072", "＜菓子パン類＞ チョココロネ", 320.0, 5.8, 15.3, 44.4, 0.4, "間食"], ["揚げパン", 80, "15125", "＜菓子パン類＞ 揚げパン", 369.0, 8.7, 18.7, 43.5, 1.1, "間食"], ["カステラ", 50, "15009", "＜和生菓子・和半生菓子類＞ カステラ", 313.0, 7.1, 5.0, 61.8, 0.2, "間食"], ["練りようかん", 50, "15038", "＜和生菓子・和半生菓子類＞ ようかん 練りようかん", 289.0, 3.6, 0.2, 69.9, 0.0, "間食"], ["水ようかん", 80, "15039", "＜和生菓子・和半生菓子類＞ ようかん 水ようかん", 168.0, 2.6, 0.2, 39.9, 0.1, "間食"], ["蒸しまんじゅう（こしあん）", 50, "15033", "＜和生菓子・和半生菓子類＞ まんじゅう 蒸しまんじゅう こしあん入り", 254.0, 4.6, 0.5, 59.5, 0.2, "間食"], ["もなか（こしあん）", 40, "15036", "＜和生菓子・和半生菓子類＞ もなか こしあん入り", 277.0, 4.9, 0.3, 65.5, 0.0, "間食"], ["くし団子（あん）", 60, "15018", "＜和生菓子・和半生菓子類＞ くし団子 あん こしあん入り", 198.0, 3.8, 0.4, 45.4, 0.1, "間食"], ["みたらし団子（純アルコール約0.1g／60ml・八訂アルコール量から計算）", 60, "15019", "＜和生菓子・和半生菓子類＞ くし団子 みたらし", 194.0, 3.2, 0.4, 44.9, 0.6, "間食"], ["今川焼（こしあん）", 80, "15005", "＜和生菓子・和半生菓子類＞ 今川焼 こしあん入り", 217.0, 4.5, 1.1, 48.3, 0.1, "間食"], ["甘納豆（あずき）", 30, "15001", "＜和生菓子・和半生菓子類＞ 甘納豆 あずき", 283.0, 3.4, 0.3, 69.5, 0.1, "間食"], ["くるみ（いり）", 25, "05014", "くるみ いり", 713.0, 14.6, 68.8, 11.7, 0.0, "間食"], ["カシューナッツ（フライ・味付け）", 25, "05005", "カシューナッツ フライ 味付け", 591.0, 19.8, 47.6, 26.7, 0.6, "間食"], ["ピスタチオ（いり・味付け）", 25, "05026", "ピスタチオ いり 味付け", 617.0, 17.4, 56.1, 20.9, 0.7, "間食"], ["マカダミアナッツ（いり・味付け）", 25, "05031", "マカダミアナッツ いり 味付け", 751.0, 8.3, 76.7, 12.2, 0.5, "間食"], ["干しぶどう", 30, "07117", "ぶどう 干しぶどう", 324.0, 2.7, 0.2, 80.3, 0.0, "間食"], ["プルーン（乾）", 30, "07082", "（すもも類） プルーン 乾", 211.0, 2.4, 0.2, 62.3, 0.0, "間食"], ["ドライマンゴー", 30, "07179", "マンゴー ドライマンゴー", 339.0, 3.1, 0.7, 84.9, 0.0, "間食"], ["干しがき", 40, "07051", "かき 干しがき", 274.0, 1.5, 1.7, 71.3, 0.0, "間食"], ["アイスミルク", 100, "13044", "＜牛乳及び乳製品＞ （アイスクリーム類） アイスミルク", 167.0, 3.4, 6.4, 23.9, 0.2, "間食"], ["ソフトクリーム", 100, "13047", "＜牛乳及び乳製品＞ （アイスクリーム類） ソフトクリーム", 146.0, 3.8, 5.6, 20.1, 0.2, "間食"], ["発泡酒（純アルコール約14.7g／350ml・八訂アルコール量から計算）", 350, "16009", "＜アルコール飲料類＞ （醸造酒類） 発泡酒", 44.0, 0.1, 0.0, 3.6, 0.0, "飲み物"], ["黒ビール（純アルコール約14.7g／350ml・八訂アルコール量から計算）", 350, "16007", "＜アルコール飲料類＞ （醸造酒類） ビール 黒", 45.0, 0.4, 0.0, 3.6, 0.0, "飲み物"], ["白ワイン（純アルコール約10.9g／120ml・八訂アルコール量から計算）", 120, "16010", "＜アルコール飲料類＞ （醸造酒類） ぶどう酒 白", 75.0, 0.1, 0.0, 2.0, 0.0, "飲み物"], ["ロゼワイン（純アルコール約10.2g／120ml・八訂アルコール量から計算）", 120, "16012", "＜アルコール飲料類＞ （醸造酒類） ぶどう酒 ロゼ", 71.0, 0.1, 0.0, 4.0, 0.0, "飲み物"], ["純米酒（純アルコール約22.1g／180ml・八訂アルコール量から計算）", 180, "16002", "＜アルコール飲料類＞ （醸造酒類） 清酒 純米酒", 102.0, 0.4, 0.0, 3.6, 0.0, "飲み物"], ["単式蒸留しょうちゅう（原液）（純アルコール約12.3g／60ml・八訂アルコール量から計算）", 60, "16015", "＜アルコール飲料類＞ （蒸留酒類） しょうちゅう 単式蒸留しょうちゅう", 144.0, 0.0, 0.0, 0.0, 0.0, "飲み物"], ["連続式蒸留しょうちゅう（原液）（純アルコール約17.4g／60ml・八訂アルコール量から計算）", 60, "16014", "＜アルコール飲料類＞ （蒸留酒類） しょうちゅう 連続式蒸留しょうちゅう", 203.0, 0.0, 0.0, 0.0, 0.0, "飲み物"], ["ウイスキー（シングル）（純アルコール約10.0g／30ml・八訂アルコール量から計算）", 30, "16016", "＜アルコール飲料類＞ （蒸留酒類） ウイスキー", 234.0, 0.0, 0.0, 0.0, 0.0, "飲み物"], ["梅酒（純アルコール約6.1g／60ml・八訂アルコール量から計算）", 60, "16022", "＜アルコール飲料類＞ （混成酒類） 梅酒", 155.0, 0.1, 0.0, 20.7, 0.0, "飲み物"], ["サイダー", 350, "16054", "＜その他＞ （炭酸飲料類） サイダー", 41.0, 0.0, 0.0, 10.2, 0.0, "飲み物"], ["果実色炭酸飲料", 350, "16052", "＜その他＞ （炭酸飲料類） 果実色飲料", 51.0, 0.0, 0.0, 12.8, 0.0, "飲み物"], ["コーヒー飲料（乳成分入り・加糖）", 200, "16047", "＜コーヒー・ココア類＞ コーヒー コーヒー飲料 乳成分入り 加糖", 38.0, 0.7, 0.3, 8.2, 0.1, "飲み物"], ["甘酒", 150, "16050", "＜その他＞ 甘酒", 76.0, 1.7, 0.1, 18.3, 0.2, "飲み物"], ["ビール風味炭酸飲料（ノンアルコール）", 350, "16058", "＜その他＞ （炭酸飲料類） ビール風味炭酸飲料", 5.0, 0.1, 0.0, 1.2, 0.0, "飲み物"], ["ウーロン茶（浸出液）", 500, "16042", "＜茶類＞ （発酵茶類） ウーロン茶 浸出液", 0.0, 0.0, 0.0, 0.1, 0.0, "飲み物"], ["玄米茶（浸出液）", 200, "16041", "＜茶類＞ （緑茶類） 玄米茶 浸出液", 0.0, 0.0, 0.0, 0.0, 0.0, "飲み物"], ["玉露（浸出液）", 100, "16034", "＜茶類＞ （緑茶類） 玉露 浸出液", 5.0, 1.3, 0.0, 0.0, 0.0, "飲み物"], ["ミルクココア（粉末）", 20, "16049", "＜コーヒー・ココア類＞ ココア ミルクココア", 400.0, 7.4, 6.8, 80.4, 0.7, "飲み物"], ["カップめん 塩味（調理後全体）", 400, "01201", "こむぎ ［即席めん類］ 中華スタイル即席カップめん 油揚げ 塩味 調理後全体 （添付調味料等を含むもの）", 92.0, 2.5, 4.2, 13.2, 1.3, "主食"], ["カップ焼きそば（調理後全体）", 200, "01202", "こむぎ ［即席めん類］ 中華スタイル即席カップめん 油揚げ 焼きそば 調理後全体 （添付調味料等を含むもの）", 222.0, 5.0, 11.3, 34.2, 2.3, "主食"], ["即席中華めん 非油揚げ（調理後全体）", 400, "01199", "こむぎ ［即席めん類］ 即席中華めん 非油揚げ 調理後全体 （添付調味料等を含むもの）", 93.0, 3.0, 0.8, 18.7, 1.1, "主食"]];
+// 個数・本数で食べる食品の単位と1単位あたりの標準重量（g、可食部の目安）
+const UNITS={"食パン": ["枚", 60], "もち": ["個", 50], "おにぎり（塩むすび）": ["個", 100], "まぐろ缶詰（油漬フレーク・ライト）": ["缶", 70], "鶏卵（全卵・生）": ["個", 50], "糸引き納豆": ["パック", 40], "木綿豆腐": ["丁", 300], "絹ごし豆腐": ["丁", 300], "生揚げ（厚揚げ）": ["枚", 100], "豆乳": ["本", 200], "普通牛乳": ["杯", 200], "ヨーグルト（全脂無糖）": ["個", 100], "ヨーグルト（無脂肪無糖）": ["個", 100], "プロセスチーズ": ["枚", 20], "とん汁": ["杯", 200], "合いびきハンバーグ": ["個", 120], "ぎょうざ": ["個", 20], "バナナ（生）": ["本", 100], "りんご（皮つき・生）": ["個", 150], "うんしゅうみかん（じょうのう・生）": ["個", 80], "ビール（淡色）": ["本", 350], "せん茶（浸出液）": ["杯", 200], "コーヒー（浸出液）": ["杯", 200], "ロールパン": ["個", 30], "全粒粉パン": ["枚", 60], "ベーグル": ["個", 90], "クロワッサン": ["個", 50], "ベーコン（ばら）": ["枚", 20], "ロースハム": ["枚", 20], "ウインナーソーセージ": ["本", 20], "焼き竹輪": ["本", 30], "はんぺん": ["枚", 50], "さつま揚げ": ["個", 50], "ゆで卵": ["個", 50], "目玉焼き": ["個", 50], "油揚げ（生）": ["枚", 30], "がんもどき": ["個", 50], "きゅうり（生）": ["本", 100], "たまねぎ（生）": ["個", 200], "にんじん（皮つき・生）": ["本", 150], "青ピーマン（生）": ["個", 30], "なす（生）": ["個", 80], "さつまいも（皮つき・蒸し）": ["本", 150], "じゃがいも（皮なし・生）": ["個", 150], "スイートコーン（ゆで）": ["本", 150], "アスパラガス（ゆで）": ["本", 20], "オクラ（ゆで）": ["本", 10], "生しいたけ（生）": ["個", 20], "焼きのり": ["枚", 3], "梅干し（調味漬）": ["個", 10], "低脂肪加工乳": ["杯", 200], "ヨーグルト（低脂肪無糖）": ["個", 100], "いちご（生）": ["個", 10], "キウイフルーツ（緑肉種・生）": ["個", 80], "オレンジ（ネーブル・生）": ["個", 150], "かき（甘がき・生）": ["個", 150], "日本なし（生）": ["個", 200], "もも（白肉種・生）": ["個", 200], "アボカド（生）": ["個", 100], "ポテトコロッケ": ["個", 70], "えびフライ": ["本", 30], "メンチカツ": ["個", 80], "しゅうまい": ["個", 20], "コーンクリームスープ": ["杯", 200], "あんパン（こしあん）": ["個", 80], "メロンパン": ["個", 80], "カレーパン": ["個", 100], "肉まん": ["個", 100], "大福もち（こしあん）": ["個", 60], "どら焼（つぶしあん）": ["個", 60], "しょうゆせんべい": ["枚", 10], "シュークリーム": ["個", 60], "ショートケーキ（いちご）": ["個", 100], "イーストドーナッツ（プレーン）": ["個", 60], "カスタードプリン": ["個", 80], "アイスクリーム（普通脂肪）": ["個", 100], "ラクトアイス（低脂肪）": ["個", 100], "ほうじ茶（浸出液）": ["杯", 200], "麦茶（浸出液）": ["杯", 200], "紅茶（浸出液）": ["杯", 200], "コーラ": ["本", 350], "スポーツドリンク": ["本", 500], "オレンジジュース（濃縮還元）": ["杯", 200], "りんごジュース（濃縮還元）": ["杯", 200], "清酒（普通酒）": ["杯", 180], "赤ワイン": ["杯", 120], "缶チューハイ（レモン風味）": ["本", 350], "ソフトビスケット（クッキー）": ["枚", 10], "ハードビスケット": ["枚", 10], "サブレ": ["枚", 15], "クラッカー（オイルスプレー）": ["枚", 10], "ウエハース": ["枚", 10], "コーンスナック": ["袋", 60], "成形ポテトチップス": ["袋", 60], "揚げせんべい": ["枚", 10], "南部せんべい（ごま入り）": ["枚", 15], "あめ玉": ["個", 5], "キャラメル": ["個", 5], "マシュマロ": ["個", 5], "オレンジゼリー": ["個", 100], "こんにゃくゼリー": ["個", 20], "牛乳寒天": ["個", 100], "ババロア": ["個", 80], "ベイクドチーズケーキ": ["個", 80], "ホットケーキ": ["枚", 100], "アップルパイ": ["個", 80], "クリームパン": ["個", 80], "ジャムパン": ["個", 80], "チョココロネ": ["個", 80], "揚げパン": ["個", 80], "カステラ": ["切れ", 50], "水ようかん": ["個", 80], "蒸しまんじゅう（こしあん）": ["個", 50], "もなか（こしあん）": ["個", 40], "くし団子（あん）": ["本", 60], "みたらし団子（純アルコール約0.1g／60ml・八訂アルコール量から計算）": ["本", 60], "今川焼（こしあん）": ["個", 80], "プルーン（乾）": ["個", 10], "干しがき": ["個", 40], "アイスミルク": ["個", 100], "ソフトクリーム": ["個", 100], "発泡酒（純アルコール約14.7g／350ml・八訂アルコール量から計算）": ["本", 350], "黒ビール（純アルコール約14.7g／350ml・八訂アルコール量から計算）": ["本", 350], "白ワイン（純アルコール約10.9g／120ml・八訂アルコール量から計算）": ["杯", 120], "ロゼワイン（純アルコール約10.2g／120ml・八訂アルコール量から計算）": ["杯", 120], "純米酒（純アルコール約22.1g／180ml・八訂アルコール量から計算）": ["杯", 180], "単式蒸留しょうちゅう（原液）（純アルコール約12.3g／60ml・八訂アルコール量から計算）": ["杯", 60], "連続式蒸留しょうちゅう（原液）（純アルコール約17.4g／60ml・八訂アルコール量から計算）": ["杯", 60], "ウイスキー（シングル）（純アルコール約10.0g／30ml・八訂アルコール量から計算）": ["杯", 30], "梅酒（純アルコール約6.1g／60ml・八訂アルコール量から計算）": ["杯", 60], "サイダー": ["本", 350], "果実色炭酸飲料": ["本", 350], "コーヒー飲料（乳成分入り・加糖）": ["本", 200], "甘酒": ["杯", 150], "ビール風味炭酸飲料（ノンアルコール）": ["本", 350], "ウーロン茶（浸出液）": ["本", 500], "玄米茶（浸出液）": ["杯", 200], "玉露（浸出液）": ["杯", 100]};
+let sex='m',pal=1,act='base',meal=(function(){const h=new Date().getHours();return h<10?'朝':h<15?'昼':h<17?'間食':'夕';})(),editingId=null,cat='すべて';
+const CATS=['すべて','主食','主菜','副菜','乳製品','果物','調理済み','間食','飲み物','調味料','ラーメン','外食・コンビニ','登録食品'];
+const foodMode={}; // foodId -> 'unit' | 'g'
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function seg(id,fn){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');fn(b.dataset.v);calc();});}
+seg('sex',v=>{sex=v;saveProfile();});seg('pal',v=>{pal=+v;saveProfile();});seg('act',v=>{act=v;saveProfile();});seg('meal',v=>meal=v);
+document.querySelectorAll('#meal button').forEach(b=>b.classList.toggle('on',b.dataset.v===meal));
+['age','height','weight'].forEach(id=>$(id).oninput=()=>{saveProfile();calc();});
+const today=new Date();const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+$('date').value=iso(today);$('date').onchange=calc;
+let mem={};
+const lsOK=(()=>{try{localStorage.setItem('__t','1');localStorage.removeItem('__t');return true;}catch(e){return false;}})();
+function load(key,def){if(key in mem)return mem[key];if(lsOK){try{const v=localStorage.getItem(key);if(v!=null)return mem[key]=JSON.parse(v);}catch(e){}}return mem[key]=def;}
+function saveKey(key,v){mem[key]=v;if(lsOK){try{localStorage.setItem(key,JSON.stringify(v));}catch(e){}}}
+// ---- あなたの目安：保存・復元・折りたたみ（初回は開いた状態、保存済みなら折りたたんで開始）----
+const PROFILE_KEY='nutrition-tool-profile';
+function saveProfile(){saveKey(PROFILE_KEY,{sex,pal,act,age:+$('age').value,height:+$('height').value,weight:+$('weight').value});}
+function setProfileOpen(open){
+ const body=$('profileBody'),btn=$('profileToggle'),sum=$('profileSummary');
+ if(body)body.style.display=open?'':'none';
+ if(sum)sum.style.display=open?'none':'';
+ if(btn){btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?'閉じる':'目安を変更する';}
+}
+(function initProfile(){
+ const saved=load(PROFILE_KEY,null);
+ const valid=saved&&typeof saved==='object'&&!Array.isArray(saved);
+ if(valid){
+  if(saved.sex==='m'||saved.sex==='f')sex=saved.sex;
+  if([0,1,2].includes(saved.pal))pal=saved.pal;
+  if(['base','active','train'].includes(saved.act))act=saved.act;
+  const clamp=(v,lo,hi,def)=>{const n=+v;return isFinite(n)?Math.max(lo,Math.min(hi,Math.round(n))):def;};
+  $('age').value=clamp(saved.age,18,85,40);
+  $('height').value=clamp(saved.height,140,195,170);
+  $('weight').value=clamp(saved.weight,40,110,65);
+  const mark=(id,val)=>document.querySelectorAll('#'+id+' button').forEach(b=>b.classList.toggle('on',b.dataset.v===String(val)));
+  mark('sex',sex);mark('pal',pal);mark('act',act);
+ }
+ setProfileOpen(!valid);
+ const btn=$('profileToggle');
+ if(btn)btn.onclick=()=>setProfileOpen(btn.getAttribute('aria-expanded')!=='true');
 })();
-</script>
-</body>
-</html>
+// 組み込み食品を統一形式へ: {id,name,def(初期g),meta,kcal,pro,fat,carb,salt} 栄養は100gあたり
+// 外食・コンビニ定番メニュー: [店名＋メニュー名, 単位, kcal, たんぱく質, 脂質, 炭水化物, 食塩相当量, 公式URL, 注記]（1食/1個あたり、各社公式表示2026年12月確認。null=公式非公表）
+const OUTFOODS_RAW=[["吉野家 牛丼 並盛", "食", 633, 19.6, 23.6, 88.2, 2.5, "http://yoshinoya.com/pdf/allergy", "吉野家メニュー情報267号・2026年12月25日現在。調味料類は含みません"], ["吉野家 豚丼 並盛", "食", 576, 14.4, 18.6, 88.1, 2.3, "http://yoshinoya.com/pdf/allergy", "吉野家メニュー情報267号・2026年12月25日現在"], ["吉野家 黒カレー 並盛", "食", 480, 8.2, 6.4, 100.5, 3.1, "http://yoshinoya.com/pdf/allergy", "吉野家メニュー情報267号・2026年12月25日現在"], ["すき家 牛丼 並盛", "食", 695, 21.7, 23.4, 99.8, 2.4, "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf", "2026年12月22日更新。調味料類は含みません"], ["すき家 まぐろたたき丼 並盛", "食", 581, 27.6, 9.6, 95.2, 1.4, "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf", "2026年12月22日更新"], ["すき家 旨だしとりそぼろ丼 並盛", "食", 673, 30.6, 14.4, 104.8, 3.4, "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf", "2026年12月22日更新"], ["松屋 牛めし 並盛（みそ汁込み）", "食", 670, 18.8, 27.2, 85.9, 3.0, "https://www.matsuyafoods.co.jp/matsuya/menu/gyumeshi/gyumeshi_hp_261013.html", "2026年12月29日現在。みそ汁込み"], ["松屋 創業ビーフカレー（みそ汁・福神漬込み）", "食", 769, 17.9, 28.8, 102.8, 4.8, "https://www.matsuyafoods.co.jp/matsuya/menu/curry/beef_hp_260728.html", "2026年12月29日現在。みそ汁・福神漬込み"], ["松屋 豚汁単品", "食", 243, 9.2, 14.9, 17.6, 3.2, "https://www.matsuyafoods.co.jp/matsuya/menu/sidemenu/sidemenu_tonjiru_hp_240716.html", "2026年12月29日現在"], ["CoCo壱番屋 ポークカレー（ライス普通300g）", "食", 701, 11.0, 18.3, 127.1, 3.4, "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf", "2026年12月24日現在"], ["CoCo壱番屋 ロースカツカレー（ライス普通300g）", "食", 1120, 27.1, 48.7, 149.5, 4.3, "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf", "2026年12月24日現在。ポークソース"], ["サイゼリヤ ミラノ風ドリア", "食", 558, null, null, null, 2.6, "https://allergy.saizeriya.co.jp/allergy", "2026年12月25日更新。たんぱく質・脂質・炭水化物は公式非公表のため0として計算します"], ["サイゼリヤ 小エビのサラダ", "食", 196, null, null, null, 1.4, "https://allergy.saizeriya.co.jp/allergy", "2026年12月25日更新。たんぱく質・脂質・炭水化物は公式非公表のため0として計算します"], ["サイゼリヤ 若鶏のディアボラ風", "食", 764, null, null, null, 2.7, "https://allergy.saizeriya.co.jp/allergy", "2026年12月25日更新。たんぱく質・脂質・炭水化物は公式非公表のため0として計算します"], ["マクドナルド ビッグマック", "個", 525, 26.1, 28.1, 41.9, 2.7, "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/", "2026年12月24日付"], ["マクドナルド てりやきマックバーガー", "個", 485, 14.2, 31.3, 37.4, 2.2, "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/", "2026年12月24日付"], ["マクドナルド チーズバーガー", "個", 310, 15.9, 13.6, 31.0, 1.9, "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/", "2026年12月24日付"], ["マクドナルド フィレオフィッシュ", "個", 338, 15.1, 14.2, 37.4, 1.6, "https://www.mcdonalds.co.jp/quality/allergy_Nutrition/nutrient/", "2026年12月24日付"], ["マクドナルド マックフライポテト M", "食", 410, 5.5, 20.0, 52.4, 0.8, "https://www.mcdonalds.co.jp/products/2020/", "2026年12月24日付"], ["マクドナルド チキンマックナゲット 5ピース", "食", 262, 15.3, 15.9, 14.4, 1.2, "https://www.mcdonalds.co.jp/products/1610/", "2026年12月24日付。ソースは含みません"], ["モスバーガー モスバーガー", "個", 372, 15.2, 17.0, 40.0, 2.3, "http://img.mos.jp/menu/pdf/nutrition.pdf", "2026年12月28日更新"], ["モスバーガー テリヤキバーガー", "個", 385, 14.3, 18.2, 41.2, 2.6, "http://img.mos.jp/menu/pdf/nutrition.pdf", "2026年12月28日更新"], ["モスバーガー モスチキン", "個", 269, 15.3, 16.6, 14.7, 1.5, "http://img.mos.jp/menu/pdf/nutrition.pdf", "2026年12月28日更新。可食部1食当たり"], ["スターバックス スターバックス ラテ Tall・ホット", "杯", 232, 11.2, 13.1, 17.4, 0.3, "https://product.starbucks.co.jp/allergy/nutrient/", "2026年12月2日更新。Tall・標準ミルク"], ["スターバックス ブリュード コーヒー Tall・ホット", "杯", 18, 1.1, 0.0, 3.3, 0.0, "https://product.starbucks.co.jp/allergy/nutrient/", "2026年12月2日更新。Tall"], ["ドトール ブレンドコーヒー M", "杯", 7, 0.2, 0.0, 1.4, 0.01, "https://allergy.doutor.co.jp/allergy_check/doutor_coffee_shop/item/detail/11001001/", "公式ページに日付表示なし"], ["ドトール ミラノサンドA 生ハム・ボンレスハム・ボローニャソーセージ", "個", 372, 15.1, 16.6, 40.7, 2.56, "https://allergy.doutor.co.jp/allergy_check/doutor_coffee_shop/item/detail/11002001", "公式ページに日付表示なし"], ["丸亀製麺 釜玉うどん（並）", "食", 367, 15.3, 7.0, 60.7, 1.9, "https://jp.marugame.com/en/menu/udon/kamatama/?filter=shop", "公式ページに版表示なし"], ["はなまるうどん かけ（小）", "食", 292, 6.1, 0.9, 65.4, 5.2, "https://www.hanamaruudon.com/assets/pdf/allergy.pdf", "2026年12月9日改定版"], ["はなまるうどん かけ（中）", "食", 573, 10.9, 1.7, 129.2, 6.8, "https://www.hanamaruudon.com/assets/pdf/allergy.pdf", "2026年12月9日改定版"], ["大戸屋 さばの炭火焼き定食（白ご飯）", "食", 870, 35.9, 47.4, null, 4.5, "https://www.ootoya.com/menu_list/info/nutrition/27284", "炭水化物は公式表示なし（糖質76.0g・食物繊維3.5gと別表示）のため0として計算します"], ["やよい軒 しょうが焼定食（白米）", "食", 717, 26.2, 37.1, 72.9, 5.0, "https://www.yayoiken.com/menu_list/view/1/672", "2026年12月17日更新表示"], ["セブン-イレブン たまごサンド", "個", 279, 5.6, 18.7, 22.4, 1.2, "https://www.sej.co.jp/products/a/item/304120", "販売地域：北陸・岐阜県・愛知県・三重県・近畿・中国・四国。地域・時期で規格が変わります"], ["ファミリーマート ファミチキ", "個", 251.7, 12.7, 15.7, 14.8, 1.3, "https://www.family.co.jp/goods/friedfoods/0253116.html", "公式ページに版表示なし"], ["ローソン 手巻おにぎり 炙り熟成紅鮭", "個", 174, 4.8, 1.9, 35.1, 1.19, "https://www.lawson.co.jp/recommend/original/detail/1532764_1996.html", "1包装あたり。地域・時期で規格が変わります"], ["ローソン からあげクン レギュラー", "食", 226, 14.4, 15.4, 7.8, 1.5, "https://www.lawson.co.jp/sp/recommend/original/detail/1390563_2168.html", "1食5個入"]];
+const OUTFOODS=OUTFOODS_RAW.map((f,i)=>({id:'o'+i,name:f[0],def:100,meta:'各社公式表示（2026年12月確認）。改定で変わる場合あり。出典：'+f[7]+' '+f[8],kcal:f[2]||0,pro:f[3]||0,fat:f[4]||0,carb:f[5]||0,salt:f[6]||0,custom:false,cat:'外食・コンビニ',serving:true,source:f[7],checked:'2026-12',unit:{label:f[1],grams:100,serving:true}}));
+
+// 公式表示のある定番商品（お菓子・ドリンク）: [商品名, 単位, kcal, たんぱく質, 脂質, 炭水化物, 食塩相当量, 公式URL, 注記, カテゴリ]（1個/1本あたり）
+const BRANDEDFOODS_RAW=[["カルビー じゃがりこ サラダ 1カップ（57g）", "カップ", 285, 4.2, 13.7, 36.1, 0.7, "https://www.calbee.co.jp/products/detail/?p=20211224132631", "カルビー公式表示（2026年12月確認）。1カップ57g当たり", "間食"], ["カルビー かっぱえびせん 1袋（77g）", "袋", 380, 5.1, 17.0, 51.6, 1.7, "https://www.calbee.co.jp/products/detail/?p=20230410102049", "カルビー公式表示（2026年12月確認）。1袋77g当たり", "間食"], ["アサヒ スーパードライ 350ml缶（アルコール5％・純アルコール14g）", "本", 147, 1.1, 0, 10.5, 0.04, "https://www.asahibeer.co.jp/", "公式表示100ml当たり42kcal等から350ml換算（2026年12月確認）。たんぱく質・食塩は表示範囲の中間値。純アルコール量は容量×度数÷100×0.8で計算", "飲み物"], ["キリン 一番搾り 糖質0 350ml缶（アルコール5％・純アルコール14g）", "本", 102, 0.7, 0, 2.1, 0.04, "https://www.kirin.co.jp/alcohol/beer/ichiban/toshitsuzero/", "キリン公式表示100ml当たり29kcal等から350ml換算（2026年12月確認）。食塩は表示範囲の上限。純アルコール量は計算値", "飲み物"], ["サントリー 金麦 350ml缶（アルコール5.5％・純アルコール15.4g）", "本", 151, 0.7, 0, 11.6, 0.04, "https://products.suntory.co.jp/beer/ingredient.html", "サントリー公式表示100ml当たり43kcal等から350ml換算（2026年12月確認）。たんぱく質は表示範囲の中間値、食塩は上限。純アルコール量は公式表示", "飲み物"], ["サントリー 角ハイボール缶 350ml（アルコール7％・純アルコール19.6g）", "本", 168, 0, 0, 7.4, 0.1, "https://products.suntory.co.jp/ingredient/ingredient01.html", "サントリー公式表示100ml当たり48kcal等から350ml換算（2026年12月確認）。純アルコール量は公式表示", "飲み物"], ["サントリー －196無糖〈ダブルレモン〉ALC.4％ 350ml缶（純アルコール11.2g）", "本", 88, 0, 0, 1.6, 0.4, "https://products.suntory.co.jp/d/4901777423633/", "サントリー公式表示100ml当たり25kcal等から350ml換算（2026年12月確認）。炭水化物・食塩は表示範囲の中間値。純アルコール量は公式表示", "飲み物"], ["サントリー －196〈ダブルレモン〉350ml缶（アルコール5％・純アルコール14g）", "本", 154, 0, 0, 13.0, 0.8, "https://products.suntory.co.jp/d/4901777435964/", "サントリー公式表示100ml当たり44kcal等から350ml換算（2026年12月確認）。食塩は表示範囲の中間値。純アルコール量は公式表示", "飲み物"], ["Newヤクルト 1本（65ml）", "本", 50, 0.8, 0.1, 11.5, 0.05, "https://www.yakult.co.jp/maintenance/products/component.html", "ヤクルト本社公式表示（2026年12月確認）。食塩は表示範囲の中間値", "飲み物"], ["明治 ザバス MILK PROTEIN 脂肪0 ココア味 1本（430ml）", "本", 191, 30.0, 0, 18.1, 0.38, "https://www.meiji.co.jp/products/sports/4902705098633.html", "明治公式表示（2026年12月確認）", "飲み物"], ["ポカリスエット 500ml（ペットボトル）", "本", 125, 0, 0, 31.0, 0.6, "http://pocarisweat.jp/products/pocarisweat/", "大塚製薬公式表示100ml当たり25kcal等から500ml換算（2026年12月確認）", "飲み物"], ["アクエリアス 500ml", "本", 90, 0, 0, 23.0, 0.5, "https://www.coca-cola.com/jp/ja/brands/aquarius/products", "日本コカ・コーラ公式表示100ml当たり18kcal等から500ml換算（2026年12月確認）", "飲み物"], ["コカ・コーラ 350ml缶", "本", 158, 0, 0, 39.6, 0, "https://release.nikkei.co.jp/attach/690044/02_202504211158.pdf", "日本コカ・コーラ公式表示100ml当たり45kcal等から350ml換算（2026年12月確認）", "飲み物"], ["ファンタ グレープ 350ml缶", "本", 140, 0, 0, 35.0, 0.04, "https://www.coca-cola.com/jp/ja/brands/fanta-old", "日本コカ・コーラ公式表示100ml当たり40kcal等から350ml換算（2026年12月確認）", "飲み物"], ["カゴメ 野菜生活100 オリジナル 1本（200ml）", "本", 67, 0.8, 0, 16.4, 0.26, "https://www.kagome.co.jp/products/drink/A7297/", "カゴメ公式表示（2026年12月確認）。食塩は表示範囲の中間値", "飲み物"]];
+const BRANDEDFOODS=BRANDEDFOODS_RAW.map((f,i)=>({id:'s'+i,name:f[0],def:100,meta:'各社公式表示（2026年12月確認）。改定で変わる場合あり。出典：'+f[7]+' '+f[8],kcal:f[2]||0,pro:f[3]||0,fat:f[4]||0,carb:f[5]||0,salt:f[6]||0,custom:false,cat:f[9],serving:true,source:f[7],checked:'2026-12',unit:{label:f[1],grams:100,serving:true}}));
+// ラーメン（種類別）: [店名＋メニュー名（種類）, 単位, kcal, たんぱく質, 脂質, 炭水化物, 食塩相当量, 公式URL, 注記]（1杯あたり、各社公式表示2026年12月確認。null=公式非公表）
+const RAMEN_RAW=[["幸楽苑 中華そば（しょうゆラーメン）", "杯", 639, 24.4, 16.6, 89.1, 9.8, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=15145", "幸楽苑公式表示"], ["幸楽苑 味噌らーめん（味噌ラーメン）", "杯", 800, 31.4, 26.4, 99.3, 10.1, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=15147", "幸楽苑公式表示"], ["幸楽苑 塩らーめん（塩ラーメン）", "杯", 619, 22.5, 17.1, 86.0, 9.9, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=15146", "幸楽苑公式表示"], ["幸楽苑 味噌とんこつらーめん（とんこつラーメン）", "杯", 1115, 45.6, 53.9, 104.5, 10.9, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=17204", "幸楽苑公式表示"], ["幸楽苑 担担麺（担々麺）", "杯", 1175, 44.7, 58.9, 111.3, 11.9, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=17179", "幸楽苑公式表示"], ["幸楽苑 塩野菜たんめん（タンメン）", "杯", 761, 27.9, 25.2, 100.9, 9.9, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=15467", "幸楽苑公式表示"], ["幸楽苑 つけめん（つけ麺）", "杯", 821, 27.9, 12.3, 137.3, 9.2, "https://stores.kourakuen.co.jp/grandmenu/info.html?id=15469", "幸楽苑公式表示"], ["日高屋 中華そば（しょうゆラーメン）", "杯", 636, null, null, null, 6.4, "https://hidakaya.hiday.co.jp/hits/ja/menu/energy.html", "日高屋公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["日高屋 味噌ラーメン", "杯", 940, null, null, null, 7.7, "https://hidakaya.hiday.co.jp/hits/ja/menu/energy.html", "日高屋公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["日高屋 とんこつラーメン", "杯", 670, null, null, null, 6.9, "https://hidakaya.hiday.co.jp/hits/ja/menu/energy.html", "日高屋公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["日高屋 野菜たっぷりタンメン", "杯", 826, null, null, null, 8.6, "https://hidakaya.hiday.co.jp/hits/ja/menu/energy.html", "日高屋公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["日高屋 汁なしラーメン（油そば系）", "杯", 956, null, null, null, 5.7, "https://hidakaya.hiday.co.jp/pdf/energy.pdf", "日高屋公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["来来軒 麻婆麺（日高屋系）", "杯", 1091, null, null, null, 6.2, "https://hidakaya.hiday.co.jp/pdf/energy.pdf", "公式表示はエネルギーと塩分相当量のみ。たんぱく質・脂質・炭水化物は公式非公表のため0として計算"], ["リンガーハット しょうゆラーメン", "杯", 479, 23.9, 11.2, 76.7, 9.5, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット みそちゃんぽん（味噌ラーメン系）", "杯", 655, 26.6, 25.5, 88.8, 8.0, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット 長崎ちゃんぽん（タンメン系）", "杯", 611, 24.3, 24.7, 81.8, 7.4, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット 野菜たっぷりちゃんぽん（タンメン系）", "杯", 759, 28.4, 35.7, 92.0, 9.3, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット 麻婆茄子の麻辣湯ちゃんぽん（マーラータン）", "杯", 721, 25.3, 33.1, 89.6, 7.6, "https://www.ringerhut.jp/quality/allergy-nutrition_value/pdf/allergy-nutrition_value_15_1.pdf?2523", "リンガーハット公式PDF（季節・地域限定系）。現在の販売は未確認"], ["リンガーハット 鶏白湯つけ麺 炭火焼き鴨肉入り", "杯", 597, 21.6, 27.4, 71.0, 6.5, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット 和風醤油つけ麺 炭火焼き鴨肉入り", "杯", 502, 19.1, 14.3, 79.1, 7.7, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["リンガーハット 肉みそまぜめん（油そば系・汁なし）", "杯", 519, 27.7, 14.5, 74.2, 4.2, "https://www.ringerhut.jp/quality/allergy-nutrition_value/", "リンガーハット公式表示"], ["魁力屋 京都背脂醤油ラーメン 並（しょうゆラーメン）", "杯", 802, null, null, null, null, "https://www.kairikiya.co.jp/menu/2", "魁力屋公式表示はエネルギーのみ。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["魁力屋 みそラーメン 並（味噌ラーメン）", "杯", 908, null, null, null, null, "https://www.kairikiya.co.jp/menu/12", "魁力屋公式表示はエネルギーのみ。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["魁力屋 京都背脂醤油 油そば 並", "杯", 849, null, null, null, null, "https://www.kairikiya.co.jp/menu/155", "魁力屋公式表示はエネルギーのみ。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["山岡家 醤油ラーメン 普通盛（しょうゆラーメン）", "杯", 1162, null, null, null, null, "https://www.yamaokaya.com/data/allergies.pdf", "山岡家公式表示はエネルギーのみ（スープをすべて飲んだ場合）。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["山岡家 味噌ラーメン 普通盛", "杯", 1196, null, null, null, null, "https://www.yamaokaya.com/data/allergies.pdf", "山岡家公式表示はエネルギーのみ（スープをすべて飲んだ場合）。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["山岡家 塩ラーメン 普通盛", "杯", 1176, null, null, null, null, "https://www.yamaokaya.com/data/allergies.pdf", "山岡家公式表示はエネルギーのみ（スープをすべて飲んだ場合）。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["山岡家 醤油つけ麺 普通盛", "杯", 1242, null, null, null, null, "https://www.yamaokaya.com/data/allergies.pdf", "山岡家公式表示はエネルギーのみ（スープをすべて飲んだ場合）。たんぱく質・脂質・炭水化物・食塩相当量は公式非公表のため0として計算"], ["一蘭 一蘭ラーメン 博多細麺ストレート 1食（とんこつラーメン・おみやげ商品）", "食", 443, 16.5, 16.3, 57.7, 7.1, "https://ichiran.com/omiyage-introduce/hoso/hoso2/", "一蘭公式表示。店舗のラーメンではなくおみやげ商品。食塩相当量の内訳はめん・やくみ1.2g、スープ5.9g"]];
+const RAMENFOODS=RAMEN_RAW.map((f,i)=>({id:'r'+i,name:f[0],def:100,meta:'各社公式表示（2026年12月確認）。改定で変わる場合あり。スープを飲む量で食塩相当量・エネルギーは変わります。出典：'+f[7]+' '+f[8],kcal:f[2]||0,pro:f[3]||0,fat:f[4]||0,carb:f[5]||0,salt:f[6]||0,custom:false,cat:'ラーメン',serving:true,source:f[7],checked:'2026-12',unit:{label:f[1],grams:100,serving:true}}));
+const BUILTIN=FOODS.map((f,i)=>({id:'b'+i,name:f[0],def:f[1],meta:'八訂 '+f[2]+' '+f[3],kcal:f[4],pro:f[5],fat:f[6],carb:f[7],salt:f[8],custom:false,cat:f[9]||'その他',unit:UNITS[f[0]]?{label:UNITS[f[0]][0],grams:UNITS[f[0]][1]}:null})).concat(OUTFOODS).concat(BRANDEDFOODS).concat(RAMENFOODS);
+function customFoods(){return load('nutrition-tool-custom',[]);}
+function allFoods(){return customFoods().concat(BUILTIN);}
+function findFood(id){return allFoods().find(f=>f.id===id);}
+function usage(){return load('nutrition-tool-usage',{});}
+const fmtQty=q=>{const v=Math.round(q*100)/100;return String(v);};
+function unitLine(f){if(!f.unit||f.unit.serving)return'';const k=f.unit.grams/100;
+ return `<br>1${f.unit.label}（約${f.unit.grams}g）あたり ${Math.round(f.kcal*k)}kcal・たんぱく質${(f.pro*k).toFixed(1)}g・脂質${(f.fat*k).toFixed(1)}g・炭水化物${(f.carb*k).toFixed(1)}g・食塩${(f.salt*k).toFixed(1)}g`;}
+function modeOf(f){return f.unit?(foodMode[f.id]||'unit'):'g';}
+function records(){ // 旧形式 {i} を新形式へ移行
+ const s=load('nutrition-tool-records',{});
+ let changed=false;
+ Object.values(s).forEach(list=>list.forEach(r=>{
+  if(r.i!=null&&!r.id){const f=BUILTIN[r.i];r.id=f.id;r.name=f.name;r.per=[f.kcal,f.pro,f.fat,f.carb,f.salt];delete r.i;changed=true;}
+ }));
+ if(changed)saveKey('nutrition-tool-records',s);
+ return s;
+}
+function targets(){
+ const age=+$('age').value,w=+$('weight').value;
+ const row=[...EER[sex]].reverse().find(r=>age>=r[0])||EER[sex][0];
+ const kcal=row[1+pal];
+ const rda=sex==='m'?65:50;let pro,proLabel,why;
+ if(act==='base'){pro=rda;proLabel='たんぱく質目安／日（推奨量）';
+  why=`エネルギー目安は食事摂取基準（2025年版）の推定エネルギー必要量 ${kcal.toLocaleString()}kcal／日。たんぱく質は推奨量 ${rda}g／日が出発点です。まず毎日ここを割らないことが先です。`;}
+ else{const lo=Math.round(w*1.4),hi=Math.round(w*2.0);pro=Math.round((lo+hi)/2);
+  proLabel=`たんぱく質目安／日（${lo}〜${hi}gの中央）`;
+  why=`エネルギー目安は推定エネルギー必要量 ${kcal.toLocaleString()}kcal／日。運動する人のたんぱく質は体重1kgあたり1.4〜2.0g（ISSN声明）で、${w}kgなら ${lo}〜${hi}g／日。範囲の中央を達成率の目安にしています。`;}
+ return{kcal,pro,proLabel,why,fat:Math.round(kcal*0.25/9),carb:Math.round(kcal*0.575/4),salt:sex==='m'?7.5:6.5};
+}
+const recKcal=r=>r.per[0]*(r.g||100)/100;
+function calc(){
+ $('av').textContent=$('age').value;$('hv').textContent=$('height').value;$('wv').textContent=$('weight').value;
+ const t=targets(),h=+$('height').value/100,w=+$('weight').value;
+ $('kcalT').textContent=t.kcal.toLocaleString()+'kcal';$('proT').textContent=t.pro+'g';
+ $('proLabel').textContent=t.proLabel;$('why').textContent=t.why;
+ $('bmi').textContent=(w/(h*h)).toFixed(1);$('saltT').textContent=t.salt+'g未満';
+ const ps=$('profileSummary');if(ps)ps.textContent=(sex==='m'?'男性':'女性')+'・'+$('age').value+'歳・'+$('height').value+'cm・'+$('weight').value+'kg／エネルギー目安 '+t.kcal.toLocaleString()+'kcal・たんぱく質目安 '+t.pro+'g（1日あたり）';
+ const date=$('date').value,recs=(records()[date]||[]);
+ const sum={kcal:0,pro:0,fat:0,carb:0,salt:0};
+ recs.forEach(r=>{const k=(r.g||100)/100;sum.kcal+=r.per[0]*k;sum.pro+=r.per[1]*k;sum.fat+=r.per[2]*k;sum.carb+=r.per[3]*k;sum.salt+=r.per[4]*k;});
+ const meters=[['エネルギー',sum.kcal,t.kcal,'kcal'],['たんぱく質',sum.pro,t.pro,'g'],
+  ['脂質（目安はエネルギー比20〜30％の中央）',sum.fat,t.fat,'g'],
+  ['炭水化物（目安はエネルギー比50〜65％の中央）',sum.carb,t.carb,'g'],
+  ['食塩相当量（目標量未満）',sum.salt,t.salt,'g']];
+ $('meters').innerHTML=meters.map(([n,v,tg,u])=>{
+  const pct=Math.round(v/tg*100),diff=tg-v;
+  const d=u==='kcal'?Math.round(diff):diff.toFixed(1);
+  return `<div class="meter"><div class="row"><span>${n}</span><span>${u==='kcal'?Math.round(v).toLocaleString():v.toFixed(1)}${u} ／ ${u==='kcal'?tg.toLocaleString():tg}${u}（${pct}%）</span></div>
+  <div class="bar${pct>100?' over':''}"><i style="width:${Math.min(100,pct)}%"></i></div>
+  <div class="diff">${diff>=0?'目安まであと '+d+u:'目安を '+Math.abs(d)+u+' 超えています'}</div></div>`;}).join('');
+ $('advice').textContent=!recs.length?'まだ記録がありません。下の食品リストから、食べたものを追加してみてください。':
+  sum.pro<t.pro*0.8?'たんぱく質が目安に届いていません。主菜を1品足すか、間食をヨーグルト・牛乳に置き換えると近づきます。':
+  sum.salt>t.salt?'食塩相当量が目標量を超えています。汁物は具を食べて汁を残す、調味料は「かける」より「つける」が効きます。':
+  sum.kcal>t.kcal*1.1?'エネルギーが目安を超えています。主食を抜くのではなく、脂質の多いおかずや間食から調整するのが続けやすい形です。':
+  '目安の範囲で組み立てられています。野菜・きのこ・海藻の種類がそろうと、さらに整います。';
+ const meals=['朝','昼','夕','間食'];
+ meals.forEach(m=>{const el=document.querySelector('[data-mealkcal="'+m+'"]');const mk=Math.round(recs.filter(r=>r.m===m).reduce((s,r)=>s+recKcal(r),0));if(el)el.textContent=mk?mk+'kcal':'';});
+ $('records').innerHTML=meals.map(m=>{
+  const list=recs.map((r,idx)=>({...r,idx})).filter(r=>r.m===m);
+  const mk=Math.round(list.reduce((s,r)=>s+recKcal(r),0));
+  return `<div class="mealhead"><b>${m}</b><span>${list.length?mk+'kcal':''}</span></div>`+
+   (list.length?list.map(r=>{const g=r.g||100,k=g/100;
+    const unit=r.unit||(findFood(r.id)||{}).unit||null;
+    const qty=unit?g/unit.grams:null;
+    const mode=unit?(r.mode||'unit'):'g';
+    const title=unit?(unit.serving?`${esc(r.name)} ${fmtQty(qty)}${unit.label}`:`${esc(r.name)} ${fmtQty(qty)}${unit.label}（${Math.round(g)}g）`):esc(r.name);
+    const toggle=unit&&!unit.serving?`<span class="mode"><button class="${mode==='unit'?'on':''}" data-rec-mode="unit" data-idx="${r.idx}">${unit.label}</button><button class="${mode==='g'?'on':''}" data-rec-mode="g" data-idx="${r.idx}">g</button></span><br>`:'';
+    const input=mode==='unit'
+     ?`<input class="gram" type="number" min="0.1" max="50" step="0.5" value="${fmtQty(qty)}" data-rec-qty="${r.idx}" aria-label="個数"> <span class="unit">${unit.label}${unit.serving?'':'（'+Math.round(g)+'g）'}</span>`
+     :`<input class="gram" type="number" min="1" max="2000" step="1" value="${g}" data-rec-gram="${r.idx}" aria-label="グラム数"> <span class="unit">g</span>`;
+    return `<div class="rec"><span>${title}<br><span style="color:#a99c8a">${Math.round(r.per[0]*k)}kcal・たんぱく質${(r.per[1]*k).toFixed(1)}g</span></span><span class="qtywrap">${toggle}${input} <button class="del" data-del="${r.idx}">削除</button></span></div>`;}).join('')
+   :'<div class="empty">記録なし</div>');
+ }).join('');
+ const st=$('stickyText');if(st)st.innerHTML='今日 <b>'+Math.round(sum.kcal).toLocaleString()+'kcal</b>／目安まであと <b>'+Math.max(0,Math.round(t.kcal-sum.kcal)).toLocaleString()+'kcal</b>・たんぱく質あと <b>'+Math.max(0,(t.pro-sum.pro)).toFixed(1)+'g</b>';
+ updateStickyUndo();if(typeof renderSets==='function')renderSets();
+ renderFoods();renderCustomList();
+}
+function foodRow(f){
+ const mode=modeOf(f);
+ const toggle=f.unit&&!f.unit.serving?`<span class="mode"><button class="${mode==='unit'?'on':''}" data-food-mode="unit" data-id="${f.id}">${f.unit.label}</button><button class="${mode==='g'?'on':''}" data-food-mode="g" data-id="${f.id}">g</button></span><br>`:'';
+ const input=mode==='unit'
+  ?`<input class="gram" type="number" min="0.1" max="50" step="0.5" value="${fmtQty(f.def/f.unit.grams)}" data-food-qty="${f.id}" aria-label="個数"> <span class="unit">${f.unit.label}</span>`
+  :`<input class="gram" type="number" min="1" max="2000" step="1" value="${f.def}" data-food-gram="${f.id}" aria-label="グラム数"> <span class="unit">g</span>`;
+ return `<div class="food"><span>${esc(f.name)} <span class="badge">${esc(f.cat||'登録食品')}</span><br>
+  <span class="meta">${esc(f.meta)}${unitLine(f)}<br>${f.serving?('1'+f.unit.label+'あたり'):'100gあたり'} ${Math.round(f.kcal)}kcal・たんぱく質${f.pro.toFixed(1)}g・脂質${f.fat.toFixed(1)}g・炭水化物${f.carb.toFixed(1)}g・食塩${f.salt.toFixed(1)}g</span></span>
+  <span class="qtywrap">${toggle}${input}<span class="presets"><button data-preset="0.5" data-id="${f.id}">半分</button><button data-preset="1" data-id="${f.id}">標準</button><button data-preset="1.5" data-id="${f.id}">1.5倍</button></span><button class="add" data-add="${f.id}">＋ ${meal}に追加</button></span></div>`;
+}
+const SYN={'たまご':'卵','玉子':'卵','とり':'鶏','ぶた':'豚','うし':'牛','さかな':'魚','ご飯':'ごはん','白米':'ごはん','みそしる':'とん汁','味噌汁':'とん汁','ぎゅうにゅう':'牛乳','なっとう':'納豆','とうふ':'豆腐','ぱん':'パン','らーめん':'ラーメン','たんたんめん':'担々麺','担担麺':'担々麺','まーらーたん':'マーラータン','麻辣湯':'マーラータン','まーぼーめん':'麻婆麺','あぶらそば':'油そば'};
+function normQ(x){let t=String(x||'').toLowerCase().replace(/[\s　・（）()]/g,'');t=t.replace(/[ぁ-ん]/g,c=>String.fromCharCode(c.charCodeAt(0)+0x60));return t;}
+function matchQ(f,q){const nq=normQ(q);if(!nq)return true;const hay=normQ(f.name+' '+(f.meta||'')+' '+(f.cat||''));if(hay.includes(nq))return true;if(nq.includes('ラーメン')&&(hay.includes('中華メン')||hay.includes('カップメン')))return true;const hira=nq.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60));const syn=SYN[q.trim()]||SYN[nq]||SYN[hira];if(syn&&hay.includes(normQ(syn)))return true;return false;}
+const FOOD_PAGE=50;
+let foodLimit=FOOD_PAGE;
+function resetFoodLimit(){foodLimit=FOOD_PAGE;}
+function renderFoods(){
+ const q=$('q').value.trim(),u=usage();
+ const recent=allFoods().filter(f=>u[f.id]).sort((a,b)=>(u[b.id].n-u[a.id].n)||(u[b.id].t-u[a.id].t)).slice(0,8);
+ $('recent').innerHTML=(!q&&recent.length)?'<label>最近・よく使う食品（タップでそのまま追加）</label><div class="chips">'+recent.map(f=>`<button data-recent="${f.id}">＋ ${esc(f.name)}</button>`).join('')+'</div>':'';
+ const counts={};allFoods().forEach(f=>{const c=f.cat||'登録食品';counts[c]=(counts[c]||0)+1;});
+ $('cats').innerHTML=CATS.map(c=>`<button data-cat="${c}" class="${cat===c&&!q?'on':''}">${c}${c==='すべて'?'（'+allFoods().length+'）':'（'+(counts[c]||0)+'）'}</button>`).join('');
+ let list=allFoods().filter(f=>q?(matchQ(f,q)||(q.replace(/[^0-9]/g,'').length>=8&&(f.barcode||'')===q.replace(/[^0-9]/g,''))):(cat==='すべて'||(f.cat||'登録食品')===cat));
+ if(!q)list.sort((a,b)=>((u[b.id]?.n||0)-(u[a.id]?.n||0))||((b.custom?1:0)-(a.custom?1:0)));
+ const shown=list.slice(0,foodLimit),total=allFoods().length;
+ $('foodCount').textContent=q
+  ?('「'+q+'」の検索結果 '+list.length+'品目（全'+total+'品目）'+(shown.length<list.length?'・うち'+shown.length+'品目を表示中':''))
+  :((cat==='すべて'?'全カテゴリ':cat)+' '+(shown.length<list.length?list.length+'品目中 '+shown.length+'品目を表示中':list.length+'品目を表示中')+'（全'+total+'品目）');
+ $('foods').innerHTML=shown.map(foodRow).join('')||'<div class="empty">見つかりませんでした。下の「データにない食品・商品を登録する」から登録できます。</div>';
+ const more=$('foodMore');
+ if(more){
+  if(shown.length<list.length){more.style.display='';more.textContent='もっと見る（残り'+(list.length-shown.length)+'品目）';}
+  else more.style.display='none';
+ }
+}
+$('foodMore').onclick=()=>{
+ // 入力中の量を保ったまま次ページを追加表示する
+ const keep={};
+ document.querySelectorAll('[data-food-qty],[data-food-gram]').forEach(inp=>{
+  const id=inp.dataset.foodQty||inp.dataset.foodGram;
+  keep[id+':'+(inp.dataset.foodQty?'q':'g')]=inp.value;
+ });
+ foodLimit+=FOOD_PAGE;renderFoods();
+ document.querySelectorAll('[data-food-qty],[data-food-gram]').forEach(inp=>{
+  const id=inp.dataset.foodQty||inp.dataset.foodGram;
+  const v=keep[id+':'+(inp.dataset.foodQty?'q':'g')];
+  if(v!=null)inp.value=v;
+ });
+};
+function renderCustomList(){
+ const list=customFoods();
+ $('customList').innerHTML=list.length?'<label>登録済みの食品</label>'+list.map(f=>
+  `<div class="food"><span>${esc(f.name)}<br><span class="meta">${esc(f.meta)}${f.barcode?'<br>バーコード：'+esc(f.barcode):''}${unitLine(f)}<br>100gあたり ${Math.round(f.kcal)}kcal・たんぱく質${f.pro.toFixed(1)}g</span></span>
+   <span><button class="mini" data-edit="${f.id}">編集</button> <button class="mini" data-delcustom="${f.id}">削除</button></span></div>`).join(''):'';
+}
+$('q').oninput=()=>{resetFoodLimit();renderFoods();};
+let undoStack=[];
+function pushUndo(label){undoStack.push({date:$('date').value,records:JSON.parse(JSON.stringify(records())),label});if(undoStack.length>20)undoStack.shift();updateStickyUndo();}
+function updateStickyUndo(){const b=$('undoBtn');if(b)b.disabled=!undoStack.length;}
+function addFood(id,g,mode,skipUndo){
+ const f=findFood(id);if(!f)return;
+ const s=records(),d=$('date').value;
+ const grams=Math.max(1,Math.min(2000,+g||f.def));
+ if(!skipUndo)pushUndo(f.name+'の追加');
+ (s[d]=s[d]||[]).push({id:f.id,name:f.name,per:[f.kcal,f.pro,f.fat,f.carb,f.salt],m:meal,g:grams,
+  unit:f.unit||null,qty:f.unit?grams/f.unit.grams:null,mode:f.unit?(mode||'unit'):'g'});
+ saveKey('nutrition-tool-records',s);
+ const u=usage();u[id]={n:(u[id]?.n||0)+1,t:Date.now()};saveKey('nutrition-tool-usage',u);
+ calc();
+}
+function delRec(idx){pushUndo('記録の削除');const s=records(),d=$('date').value;if(s[d])s[d].splice(idx,1);saveKey('nutrition-tool-records',s);calc();}
+function setGram(idx,g){const s=records(),d=$('date').value;const r=s[d]&&s[d][idx];if(r){r.g=Math.max(1,Math.min(2000,+g||100));const unit=r.unit||(findFood(r.id)||{}).unit;if(unit){r.unit=unit;r.qty=r.g/unit.grams;}saveKey('nutrition-tool-records',s);calc();}}
+function setQty(idx,q){const s=records(),d=$('date').value;const r=s[d]&&s[d][idx];if(!r)return;const unit=r.unit||(findFood(r.id)||{}).unit;if(!unit)return;r.unit=unit;r.qty=Math.max(0.1,Math.min(50,+q||1));r.g=Math.round(r.qty*unit.grams*10)/10;r.mode='unit';saveKey('nutrition-tool-records',s);calc();}
+function setRecMode(idx,mode){const s=records(),d=$('date').value;const r=s[d]&&s[d][idx];if(!r)return;const unit=r.unit||(findFood(r.id)||{}).unit;if(unit)r.unit=unit;r.mode=mode;saveKey('nutrition-tool-records',s);calc();}
+function syncCustomUnit(){
+ const u=$('cUnit').value;
+ $('cBaseLabel').textContent=u?('1'+u+'の重さ（g）'):'基準量（g）';
+ $('cBaseNote').textContent=u
+  ?('栄養量は1'+u+'あたりの表示値をそのまま入力してください。重さは表示の内容量（g）です。分からない項目は空欄で0として扱います。')
+  :'栄養量は基準量あたりの値です（例：1個60gあたりの表示なら基準量60）。分からない項目は空欄で0として扱います。';
+}
+$('cUnit').onchange=syncCustomUnit;
+function clearCustomForm(){editingId=null;['cName','cBarcode','cKcal','cPro','cFat','cCarb','cSalt'].forEach(id=>$(id).value='');$('cBase').value=100;$('cUnit').value='';syncCustomUnit();$('cSave').textContent='登録して記憶する';$('cCancel').style.display='none';}
+$('cCancel').onclick=()=>{clearCustomForm();$('cMsg').textContent='';};
+$('cSave').onclick=()=>{
+ const name=$('cName').value.trim(),base=+$('cBase').value;
+ if(!name){$('cMsg').textContent='商品名・食品名を入力してください。';return;}
+ const unitLabel=$('cUnit').value;
+ if(!(base>0)){$('cMsg').textContent=unitLabel?('1'+unitLabel+'の重さ（g）を入力してください。表示の内容量をご確認ください。'):'基準量（g）を入力してください。';return;}
+ const barcode=normalizeBarcode($('cBarcode').value);
+ if($('cBarcode').value.trim()&&!barcode){$('cMsg').textContent='バーコード番号は8桁・12桁・13桁の数字で、最後のチェック数字が合うものをご入力ください。';return;}
+ if(barcode){const dup=customFoods().find(f=>f.barcode===barcode&&f.id!==editingId);
+  if(dup){$('cMsg').textContent='そのバーコードは「'+dup.name+'」に登録済みです。そちらを編集してください。';return;}}
+ const num=id=>{const v=parseFloat($(id).value);return isNaN(v)||v<0?0:v;};
+ const per100=v=>v/base*100;
+ const food={id:editingId||('c'+Date.now()),name,def:Math.round(base),custom:true,cat:'登録食品',
+  unit:unitLabel?{label:unitLabel,grams:base}:null,
+  meta:unitLabel?('登録食品（表示値：1'+unitLabel+'・'+base+'gあたり）'):('登録食品（表示値：'+base+'gあたり）'),
+  kcal:per100(num('cKcal')),pro:per100(num('cPro')),fat:per100(num('cFat')),carb:per100(num('cCarb')),salt:per100(num('cSalt')),
+  base,barcode:barcode||'',raw:{kcal:num('cKcal'),pro:num('cPro'),fat:num('cFat'),carb:num('cCarb'),salt:num('cSalt')}};
+ let list=customFoods();
+ if(editingId)list=list.map(f=>f.id===editingId?food:f);else list.unshift(food);
+ saveKey('nutrition-tool-custom',list);
+ const wasEdit=!!editingId;clearCustomForm();
+ $('cMsg').textContent='「'+name+'」を'+(wasEdit?'更新':'登録')+'しました。'+(barcode?'次回はバーコード '+barcode+' で自動選択できます。':'検索・食品リストから選べます。');
+ calc();
+};
+document.addEventListener('click',e=>{
+ const catBtn=e.target.closest('[data-cat]');if(catBtn){cat=catBtn.dataset.cat;$('q').value='';resetFoodLimit();renderFoods();}
+ const a=e.target.closest('[data-add]'),d=e.target.closest('[data-del]'),r=e.target.closest('[data-recent]'),
+       ed=e.target.closest('[data-edit]'),dc=e.target.closest('[data-delcustom]'),
+       fm=e.target.closest('[data-food-mode]'),rm=e.target.closest('[data-rec-mode]');
+ if(fm){const f=findFood(fm.dataset.id);if(f&&f.unit){
+   const qInp=document.querySelector('[data-food-qty="'+f.id+'"]'),gInp=document.querySelector('[data-food-gram="'+f.id+'"]');
+   const grams=qInp?(+qInp.value||1)*f.unit.grams:(gInp?+gInp.value||f.def:f.def);
+   foodMode[f.id]=fm.dataset.foodMode;renderFoods();
+   const nq=document.querySelector('[data-food-qty="'+f.id+'"]'),ng=document.querySelector('[data-food-gram="'+f.id+'"]');
+   if(nq)nq.value=fmtQty(grams/f.unit.grams);if(ng)ng.value=Math.round(grams);
+ }}
+ if(rm)setRecMode(+rm.dataset.idx,rm.dataset.recMode);
+ if(a){const f=findFood(a.dataset.add);
+   const qInp=document.querySelector('[data-food-qty="'+a.dataset.add+'"]');
+   const gInp=document.querySelector('[data-food-gram="'+a.dataset.add+'"]');
+   if(f&&f.unit&&qInp)addFood(a.dataset.add,(+qInp.value||1)*f.unit.grams,'unit');
+   else addFood(a.dataset.add,gInp?gInp.value:undefined,'g');}
+ if(d)delRec(+d.dataset.del);
+ if(r){const f=findFood(r.dataset.recent);if(f){addFood(f.id,f.def,f.unit?'unit':'g');const q=$('quickMsg');if(q)q.textContent='「'+f.name+'」を「'+meal+'」に追加しました。量は記録欄で直せます。';}}
+ if(ed){const f=findFood(ed.dataset.edit);if(f&&f.custom){editingId=f.id;$('cName').value=f.name;$('cBarcode').value=f.barcode||'';$('cBase').value=f.base||100;$('cUnit').value=f.unit?f.unit.label:'';syncCustomUnit();
+   const raw=f.raw||{kcal:f.kcal,pro:f.pro,fat:f.fat,carb:f.carb,salt:f.salt};
+   $('cKcal').value=raw.kcal;$('cPro').value=raw.pro;$('cFat').value=raw.fat;$('cCarb').value=raw.carb;$('cSalt').value=raw.salt;
+   $('cSave').textContent='更新する';$('cCancel').style.display='';$('customBox').open=true;$('cName').scrollIntoView({block:'center'});}}
+ if(dc){saveKey('nutrition-tool-custom',customFoods().filter(f=>f.id!==dc.dataset.delcustom));if(editingId===dc.dataset.delcustom)clearCustomForm();$('cMsg').textContent='登録食品を削除しました（過去の記録はそのまま残ります）。';calc();}
+});
+document.addEventListener('change',e=>{
+ const inp=e.target.closest('[data-rec-gram]');if(inp)setGram(+inp.dataset.recGram,inp.value);
+ const q=e.target.closest('[data-rec-qty]');if(q)setQty(+q.dataset.recQty,q.value);
+});
+// ---- ワンタップ再記録・セット・取り消し ----
+function mealSets(){return load('nutrition-tool-sets',[]);}
+function renderSets(){const box=$('sets');if(!box)return;const sets=mealSets();
+ box.innerHTML=sets.length?sets.map((st,i)=>'<span class="setchip"><button data-set-apply="'+i+'">＋ '+esc(st.name||'食事セット')+'（'+(Array.isArray(st.items)?st.items.length:0)+'品）</button><button data-set-del="'+i+'" aria-label="セットを削除">×</button></span>').join(''):'';}
+function copyItems(items,label){if(!items.length){$('quickMsg').textContent=label+'がありません。';return;}
+ pushUndo(label+'の記録');const s=records(),d=$('date').value;s[d]=s[d]||[];
+ items.forEach(r=>s[d].push(JSON.parse(JSON.stringify({...r,m:meal}))));
+ saveKey('nutrition-tool-records',s);calc();
+ $('quickMsg').textContent=label+'（'+items.length+'品）を「'+meal+'」に記録しました。量は記録欄で直せます。';}
+$('copyYesterday').onclick=()=>{const d=new Date($('date').value+'T00:00:00');d.setDate(d.getDate()-1);
+ const items=(records()[iso(d)]||[]).filter(r=>r.m===meal);copyItems(items,'昨日の'+meal);};
+$('saveSet').onclick=()=>{const items=(records()[$('date').value]||[]).filter(r=>r.m===meal);
+ if(!items.length){$('quickMsg').textContent='保存する記録がありません。先に「'+meal+'」へ食品を追加してください。';return;}
+ const sets=mealSets();
+ const typed=($('setName')?$('setName').value:'').trim().slice(0,40);
+ const name=typed||(meal+'セット'+(sets.length+1));
+ sets.unshift({name,items:JSON.parse(JSON.stringify(items))});saveKey('nutrition-tool-sets',sets.slice(0,20));renderSets();
+ if($('setName'))$('setName').value='';
+ $('quickMsg').textContent='「'+name+'」を保存しました。次回はチップをタップするだけで記録できます。';};
+$('undoBtn').onclick=()=>{const u=undoStack.pop();if(!u)return;saveKey('nutrition-tool-records',u.records);calc();
+ const q=$('quickMsg');if(q)q.textContent='「'+u.label+'」を取り消しました。';};
+document.addEventListener('click',e=>{
+ const ap=e.target.closest('[data-set-apply]');if(ap){const st=mealSets()[+ap.dataset.setApply];if(st)copyItems(st.items||[],st.name||'食事セット');return;}
+ const dl=e.target.closest('[data-set-del]');if(dl){const sets=mealSets();sets.splice(+dl.dataset.setDel,1);saveKey('nutrition-tool-sets',sets);renderSets();return;}
+ const pr=e.target.closest('[data-preset]');if(pr){const f=findFood(pr.dataset.id);if(!f)return;const k=+pr.dataset.preset;
+  const qInp=document.querySelector('[data-food-qty="'+f.id+'"]'),gInp=document.querySelector('[data-food-gram="'+f.id+'"]');
+  if(qInp)qInp.value=fmtQty(f.def/f.unit.grams*k);if(gInp)gInp.value=Math.round(f.def*k);return;}
+});
+// ---- バーコード（端末内のみ）----
+function normalizeBarcode(v){
+ const d=String(v||'').replace(/[^0-9]/g,'');
+ if(![8,12,13].includes(d.length))return '';
+ // チェック数字検証（EAN-8/UPC-A/EAN-13共通）
+ let sum=0;const body=d.slice(0,-1),check=+d.slice(-1);
+ for(let i=0;i<body.length;i++){const n=+body[body.length-1-i];sum+=n*(i%2===0?3:1);}
+ if((10-(sum%10))%10!==check)return '';
+ return d;
+}
+function findByBarcode(code){return customFoods().find(f=>f.barcode===code)||null;}
+function handleBarcode(raw){
+ const code=normalizeBarcode(raw);
+ if(!code){$('bcMsg').textContent='バーコード番号を確認してください（8桁・12桁・13桁、チェック数字が合うもの）。';return false;}
+ $('bcInput').value=code;
+ const f=findByBarcode(code);
+ if(f){
+  $('q').value=f.name;cat='すべて';resetFoodLimit();renderFoods();
+  $('bcMsg').textContent='「'+f.name+'」が見つかりました。量を確認して「'+meal+'に追加」を押してください。';
+  const inp=document.querySelector('[data-food-qty="'+f.id+'"]')||document.querySelector('[data-food-gram="'+f.id+'"]');
+  if(inp){inp.scrollIntoView({block:'center'});inp.focus();inp.select();}
+  return true;
+ }
+ $('customBox').open=true;
+ $('cBarcode').value=code;
+ $('bcMsg').textContent='バーコード '+code+' は未登録です。下の登録フォームに番号を入れたので、商品名と表示の栄養量を入力して登録してください。次回から自動で選択できます。';
+ $('cMsg').textContent='バーコード '+code+' を紐付けて登録します。';
+ $('cName').scrollIntoView({block:'center'});$('cName').focus();
+ return false;
+}
+$('bcSearch').onclick=()=>handleBarcode($('bcInput').value);
+$('bcInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();handleBarcode($('bcInput').value);}});
+let bcStream=null,bcTimer=null;
+function stopScan(){
+ if(bcTimer){clearInterval(bcTimer);bcTimer=null;}
+ if(bcStream){bcStream.getTracks().forEach(t=>t.stop());bcStream=null;}
+ const v=$('bcVideo');v.style.display='none';v.srcObject=null;
+ $('bcStop').style.display='none';$('bcScan').style.display='';
+}
+$('bcStop').onclick=()=>{stopScan();$('bcMsg').textContent='カメラを止めました。番号の手入力も使えます。';};
+$('bcScan').onclick=async()=>{
+ if(!('BarcodeDetector' in window)||!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+  $('bcMsg').textContent='このブラウザではカメラ読み取りに対応していません（iPhoneのSafari等）。バーコード番号を手入力してください。';
+  $('bcInput').focus();return;
+ }
+ try{
+  const formats=await BarcodeDetector.getSupportedFormats().catch(()=>[]);
+  const wanted=['ean_13','ean_8','upc_a','upc_e'].filter(f=>!formats.length||formats.includes(f));
+  const detector=new BarcodeDetector(wanted.length?{formats:wanted}:undefined);
+  bcStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'},audio:false});
+  const v=$('bcVideo');v.srcObject=bcStream;v.style.display='';await v.play();
+  $('bcScan').style.display='none';$('bcStop').style.display='';
+  $('bcMsg').textContent='バーコードをカメラに映してください。';
+  bcTimer=setInterval(async()=>{
+   if(!bcStream)return;
+   try{
+    const codes=await detector.detect(v);
+    if(codes&&codes.length&&codes[0].rawValue){const raw=codes[0].rawValue;stopScan();handleBarcode(raw);}
+   }catch(e){}
+  },350);
+ }catch(e){
+  stopScan();
+  $('bcMsg').textContent=(e&&(e.name==='NotAllowedError'||e.name==='SecurityError'))
+   ?'カメラの許可がありません。ブラウザの設定でカメラを許可するか、バーコード番号を手入力してください。'
+   :'カメラを起動できませんでした。バーコード番号を手入力してください。';
+ }
+};
+window.__nutritionBarcode={normalizeBarcode,findByBarcode,handleBarcode};
+
+// ---- バックアップ（書き出し／読み込み）----
+const BACKUP_FORMAT='andnutrition-nutrition-backup';
+const BACKUP_VERSION=1;
+function buildBackup(){
+ return {format:BACKUP_FORMAT,version:BACKUP_VERSION,exportedAt:new Date().toISOString(),
+  custom:customFoods(),records:records(),usage:usage(),sets:mealSets()};
+}
+function isPlainObject(v){return v!=null&&typeof v==='object'&&!Array.isArray(v);}
+function validateBackup(data){
+ if(!isPlainObject(data))throw new Error('形式が違います');
+ if(data.format!==BACKUP_FORMAT)throw new Error('形式が違います');
+ if(typeof data.version!=='number'||data.version>BACKUP_VERSION)throw new Error('対応していないバージョンです');
+ if(!Array.isArray(data.custom))throw new Error('登録食品の形式が違います');
+ if(!isPlainObject(data.records))throw new Error('食事記録の形式が違います');
+ if(data.usage!=null&&!isPlainObject(data.usage))throw new Error('使用履歴の形式が違います');
+ data.custom.forEach(f=>{
+  if(!isPlainObject(f)||typeof f.id!=='string'||typeof f.name!=='string'
+   ||(f.barcode!=null&&typeof f.barcode!=='string')
+   ||['kcal','pro','fat','carb','salt'].some(k=>typeof f[k]!=='number'||!isFinite(f[k])))
+   throw new Error('登録食品の形式が違います');
+ });
+ Object.keys(data.records).forEach(day=>{
+  const list=data.records[day];
+  if(!Array.isArray(list))throw new Error('食事記録の形式が違います');
+  list.forEach(r=>{
+   if(!isPlainObject(r)||typeof r.name!=='string'||!Array.isArray(r.per)||r.per.length<5
+    ||r.per.slice(0,5).some(v=>typeof v!=='number'||!isFinite(v)))
+    throw new Error('食事記録の形式が違います');
+  });
+ });
+ const sets=(Array.isArray(data.sets)?data.sets:[])
+  .filter(st=>isPlainObject(st)&&Array.isArray(st.items))
+  .map(st=>({name:(typeof st.name==='string'&&st.name.trim())?st.name:'食事セット',items:st.items}));
+ return {custom:data.custom,records:data.records,usage:data.usage||{},sets};
+}
+function backupSummary(b){
+ const days=Object.keys(b.records).filter(d=>Array.isArray(b.records[d])&&b.records[d].length>0).length;
+ const items=Object.values(b.records).reduce((s,list)=>s+(Array.isArray(list)?list.length:0),0);
+ return {customCount:b.custom.length,days,items,setsCount:Array.isArray(b.sets)?b.sets.length:0};
+}
+function applyBackup(b){
+ saveKey('nutrition-tool-custom',b.custom);
+ saveKey('nutrition-tool-records',b.records);
+ saveKey('nutrition-tool-usage',b.usage);
+ saveKey('nutrition-tool-sets',b.sets||[]);
+ clearCustomForm();
+ calc();
+}
+$('bExport').onclick=()=>{
+ const msg=$('bMsg');
+ try{
+  const text=JSON.stringify(buildBackup(),null,2);
+  const filename='nutrition-backup-'+iso(new Date())+'.json';
+  const a=document.createElement('a');
+  a.download=filename;
+  let objectUrl=null;
+  try{
+   objectUrl=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+   a.href=objectUrl;
+  }catch(e){
+   a.href='data:application/json;charset=utf-8,'+encodeURIComponent(text);
+  }
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  if(objectUrl)setTimeout(()=>{try{URL.revokeObjectURL(objectUrl);}catch(e){}},1000);
+  const s=backupSummary(buildBackup());
+  msg.textContent='バックアップ（登録食品'+s.customCount+'件・記録'+s.days+'日分・食事セット'+s.setsCount+'件）を書き出しました。ファイル「'+filename+'」を保存しておいてください。';
+ }catch(e){
+  msg.textContent='書き出しができませんでした。この表示環境ではダウンロードが制限されている場合があります。ブラウザで開いてからお試しください。';
+ }
+};
+$('bFile').onchange=async()=>{
+ const input=$('bFile'),msg=$('bMsg'),file=input.files&&input.files[0];
+ if(!file)return;
+ try{
+  const text=typeof file.text==='function'?await file.text():await new Promise((resolve,reject)=>{
+   const reader=new FileReader();
+   reader.onload=()=>resolve(String(reader.result||''));
+   reader.onerror=()=>reject(new Error('ファイルを読み取れませんでした'));
+   reader.readAsText(file);
+  });
+  let parsed;
+  try{parsed=JSON.parse(text);}catch(e){throw new Error('JSONとして読み取れませんでした');}
+  const backup=validateBackup(parsed);
+  const s=backupSummary(backup);
+  const ok=confirm('バックアップを読み込みますか？\n登録食品：'+s.customCount+'件\n食事記録：'+s.days+'日分（'+s.items+'件）\n食事セット：'+s.setsCount+'件\n\n現在の登録食品・食事記録・使用履歴・食事セットは、この内容に置き換わります。');
+  if(!ok){msg.textContent='読み込みを中止しました。現在のデータはそのままです。';return;}
+  applyBackup(backup);
+  msg.textContent='読み込みました。登録食品'+s.customCount+'件・記録'+s.days+'日分・食事セット'+s.setsCount+'件を復元しました。';
+ }catch(e){
+  msg.textContent='読み込めませんでした（'+(e&&e.message?e.message:'形式が違います')+'）。このツールのバックアップファイルかご確認ください。現在のデータは変更していません。';
+ }finally{
+  input.value='';
+ }
+};
+window.__nutritionBackup={buildBackup,validateBackup,applyBackup,backupSummary};
+
+
+// ---- PHOTO-AI: 写真判定の補助（候補確認フロー。AI判定は未接続・デモ）----
+let photoRows=[];
+function photoDemoRows(){
+ const pick=(name,qty,mode)=>{const f=allFoods().find(x=>x.name===name);return f?{foodId:f.id,qty,mode:mode||(f.unit?'unit':'g'),q:''}:null;};
+ return [pick('ごはん（精白米・うるち米）',150,'g'),pick('とん汁',1,'unit'),pick('鶏卵（全卵・生）',1,'unit')].filter(Boolean);
+}
+function photoGrams(row){const f=findFood(row.foodId);if(!f)return 0;
+ return row.mode==='unit'&&f.unit?row.qty*f.unit.grams:row.qty;}
+function photoOptions(row){
+ const q=(row.q||'').trim();
+ let list=allFoods().filter(f=>!q||f.name.includes(q)||(f.meta||'').includes(q)||(f.cat||'').includes(q));
+ const cur=findFood(row.foodId);
+ if(cur&&!list.some(f=>f.id===cur.id))list=[cur].concat(list);
+ return list.slice(0,40).map(f=>`<option value="${f.id}"${f.id===row.foodId?' selected':''}>${esc(f.name)}（${esc(f.cat||'登録食品')}）</option>`).join('');
+}
+function renderPhotoRows(){
+ const box=$('photoRows');if(!box)return;
+ box.innerHTML=photoRows.map((row,i)=>{
+  const f=findFood(row.foodId);if(!f)return'';
+  const g=photoGrams(row),kcal=Math.round(f.kcal*g/100);
+  const toggle=f.unit&&!f.unit.serving?`<span class="mode"><button class="${row.mode==='unit'?'on':''}" data-photo-mode="unit" data-i="${i}">${f.unit.label}</button><button class="${row.mode==='g'?'on':''}" data-photo-mode="g" data-i="${i}">g</button></span>`:'';
+  const unitLabel=row.mode==='unit'&&f.unit?f.unit.label:'g';
+  return `<div class="photorow">
+   <input type="search" placeholder="候補を検索（例：鶏、ごはん）" value="${esc(row.q||'')}" data-photo-q="${i}" aria-label="候補食品を検索">
+   <div class="rowline"><select data-photo-food="${i}" aria-label="候補食品">${photoOptions(row)}</select></div>
+   <div class="rowline">${toggle}<input class="gram" type="number" min="0.1" step="0.5" value="${row.qty}" data-photo-qty="${i}" aria-label="量"> <span class="unit">${unitLabel}${row.mode==='unit'&&f.unit&&!f.unit.serving?'（'+Math.round(g)+'g）':''}</span>
+   <span class="unit">${kcal}kcal・たんぱく質${(f.pro*g/100).toFixed(1)}g</span>
+   <button class="mini" data-photo-del="${i}">行を削除</button></div>
+  </div>`;
+ }).join('')||'<div class="empty">候補がありません。「候補の行を追加」から追加してください。</div>';
+ const total=photoRows.reduce((sum,row)=>{const f=findFood(row.foodId);return sum+(f?f.kcal*photoGrams(row)/100:0);},0);
+ $('photoTotal').textContent=photoRows.length?('候補の合計（目安）: '+Math.round(total)+'kcal。記録先は現在選んでいる食事区分です。量を確認・修正してから記録してください。'):'';
+}
+$('photoFile').addEventListener('change',()=>{
+ const file=$('photoFile').files&&$('photoFile').files[0];
+ const img=$('photoPreview');
+ if(!file){img.style.display='none';img.removeAttribute('src');return;}
+ const show=url=>{img.src=url;img.style.display='block';};
+ try{show(URL.createObjectURL(file));}
+ catch(e){const r=new FileReader();r.onload=()=>show(String(r.result||''));r.readAsDataURL(file);}
+ $('photoMsg').textContent='写真を表示しました（この端末内のみ・外部送信なし）。AI判定はまだ接続されていないため、下のデモ候補をご自身で確認・修正してください。';
+});
+$('photoAddRow').onclick=()=>{const f=allFoods()[0];photoRows.push({foodId:f.id,qty:f.def,mode:'g',q:''});renderPhotoRows();};
+$('photoDemo').onclick=()=>{photoRows=photoDemoRows();renderPhotoRows();$('photoMsg').textContent='デモ候補に戻しました（AI判定の結果ではありません）。';};
+$('photoCommit').onclick=()=>{
+ const valid=photoRows.filter(row=>findFood(row.foodId)&&photoGrams(row)>0);
+ if(!valid.length){$('photoMsg').textContent='記録できる候補がありません。候補食品と量をご確認ください。';return;}
+ pushUndo('写真候補の記録');valid.forEach(row=>addFood(row.foodId,photoGrams(row),row.mode,true));
+ $('photoMsg').textContent=valid.length+'件を「'+meal+'」にまとめて記録しました。記録欄で量の変更・削除もできます。';
+};
+document.addEventListener('click',e=>{
+ const del=e.target.closest('[data-photo-del]');
+ if(del){photoRows.splice(+del.dataset.photoDel,1);renderPhotoRows();return;}
+ const mode=e.target.closest('[data-photo-mode]');
+ if(mode){const row=photoRows[+mode.dataset.i],f=row&&findFood(row.foodId);
+  if(row&&f&&f.unit){const g=photoGrams(row);row.mode=mode.dataset.photoMode;
+   row.qty=row.mode==='unit'?Math.round(g/f.unit.grams*100)/100:Math.round(g);renderPhotoRows();}}
+});
+document.addEventListener('change',e=>{
+ const sel=e.target.closest('[data-photo-food]');
+ if(sel){const row=photoRows[+sel.dataset.photoFood],f=findFood(sel.value);
+  if(row&&f){row.foodId=f.id;row.mode=f.unit?'unit':'g';row.qty=f.unit?Math.round(f.def/f.unit.grams*100)/100:f.def;renderPhotoRows();}return;}
+ const qty=e.target.closest('[data-photo-qty]');
+ if(qty){const row=photoRows[+qty.dataset.photoQty];
+  if(row){row.qty=Math.max(0.1,+qty.value||0.1);renderPhotoRows();}}
+});
+document.addEventListener('input',e=>{
+ const q=e.target.closest('[data-photo-q]');
+ if(q){const row=photoRows[+q.dataset.photoQ];if(!row)return;row.q=q.value;
+  const sel=document.querySelector('[data-photo-food="'+q.dataset.photoQ+'"]');
+  if(sel)sel.innerHTML=photoOptions(row);}
+});
+photoRows=photoDemoRows();
+renderPhotoRows();
+window.__nutritionPhoto={getRows:()=>photoRows,setRows:r=>{photoRows=r;renderPhotoRows();},photoGrams,renderPhotoRows};
+// ---- /PHOTO-AI ----
+
+calc();
+
+</script></body></html>
