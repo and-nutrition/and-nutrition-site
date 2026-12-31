@@ -413,13 +413,42 @@ html.intro-on,html.intro-on body{overflow:hidden}
   }
    
 
-.cm-top{padding:28px 0 8px;border-bottom:none}
-.cm-top .tlabel{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;margin-bottom:12px}
-.cm-top .tlabel span{font-weight:700;letter-spacing:.14em;color:var(--apricot,#F2A34C)}
-.cm-wrap{position:relative;max-width:400px;margin:0 auto}
-.cm-wrap video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;object-fit:cover}
-.cm-sound{position:absolute;right:12px;bottom:12px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.62);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit}
-.cm-cap{text-align:center;color:var(--ink-soft);font-size:13px;margin:12px 0 0}
+/* Top page flow: intro -> topics -> brand film -> guide */
+.hero{padding:52px 0 44px}
+.hero .eyebrow{font-weight:700;letter-spacing:.14em}
+.hero h1{font-size:44px;margin:0 0 16px}
+.hero h1 .em{color:var(--green)}
+.hero .lead2{font-size:16px;color:var(--ink-soft);max-width:52ch;margin:0 0 26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
+.hero .btn-sub{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hero .trust{font-size:13px;color:var(--ink-soft);margin:0}
+.topic-top{padding:36px 0 40px;border-bottom:1px solid var(--line)}
+.cm-top{padding:44px 0}
+.cm-grid{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center}
+.cm-copy .tlabel{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--apricot,#F2A34C);margin:0 0 10px}
+.cm-copy h2{border-left:none;padding-left:0;font-size:26px;margin:0 0 12px;line-height:1.5}
+.cm-copy p{color:var(--ink-soft);font-size:15px;margin:0 0 20px;max-width:46ch}
+.cm-wrap{position:relative;width:280px;max-width:78vw;margin:0 auto}
+.cm-wrap video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;object-fit:cover;border:1px solid var(--line)}
+.cm-sound{position:absolute;right:10px;bottom:10px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.62);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit;min-height:40px}
+@media (max-width:640px){
+  .hero{padding:40px 0 36px}
+  .hero h1{font-size:32px}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .cm-grid{grid-template-columns:1fr;gap:24px}
+  .cm-wrap{width:240px}
+  .cm-copy{text-align:left}
+}
+.support-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.support-card{border:1px solid var(--line);border-radius:14px;padding:26px 22px;text-align:center}
+.support-card .k{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--apricot,#F2A34C);margin:0 0 8px}
+.support-card h3{font-size:18px;margin:0 0 8px}
+.support-card p{font-size:13px;color:var(--ink-soft);line-height:1.8;margin:0 0 16px}
+.support-card .ofuse{display:inline-flex;align-items:center;gap:8px;background:#ff7a1a;color:#fff;font-size:14px;font-weight:700;padding:12px 28px;border-radius:999px;text-decoration:none;min-height:48px}
+.support-card .note2{font-size:11px;margin:12px 0 0}
+.sns-line{text-align:center;font-size:13px;color:var(--ink-soft);margin:22px 0 0;line-height:2}
+.sns-line a{color:var(--apricot,#F2A34C);font-weight:700;text-decoration:none;margin:0 8px;white-space:nowrap}
+@media (max-width:640px){.support-grid{grid-template-columns:1fr}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MJCNLQY7"></script>
@@ -462,30 +491,25 @@ html.intro-on,html.intro-on body{overflow:hidden}
   <div class="wrap">
     <nav>
       <a href="/articles">記事一覧</a>
+      <a href="/nutrition-calculator">栄養計算ツール</a>
       <a href="/salon">&amp;NUTRITION CLUB</a>
-      <a href="/staff">運営者プロフィール</a>
+      <a href="/staff">運営者情報</a>
       <a href="/contact">お問い合わせ</a>
     </nav>
   </div>
 </div>
-<!--CM-->
-<section id="cm" class="cm-top">
+<section class="hero">
   <div class="wrap">
-    <div class="tlabel"><span>&amp;NUTRITION CM</span></div>
-    <div class="cm-wrap">
-      <video id="cm-video" src="/video/and-nutrition-cm.mp4" poster="/img/and-nutrition-cm-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="&amp;NUTRITION ブランドCM"></video>
-      <button class="cm-sound" id="cm-sound" type="button" aria-pressed="false">音を出す</button>
+    <div class="eyebrow">管理栄養士YASUNORIの栄養情報メディア</div>
+    <h1>食べるを、もっと<span class="em">自由に。</span></h1>
+    <p class="lead2">ダイエット、病気別の食事、子どもの食。知識で終わらせず、日々の食卓でそのまま使える形でお届けします。</p>
+    <div class="hero-actions">
+      <a class="btn" href="/articles">記事を読む<span class="arr" aria-hidden="true">&darr;</span></a>
+      <a class="btn btn-sub" href="/nutrition-calculator">栄養計算＋食事記録を使う</a>
     </div>
-    <p class="cm-cap">食べるを、もっと自由に。</p>
+    <p class="trust">記事は管理栄養士YASUNORIが監修。目的から探したい方は<a href="#guide" style="color:var(--apricot,#F2A34C);font-weight:700">目的別の案内</a>へ。</p>
   </div>
 </section>
-<script>
-(function(){var v=document.getElementById('cm-video'),b=document.getElementById('cm-sound');if(!v||!b)return;
-b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.textContent=v.muted?'音を出す':'音を消す';b.setAttribute('aria-pressed',String(!v.muted));});
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.play().catch(function(){});}else{v.pause();}});},{threshold:.35}).observe(v);}
-})();
-</script>
-<!--/CM-->
 <!--TOPICS-->
 <section id="topics" class="topic-top">
   <div class="wrap">
@@ -495,17 +519,30 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.fo
   </div>
 </section>
 <!--/TOPICS-->
-<section class="hero">
+<!--CM-->
+<section id="cm" class="cm-top">
   <div class="wrap">
-    <div class="eyebrow">栄養情報メディア</div>
-    <h1>ようこそ、<br>&amp;NUTRITIONへ</h1>
-    <p>ご訪問いただき、ありがとうございます。</p>
-    <p class="q">「これって、身体にいいの？」<br>「何を食べればいいんだろう？」</p>
-    <p>小児から成人まで、<br>一人ひとりの食と健康に寄り添う情報を<br>お届けします。</p>
-    <p class="tagline">食べるを、もっと<span class="em">自由に。</span></p>
-    <a class="btn" href="#guide">目的別の案内を見る</a>
- </div>
+    <div class="cm-grid">
+      <div class="cm-copy">
+        <p class="tlabel">BRAND MOVIE</p>
+        <h2>&amp;NUTRITIONの考え方を、16秒で。</h2>
+        <p>「食べるを、もっと自由に。」制限のためではなく、選べる自由のための栄養の話を、このサイトでは届けています。</p>
+        <a class="btn" href="#guide">目的から探す</a>
+      </div>
+      <div class="cm-wrap">
+        <video id="cm-video" src="/video/and-nutrition-cm.mp4" poster="/img/and-nutrition-cm-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="&amp;NUTRITION ブランドCM"></video>
+        <button class="cm-sound" id="cm-sound" type="button" aria-pressed="false">音を出す</button>
+      </div>
+    </div>
+  </div>
 </section>
+<script>
+(function(){var v=document.getElementById('cm-video'),b=document.getElementById('cm-sound');if(!v||!b)return;
+b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.textContent=v.muted?'音を出す':'音を消す';b.setAttribute('aria-pressed',String(!v.muted));});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.play().catch(function(){});}else{v.pause();}});},{threshold:.35}).observe(v);}
+})();
+</script>
+<!--/CM-->
 
 <section id="guide">
   <div class="wrap">
@@ -513,6 +550,8 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.fo
     <p class="lead">気になること、知りたいことからお選びください。</p>
     <h3 class="gh">成人の方へ</h3>
     <div class="guide">
+      <a class="gcard" href="/diet"><b>ダイエットの科学</b><span>痩せる仕組みから、筋肉を守って脂肪を落とす食べ方まで</span><i>&rarr;</i></a>
+      <a class="gcard" href="/nutrition-calculator"><b>栄養計算＋食事記録</b><span>344品目から選んで記録。目安との差がその場で分かります</span><i>&rarr;</i></a>
       <a class="gcard" href="/body-making"><b>健康づくり</b><span>筋トレ、栄養バランス、腸内環境など、健康をととのえる食べ方</span><i>&rarr;</i></a>
       <a class="gcard" href="/diet-therapy"><b>病気別食事療法</b><span>高血圧・糖尿病・脂質異常症・痛風(高尿酸血症)</span><i>&rarr;</i></a>
     </div>
@@ -540,27 +579,28 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.fo
   </div>
 </section>
 <!--/DIARY-->
-  <section id="line-cta">
-  <div class="wrap" style="text-align:center;padding:36px 24px;">
-    <p style="font-size:12px;letter-spacing:0.12em;color:#ff7a1a;margin:0 0 8px;">LINE</p>
-<p style="font-size:16px;font-weight:500;margin:0 0 6px;">新着・更新情報をLINEでお届け</p>
-<p style="font-size:13px;color:#9aa0a6;margin:0 0 16px;">栄養の情報を、もっと身近に。</p>
-    <a href="https://lin.ee/Zu3Xf3E"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="友だち追加" height="36" border="0"></a>
+<section id="support">
+  <div class="wrap">
+    <h2>つながる・応援する</h2>
+    <p class="lead">新着情報の受け取りと、活動への応援はこちらから。</p>
+    <div class="support-grid">
+      <div class="support-card">
+        <p class="k">LINE</p>
+        <h3>新着・更新情報をLINEで</h3>
+        <p>栄養の情報を、もっと身近に。記事の更新をお知らせします。</p>
+        <a href="https://lin.ee/Zu3Xf3E" target="_blank" rel="noopener noreferrer"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png" alt="LINEで友だち追加" height="40" border="0"></a>
+      </div>
+      <div class="support-card">
+        <p class="k">SUPPORT</p>
+        <h3>活動を応援する</h3>
+        <p>ご支援は任意です。記事を読んでいただけることも、大きな励みです。</p>
+        <a class="ofuse" href="https://ofuse.me/andnutrition" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>活動を応援する</a>
+        <p class="note2">外部サービス「OFUSE」に移動します。金額・お支払い方法は移動先でご確認ください。</p>
+      </div>
+    </div>
+    <p class="sns-line">note・X・Instagram・アメブロでも発信しています。<a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer">note</a><a href="https://x.com/andnutrition88" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.instagram.com/andnutrition88/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://ameblo.jp/ray-smith/" target="_blank" rel="noopener noreferrer">アメブロ</a></p>
   </div>
 </section>
-<section style="padding:32px 16px;border-top:1px solid #2a2d35;">
-  <div style="max-width:560px;margin:0 auto;border:1px solid #2a2d35;border-radius:14px;padding:24px 18px 22px;text-align:center;">
-    <p style="font-size:13px;letter-spacing:0.2em;color:#ff7a1a;margin:0 0 8px;">SUPPORT</p>
-    <p style="font-size:18px;font-weight:500;margin:0 0 10px;">活動を応援する</p>
-    <p style="font-size:14px;color:#ff7a1a;margin:0 0 14px;">「食べるを、もっと自由に。」</p>
-    <p style="font-size:13px;color:#c9ccd1;line-height:1.8;margin:0 0 12px;">&amp;NUTRITIONの情報発信に関心をお寄せいただき、ありがとうございます。<br>皆さまのお気持ちは、栄養に関する確かな情報を届ける活動の励みになります。</p>
-    <p style="font-size:12px;color:#9aa0a6;line-height:1.7;margin:0 0 18px;">ご支援は任意です。記事を読んでいただけることも、大きな励みです。</p>
-    <a href="https://ofuse.me/andnutrition" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#ff7a1a;color:#ffffff;font-size:14px;font-weight:500;padding:11px 28px;border-radius:999px;text-decoration:none;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>活動を応援する</a>
-    <p style="font-size:11px;color:#7b818c;line-height:1.6;margin:10px 0 0;">外部サービス「OFUSE」に移動します。<br>金額・お支払い方法は移動先のページでご確認ください。</p>
-    <p style="font-size:13px;color:#c9ccd1;line-height:1.8;margin:16px 0 0;">note・X・Instagram・アメブロでも発信しています。<a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer" style="color:#ff7a1a;font-weight:700;">noteを見る</a>　<a href="https://x.com/andnutrition88" target="_blank" rel="noopener noreferrer" style="color:#ff7a1a;font-weight:700;">Xを見る</a>　<a href="https://www.instagram.com/andnutrition88/" target="_blank" rel="noopener noreferrer" style="color:#ff7a1a;font-weight:700;">Instagramを見る</a>　<a href="https://ameblo.jp/ray-smith/" target="_blank" rel="noopener noreferrer" style="color:#ff7a1a;font-weight:700;">アメブロを見る</a></p>
-  </div>
-</section>
-
 
 <footer>
   <div class="wrap">
