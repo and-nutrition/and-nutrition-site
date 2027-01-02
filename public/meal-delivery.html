@@ -134,7 +134,14 @@ section h2, .block h2, .tips h2, .day h2, .contact h2 {
     var href = a.href || '';
     var label = (a.textContent || '').trim().slice(0, 80);
     if(href.indexOf('amazon.co.jp') !== -1 || href.indexOf('a8.net') !== -1){
-      gtag('event', 'affiliate_click', {link_url: href, link_text: label});
+      var svcEl = a.closest('[data-affiliate-service]');
+      var params = {link_url: href, link_text: label};
+      if(svcEl){
+        params.affiliate_service = svcEl.getAttribute('data-affiliate-service');
+        params.affiliate_network = 'a8.net';
+        params.link_type = label ? 'text' : 'banner';
+      }
+      gtag('event', 'affiliate_click', params);
     } else if(href.indexOf('note.com') !== -1){
       gtag('event', 'note_click', {link_url: href, link_text: label});
     } else if(href.indexOf('ofuse.me') !== -1){
@@ -216,7 +223,7 @@ section h2, .block h2, .tips h2, .day h2, .contact h2 {
       <li>食数、冷凍庫の保管スペース、送料、定期購入の条件</li>
     </ul>
     <p>【広告】食事管理を意識した冷凍宅配食を探している方は、コース内容と栄養成分表示を確認してみてください。</p>
-    <div style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px;overflow:hidden">
+    <div data-affiliate-service="medimeal" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px;overflow:hidden">
       <a href="https://px.a8.net/svt/ejp?a8mat=4GT8S9+A36FSI+4ICQ+5ZMCH" rel="nofollow">
 <img border="0" width="300" height="250" alt="" src="https://www24.a8.net/svt/bgt?aid=270102969610&wid=001&eno=01&mid=s00000021041001006000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4GT8S9+A36FSI+4ICQ+5ZMCH" alt="">
@@ -246,7 +253,7 @@ section h2, .block h2, .tips h2, .day h2, .contact h2 {
     </ul>
     <p>特に冷蔵惣菜は、冷凍弁当とは異なり、届いた後の保存期間を考えて食べる予定を立てることが大切です。公式案内では、消費期限はお届け日を含めて4日間（一部エリアでは3日間）とされています。注文時に自分の地域の条件を確認してください。</p>
     <p>【広告】毎日の調理負担を減らしたい方は、プラン内容と配送条件を確認してみてください。</p>
-    <div style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px;overflow:hidden">
+    <div data-affiliate-service="chef-no-muten-tsukurioki" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px;overflow:hidden">
       <a href="https://px.a8.net/svt/ejp?a8mat=4GT8S9+AG9Z3M+57YO+60WN5" rel="nofollow">
 <img border="0" width="300" height="250" alt="" src="https://www26.a8.net/svt/bgt?aid=270102969632&wid=001&eno=01&mid=s00000024360001012000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4GT8S9+AG9Z3M+57YO+60WN5" alt="">
