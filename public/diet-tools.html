@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>ダイエット支援ツール｜体重グラフ・目標逆算・たんぱく質PFC目安 | &amp;NUTRITION</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/og.png">
+<meta name="description" content="体重記録グラフ（7日平均）、目標体重からの逆算、たんぱく質・PFC配分の目安を無料で使えるダイエット支援ツールです。記録はこの端末内のみに保存されます。管理栄養士YASUNORI監修。">
+<link rel="canonical" href="https://and-nutrition.com/diet-tools">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="&amp;NUTRITION">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ダイエット支援ツール｜体重グラフ・目標逆算・たんぱく質PFC目安 | &amp;NUTRITION">
+<meta property="og:description" content="体重の推移と7日平均、目標までのペース、たんぱく質とPFC配分の目安が分かる無料ツール。">
+<meta property="og:url" content="https://and-nutrition.com/diet-tools">
+<meta property="og:image" content="https://and-nutrition.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ダイエット支援ツール","description":"体重記録グラフ、目標逆算、たんぱく質・PFC目安の無料ツールです。","url":"https://and-nutrition.com/diet-tools","inLanguage":"ja","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"YASUNORI","jobTitle":"管理栄養士","url":"https://and-nutrition.com/staff"},"publisher":{"@type":"Organization","name":"&NUTRITION","url":"https://and-nutrition.com/"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#5a3410 0%,#171310 55%,#0d0b09 100%);color:#f5efe6;padding:28px 18px 60px}
+main{max-width:680px;margin:0 auto}
+.topnav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:22px}.topnav a{color:#ffd9a8;text-decoration:none;font-size:14px;font-weight:700;padding:8px 0}
+.kicker{color:#e8a558;font-size:13px;font-weight:700;letter-spacing:.08em}
+h1{font-size:30px;line-height:1.35;margin:8px 0 10px}
+h2{font-size:21px;line-height:1.45;margin:0 0 8px}
+.lead,.sub{color:#cfc4b4;line-height:1.8;font-size:15px}
+.card{background:rgba(255,250,240,.06);border:1px solid rgba(255,220,180,.18);border-radius:20px;padding:22px;margin-top:20px;backdrop-filter:blur(6px)}
+label{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+input,select,button{font:inherit}
+input[type=date],input[type=number]{width:100%;min-height:48px;border-radius:12px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.35);color:#f5efe6;padding:10px 12px;font-size:17px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{flex:1;min-width:100px;min-height:52px;border-radius:14px;border:1px solid rgba(255,220,180,.35);background:rgba(0,0,0,.28);color:#f5efe6;padding:8px 6px;line-height:1.35;cursor:pointer}
+.seg button small{display:block;color:#cfc4b4;font-size:12px}
+.seg button.on{background:#e8a558;color:#241608;font-weight:700}.seg button.on small{color:#4a3208}
+.widebtn{width:100%;min-height:52px;border:0;border-radius:14px;background:#e8a558;color:#241608;font-weight:700;font-size:16px;margin-top:16px;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:rgba(0,0,0,.28);border-radius:14px;padding:14px}
+.box b{display:block;font-size:21px;color:#ffd9a8;line-height:1.35}
+.box span{display:block;font-size:13px;color:#cfc4b4;line-height:1.6;margin-top:2px}
+.msg{margin-top:12px;line-height:1.8;font-size:15px}
+.warn{background:rgba(181,64,32,.22);border:1px solid rgba(255,150,110,.55);border-radius:14px;padding:14px 16px;margin-top:14px;line-height:1.8}
+.ok{background:rgba(122,139,111,.22);border:1px solid rgba(180,205,160,.45);border-radius:14px;padding:14px 16px;margin-top:14px;line-height:1.8}
+.chartwrap{margin-top:16px;background:rgba(0,0,0,.28);border-radius:14px;padding:14px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#cfc4b4;margin-top:8px}
+.legend em{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px;font-style:normal;border-radius:2px}
+.wlist{margin-top:14px}
+.wrow{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid rgba(255,220,180,.14)}
+.wrow b{flex:1;font-size:16px}.wrow span{color:#cfc4b4;font-size:14px}
+.wrow button{min-height:44px;min-width:64px;border-radius:10px;border:1px solid rgba(255,220,180,.35);background:transparent;color:#ffd9a8;cursor:pointer}
+.relcard{display:block;background:rgba(255,250,240,.06);border:1px solid rgba(255,220,180,.18);border-radius:16px;padding:16px 18px;margin-top:12px;color:#f5efe6;text-decoration:none}
+.relcard b{display:block;font-size:16px}.relcard span{color:#cfc4b4;font-size:13px;line-height:1.6}
+details{margin-top:20px}summary{cursor:pointer;font-weight:700;padding:10px 0}
+.note{color:#cfc4b4;line-height:1.9;font-size:14px}
+.footlinks{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}.footlinks a{color:#ffd9a8;font-size:13px}
+@media(max-width:480px){h1{font-size:25px}.card{padding:18px 14px}.formgrid{grid-template-columns:1fr 1fr}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MJCNLQY7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z8MJCNLQY7');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href]'); if(!a) return;
+    var href = a.href || ''; var label = (a.textContent || '').trim().slice(0, 80);
+    if(href.indexOf('amazon.co.jp') !== -1 || href.indexOf('a8.net') !== -1){ gtag('event', 'affiliate_click', {link_url: href, link_text: label}); }
+    else if(href.indexOf('note.com') !== -1){ gtag('event', 'note_click', {link_url: href, link_text: label}); }
+    else if(href.indexOf('ofuse.me') !== -1){ gtag('event', 'ofuse_click', {link_url: href, link_text: label}); }
+  });
+</script>
+</head>
+<body><main>
+<nav class="topnav"><a href="/">トップ</a><a href="/articles">記事一覧</a><a href="/diet">ダイエットの科学</a><a href="/nutrition-calculator">栄養計算＋食事記録</a></nav>
+<div class="kicker">&amp;NUTRITION ／ 無料ツール</div>
+<h1>ダイエット支援ツール</h1>
+<p class="lead">体重の推移、目標までのペース、たんぱく質とPFC配分の目安を、登録なしで確認できます。体重の記録はこの端末内にだけ保存されます。</p>
+
+<section class="card" id="weightCard">
+<h2>1. 体重記録グラフ</h2>
+<p class="sub">体重は水分や食事の内容で1日の中でも動きます。1日の増減で一喜一憂せず、<b>7日平均の線</b>が下がっているかで見てください。同じ条件（朝、トイレのあとなど）で測ると比べやすくなります。</p>
+<div class="formgrid">
+<div><label for="wDate">日付</label><input type="date" id="wDate"></div>
+<div><label for="wKg">体重（kg）</label><input type="number" id="wKg" inputmode="decimal" step="0.1" min="20" max="300" placeholder="例：65.4"></div>
+</div>
+<button class="widebtn" id="wSave" type="button">記録する</button>
+<div class="msg" id="wMsg" role="status" aria-live="polite"></div>
+<div class="grid" id="wStats"></div>
+<div class="chartwrap" id="wChart" aria-label="体重の推移グラフ"></div>
+<div class="legend"><span><em style="background:#e8a558"></em>記録した体重</span><span><em style="background:#9db98a"></em>7日平均</span></div>
+<div class="wlist" id="wList"></div>
+</section>
+
+<section class="card" id="goalCard">
+<h2>2. 目標逆算ツール</h2>
+<p class="sub">現在の体重・目標体重・期限から、必要なペースと食事の調整量の目安を出します。体脂肪1kgを約7,200kcalとして計算する概算で、実際の減り方は水分や筋肉の変化でも動きます。</p>
+<div class="formgrid">
+<div><label for="gNow">現在の体重（kg）</label><input type="number" id="gNow" inputmode="decimal" step="0.1" min="20" max="300" placeholder="例：70"></div>
+<div><label for="gTarget">目標体重（kg）</label><input type="number" id="gTarget" inputmode="decimal" step="0.1" min="20" max="300" placeholder="例：65"></div>
+</div>
+<label for="gDate">期限</label>
+<input type="date" id="gDate">
+<button class="widebtn" id="gCalc" type="button">ペースを計算する</button>
+<div id="gResult" aria-live="polite"></div>
+</section>
+
+<section class="card" id="pfcCard">
+<h2>3. たんぱく質・PFC目安</h2>
+<p class="sub">体重と目的から、1日のたんぱく質量と、エネルギーに対する配分（PFC）の目安を出します。食事の記録と照らし合わせるときは、<a href="/nutrition-calculator" style="color:#ffd9a8">栄養計算＋食事記録</a>でそのまま確認できます。</p>
+<div class="formgrid">
+<div><label for="pSex">性別</label>
+<div class="seg" id="pSex"><button type="button" data-v="m" class="on">男性</button><button type="button" data-v="f">女性</button></div></div>
+<div><label for="pAge">年齢（歳）</label><input type="number" id="pAge" inputmode="numeric" min="18" max="100" value="40"></div>
+<div><label for="pKg">体重（kg）</label><input type="number" id="pKg" inputmode="decimal" step="0.1" min="20" max="300" placeholder="例：65"></div>
+<div><label for="pKcal">1日のエネルギー目安（kcal）</label><input type="number" id="pKcal" inputmode="numeric" step="50" min="800" max="6000" placeholder="例：2200"></div>
+</div>
+<label>目的</label>
+<div class="seg" id="pAct">
+<button type="button" data-v="base" class="on">健康維持<small>ふだんの生活</small></button>
+<button type="button" data-v="active">運動する人<small>週に数回</small></button>
+<button type="button" data-v="train">筋トレ・減量中<small>しっかり摂る</small></button>
+</div>
+<button class="widebtn" id="pCalc" type="button">目安を計算する</button>
+<div id="pResult" aria-live="polite"></div>
+</section>
+
+<details>
+<summary>根拠と注意書き</summary>
+<p class="note">たんぱく質の推奨量（18〜64歳は男性65g・女性50g／日、65歳以上は男性60g・女性50g／日）と、エネルギー産生栄養素バランスの目標量（たんぱく質13〜20％エネルギー［50〜64歳は14〜20％、65歳以上は15〜20％］、脂質20〜30％、炭水化物50〜65％）は、厚生労働省「日本人の食事摂取基準（2025年版）」に基づきます。運動する人のたんぱく質1.4〜2.0g/kg/日は、国際スポーツ栄養学会（ISSN）の声明の範囲です。<br><br>
+減量ペースの目安は、日本肥満学会「肥満症診療ガイドライン2022」が示す「3〜6か月で現体重の3％以上の減量」を最初の目標とする考え方を参考にしています。これは肥満症の治療目標であり、すべての人に当てはまる基準ではありません。体脂肪1kg＝約7,200kcalは概算で、減量初期は水分の変化が大きく、計算どおりに体重が動くとは限りません。<br><br>
+このツールは目安の提示であり、診断・治療の代わりではありません。腎臓病・糖尿病など持病のある方、妊娠・授乳中の方、体重が意図せず急に変わった方は、医師・管理栄養士にご相談ください。体重の記録はこの端末のブラウザ内（localStorage）にのみ保存され、外部へ送信されません。機種変更やブラウザのデータ削除で消えます。<br><br>
+管理栄養士 YASUNORI ／ <a href="https://and-nutrition.com" style="color:#ffd9a8">&amp;NUTRITION</a></p>
+</details>
+
+<section class="card" aria-label="あわせて使いたい・読みたい">
+<h2>あわせて使いたい・読みたい</h2>
+<a class="relcard" href="/nutrition-calculator"><b>栄養計算＋食事記録</b><span>617品目から選んで記録。目安との差がその場で分かります</span></a>
+<a class="relcard" href="/diet-04"><b>体重が1kg増えた日の戻し方</b><span>増えた分は脂肪とは限りません。抜かない戻し方</span></a>
+<a class="relcard" href="/diet-05"><b>筋肉を守って脂肪を落とす</b><span>減量中のたんぱく質と食事の組み立て</span></a>
+<a class="relcard" href="/protein"><b>たんぱく質、結局どれくらい？</b><span>推奨量・運動・減量で変わる目安と食卓での摂り方</span></a>
+</section>
+<p class="footlinks"><a href="/">トップ</a><a href="/articles">記事一覧</a><a href="/staff">運営者情報</a><a href="/contact">お問い合わせ</a><a href="/privacy">プライバシーポリシー</a><a href="/tokushoho">特定商取引法に基づく表記</a></p>
+</main>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id);};
+var store={};
+function load(key,def){try{var v=localStorage.getItem(key);return v?JSON.parse(v):def;}catch(e){return store[key]!=null?store[key]:def;}}
+function save(key,val){store[key]=val;try{localStorage.setItem(key,JSON.stringify(val));}catch(e){}}
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function parseDate(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+function fmt(n,d){return Number(n).toFixed(d==null?1:d);}
+var today=new Date(); today.setHours(0,0,0,0);
+
+/* ---- 1. 体重記録 ---- */
+var WKEY='diet-tools-weight';
+function weights(){return load(WKEY,{});}
+function sortedWeights(){var w=weights();return Object.keys(w).sort().map(function(k){return{date:k,kg:+w[k]};}).filter(function(r){return isFinite(r.kg);});}
+function avg7(list,endDate){
+  var end=parseDate(endDate).getTime(),start=end-6*86400000;
+  var xs=list.filter(function(r){var t=parseDate(r.date).getTime();return t>=start&&t<=end;});
+  if(!xs.length)return null;
+  return xs.reduce(function(s,r){return s+r.kg;},0)/xs.length;
+}
+function renderWeight(){
+  var list=sortedWeights();
+  var stats=$('wStats'),chart=$('wChart'),wl=$('wList');
+  if(!list.length){
+    stats.innerHTML='';
+    chart.innerHTML='<p class="sub" style="margin:0">まだ記録がありません。今日の体重を入れると、推移と7日平均がここに出ます。</p>';
+    wl.innerHTML='';return;
+  }
+  var last=list[list.length-1];
+  var a7=avg7(list,last.date);
+  var prevDate=iso(new Date(parseDate(last.date).getTime()-7*86400000));
+  var a7prev=avg7(list,prevDate);
+  var diff=(a7!=null&&a7prev!=null)?(a7-a7prev):null;
+  stats.innerHTML=
+    '<div class="box"><b>'+fmt(last.kg)+' kg</b><span>最新の記録（'+last.date.replace(/-/g,'/')+'）</span></div>'+
+    '<div class="box"><b>'+(a7!=null?fmt(a7)+' kg':'—')+'</b><span>直近7日平均</span></div>'+
+    '<div class="box"><b>'+(diff!=null?(diff>0?'+':'')+fmt(diff)+' kg':'—')+'</b><span>7日平均どうしの変化（1週間前と比べ）</span></div>'+
+    '<div class="box"><b>'+list.length+' 日分</b><span>記録した日数</span></div>';
+  var view=list.slice(-60);
+  var W=640,H=220,padL=44,padR=14,padT=16,padB=30;
+  var kgs=view.map(function(r){return r.kg;});
+  var avgs=view.map(function(r){return avg7(list,r.date);});
+  var all=kgs.concat(avgs.filter(function(v){return v!=null;}));
+  var min=Math.min.apply(null,all),max=Math.max.apply(null,all);
+  if(max-min<1){max+=0.5;min-=0.5;}else{var m=(max-min)*0.15;max+=m;min-=m;}
+  var t0=parseDate(view[0].date).getTime(),t1=parseDate(view[view.length-1].date).getTime();
+  if(t1===t0)t1=t0+86400000;
+  function X(date){return padL+(parseDate(date).getTime()-t0)/(t1-t0)*(W-padL-padR);}
+  function Y(kg){return padT+(max-kg)/(max-min)*(H-padT-padB);}
+  function line(pts,color,width,dash){
+    if(pts.length<2)return pts.length?'<circle cx="'+pts[0][0].toFixed(1)+'" cy="'+pts[0][1].toFixed(1)+'" r="4" fill="'+color+'"/>':'';
+    return '<polyline fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round" stroke-linecap="round"'+(dash?' stroke-dasharray="6 5"':'')+' points="'+pts.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' ')+'"/>';
+  }
+  var pts=view.map(function(r){return[X(r.date),Y(r.kg)];});
+  var apts=view.map(function(r,i){return avgs[i]!=null?[X(r.date),Y(avgs[i])]:null;}).filter(Boolean);
+  var dots=pts.map(function(p){return '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3" fill="#e8a558"/>';}).join('');
+  var first=view[0].date.slice(5).replace('-','/'),lastD=view[view.length-1].date.slice(5).replace('-','/');
+  chart.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="体重の推移グラフ">'
+    +'<line x1="'+padL+'" y1="'+(H-padB)+'" x2="'+(W-padR)+'" y2="'+(H-padB)+'" stroke="rgba(255,220,180,.35)"/>'
+    +'<text x="4" y="'+(Y(max)+4)+'" fill="#cfc4b4" font-size="12">'+fmt(max)+'kg</text>'
+    +'<text x="4" y="'+(Y(min)+4)+'" fill="#cfc4b4" font-size="12">'+fmt(min)+'kg</text>'
+    +'<text x="'+padL+'" y="'+(H-8)+'" fill="#cfc4b4" font-size="12">'+first+'</text>'
+    +'<text x="'+(W-padR-36)+'" y="'+(H-8)+'" fill="#cfc4b4" font-size="12">'+lastD+'</text>'
+    +line(pts,'#e8a558',2.5,false)+line(apts,'#9db98a',2.5,true)+dots+'</svg>';
+  wl.innerHTML=list.slice(-14).reverse().map(function(r){
+    return '<div class="wrow"><span>'+r.date.replace(/-/g,'/')+'</span><b>'+fmt(r.kg)+' kg</b>'
+      +'<button type="button" data-edit="'+r.date+'">修正</button>'
+      +'<button type="button" data-del="'+r.date+'">削除</button></div>';
+  }).join('');
+  wl.querySelectorAll('[data-edit]').forEach(function(b){b.addEventListener('click',function(){
+    var w=weights();$('wDate').value=b.getAttribute('data-edit');$('wKg').value=w[b.getAttribute('data-edit')];
+    $('wMsg').textContent='修正する体重を入れて「記録する」を押してください。';$('wKg').focus();
+  });});
+  wl.querySelectorAll('[data-del]').forEach(function(b){b.addEventListener('click',function(){
+    var w=weights();delete w[b.getAttribute('data-del')];save(WKEY,w);
+    $('wMsg').textContent=b.getAttribute('data-del').replace(/-/g,'/')+' の記録を削除しました。';renderWeight();
+  });});
+}
+$('wDate').value=iso(today);
+$('wSave').addEventListener('click',function(){
+  var d=$('wDate').value,kg=parseFloat($('wKg').value);
+  if(!d||!isFinite(kg)||kg<20||kg>300){$('wMsg').textContent='日付と体重（kg）を入れてください。';return;}
+  var w=weights();var existed=w[d]!=null;w[d]=Math.round(kg*10)/10;save(WKEY,w);
+  $('wMsg').textContent=d.replace(/-/g,'/')+' に '+fmt(w[d])+'kg を'+(existed?'修正':'記録')+'しました。この端末内に保存されています。';
+  renderWeight();
+});
+renderWeight();
+
+/* ---- 2. 目標逆算 ---- */
+var gDefault=new Date(today.getTime()+90*86400000);
+$('gDate').value=iso(gDefault);
+$('gCalc').addEventListener('click',function(){
+  var now=parseFloat($('gNow').value),target=parseFloat($('gTarget').value),ds=$('gDate').value;
+  var out=$('gResult');
+  if(!isFinite(now)||!isFinite(target)||!ds||now<20||target<20){out.innerHTML='<div class="warn">現在の体重・目標体重・期限を入れてください。</div>';return;}
+  var days=Math.round((parseDate(ds)-today)/86400000);
+  if(days<=0){out.innerHTML='<div class="warn">期限は明日以降の日付を選んでください。</div>';return;}
+  var diff=now-target, weeks=days/7;
+  if(Math.abs(diff)<0.05){out.innerHTML='<div class="ok">現在と目標がほぼ同じです。体重を保つことが目標になります。7日平均が大きく動いていないか、体重記録グラフで見てください。</div>';return;}
+  var perWeek=Math.abs(diff)/weeks;
+  var pctWeek=perWeek/now*100;
+  var kcalDay=Math.abs(diff)*7200/days;
+  var dir=diff>0?'減らす':'増やす';
+  var html='<div class="grid">'
+    +'<div class="box"><b>'+fmt(Math.abs(diff))+' kg</b><span>'+days+'日（約'+fmt(weeks)+'週間）で'+dir+'量</span></div>'
+    +'<div class="box"><b>週 '+fmt(perWeek,2)+' kg</b><span>必要なペース（体重の約'+fmt(pctWeek,2)+'％／週）</span></div>'
+    +'<div class="box"><b>1日 約'+Math.round(kcalDay/10)*10+' kcal</b><span>食事と活動で調整する量の目安（体脂肪1kg＝約7,200kcalの概算）</span></div>'
+    +'<div class="box"><b>'+fmt(now*0.03)+' kg</b><span>まずの区切り：現体重の3％（'+fmt(now*0.97)+'kg）</span></div></div>';
+  if(diff>0){
+    if(pctWeek>1){
+      var safeDays=Math.ceil(Math.abs(diff)/(now*0.005)*7);
+      var safeDate=iso(new Date(today.getTime()+safeDays*86400000)).replace(/-/g,'/');
+      html+='<div class="warn"><b>このペースは速すぎます。</b>週に体重の1％を超える減量は、筋肉まで落としやすく、続けるのも難しくなります。日本肥満学会のガイドラインでも、まず3〜6か月で現体重の3％を目標としています。週0.5％ペースなら、期限は <b>'+safeDate+' ごろ</b> が目安です。期限を延ばすか、まず3％（'+fmt(now*0.97)+'kg）を区切りにしてください。</div>';
+    }else if(pctWeek>0.5){
+      html+='<div class="warn"><b>やや速いペースです。</b>週0.5％を超えています。たんぱく質をしっかり摂り、体重は7日平均で見て、体調が落ちるようなら期限を延ばしてください。</div>';
+    }else{
+      html+='<div class="ok">無理のない範囲のペースです。1日約'+Math.round(kcalDay/10)*10+'kcalの調整は、食事を抜くより、飲み物・間食・油の量など毎日の小さな置き換えで作るのが続けやすい形です。体重は7日平均で確認してください。</div>';
+    }
+  }else{
+    html+='<div class="ok">増やす場合も、食事量を急に増やすより、たんぱく質と食事の回数を整えながら少しずつ進めてください。意図せず体重が減っている場合は、医療機関にご相談ください。</div>';
+  }
+  out.innerHTML=html;
+});
+
+/* ---- 3. たんぱく質・PFC ---- */
+var pSex='m',pAct='base';
+function seg(id,set){$(id).querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  $(id).querySelectorAll('button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');set(b.getAttribute('data-v'));
+});});}
+seg('pSex',function(v){pSex=v;});
+seg('pAct',function(v){pAct=v;});
+$('pCalc').addEventListener('click',function(){
+  var age=parseFloat($('pAge').value),kg=parseFloat($('pKg').value),kcal=parseFloat($('pKcal').value);
+  var out=$('pResult');
+  if(!isFinite(age)||!isFinite(kg)||kg<20){out.innerHTML='<div class="warn">年齢と体重を入れてください。</div>';return;}
+  var rda=(pSex==='m')?(age>=65?60:65):50;
+  var proHtml,proMid;
+  if(pAct==='base'){
+    proMid=rda;
+    proHtml='<div class="box"><b>'+rda+' g／日</b><span>たんぱく質の推奨量（食事摂取基準2025年版）。まずここを割らないことが先です</span></div>';
+  }else{
+    var lo=Math.round(kg*1.4),hi=Math.round(kg*2.0);proMid=Math.round((lo+hi)/2);
+    proHtml='<div class="box"><b>'+lo+'〜'+hi+' g／日</b><span>体重1kgあたり1.4〜2.0g（ISSN声明）。'+kg+'kgの場合の範囲で、中央は約'+proMid+'g</span></div>';
+  }
+  var html='<div class="grid">'+proHtml
+    +'<div class="box"><b>1食 約'+Math.round(proMid/3)+' g</b><span>3食に分けた場合の1食あたりの目安</span></div></div>';
+  if(isFinite(kcal)&&kcal>=800){
+    var pLo=age>=65?15:(age>=50?14:13);
+    function range(lo,hi,per){return Math.round(kcal*lo/100/per)+'〜'+Math.round(kcal*hi/100/per)+' g';}
+    html+='<div class="grid">'
+      +'<div class="box"><b>'+range(pLo,20,4)+'</b><span>たんぱく質（'+pLo+'〜20％エネルギー）</span></div>'
+      +'<div class="box"><b>'+range(20,30,9)+'</b><span>脂質（20〜30％エネルギー）</span></div>'
+      +'<div class="box"><b>'+range(50,65,4)+'</b><span>炭水化物（50〜65％エネルギー）</span></div>'
+      +'<div class="box"><b>約'+Math.round(proMid*4/kcal*100)+'％</b><span>上のたんぱく質量がエネルギーに占める割合</span></div></div>'
+      +'<p class="sub">配分は食事摂取基準（2025年版）の目標量です。範囲の端どうしを足しても100％にはならないため、合計が100％になる組み合わせで見てください。'
+      +(proMid*4/kcal*100<pLo?'たんぱく質の推奨量（g／日）は満たしていても、エネルギーが多いと割合（％）では下限を下回って見えることがあります。その場合は、まず推奨量を確保したうえで、主菜を少し増やすと配分も整います。':'')
+      +'実際の食事との差は<a href="/nutrition-calculator" style="color:#ffd9a8">栄養計算＋食事記録</a>で確認できます。</p>';
+  }else{
+    html+='<p class="sub">1日のエネルギー目安（kcal）も入れると、PFC配分のグラム数まで出ます。目安が分からない場合は<a href="/nutrition-calculator" style="color:#ffd9a8">栄養計算＋食事記録</a>の「あなたの目安」で確認できます。</p>';
+  }
+  out.innerHTML=html;
+});
+})();
+</script>
+</body>
+</html>
