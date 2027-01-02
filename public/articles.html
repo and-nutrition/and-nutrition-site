@@ -259,8 +259,22 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
 <section id="articles">
   <div class="wrap">
     <h1 style="font-size:24px;margin:0 0 12px">記事一覧</h1>
-    <p class="lead">管理栄養士監修の記事を中心に、週2本のペースで更新しています。</p>
-    <p class="lead">カテゴリから探す：<a href="/diet">ダイエットの科学</a>／<a href="/diet-therapy">病気別の食事療法</a>／<a href="/body-making">健康づくりの食事</a>／<a href="/nutrition-calculator">栄養計算＋食事記録</a>／<a href="/diet-tools">ダイエット支援ツール</a>／<a href="/topics">過去のトピックス</a></p>
+    <p class="lead">管理栄養士監修の記事を中心に、日々の食卓で使える形に整理して更新しています。</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0 6px">
+<div style="border:1px solid #D98C5F;border-radius:14px;padding:18px">
+<p style="font-size:12px;letter-spacing:.18em;color:#D98C5F;margin:0 0 6px;font-weight:700">無料ツール</p>
+<h2 style="font-size:17px;margin:0 0 8px;line-height:1.6">栄養計算＋食事記録（657品目）</h2>
+<p style="font-size:13px;line-height:1.8;margin:0 0 14px">家庭料理・郷土料理・コンビニ・外食から選んで記録。カロリーグラフで1週間の配分が見えます。登録不要、記録は端末内のみ。</p>
+<p style="margin:0"><a href="/nutrition-calculator" style="display:inline-block;background:#D98C5F;color:#fff;font-size:14px;font-weight:700;padding:11px 24px;border-radius:999px;text-decoration:none">ツールを使う</a></p>
+</div>
+<div style="border:1px solid #D98C5F;border-radius:14px;padding:18px">
+<p style="font-size:12px;letter-spacing:.18em;color:#D98C5F;margin:0 0 6px;font-weight:700">無料ツール</p>
+<h2 style="font-size:17px;margin:0 0 8px;line-height:1.6">ダイエット支援ツール</h2>
+<p style="font-size:13px;line-height:1.8;margin:0 0 14px">体重記録グラフ（7日平均）、目標までの逆算、たんぱく質・PFCの目安。体重は1日で判断せず、平均で見ます。</p>
+<p style="margin:0"><a href="/diet-tools" style="display:inline-block;background:#D98C5F;color:#fff;font-size:14px;font-weight:700;padding:11px 24px;border-radius:999px;text-decoration:none">ツールを使う</a></p>
+</div>
+</div>
+<p class="lead">カテゴリから探す：<a href="/diet">ダイエットの科学</a>／<a href="/diet-therapy">病気別の食事療法</a>／<a href="/body-making">健康づくりの食事</a>／<a href="/nutrition-calculator">栄養計算＋食事記録</a>／<a href="/diet-tools">ダイエット支援ツール</a>／<a href="/topics">過去のトピックス</a></p>
     <div class="filters" role="group" aria-label="対象で絞り込む">
       <button type="button" data-filter="all" aria-pressed="true">すべて</button>
       <button type="button" data-filter="child" aria-pressed="false">小児</button>
@@ -366,7 +380,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
             <div class="post" data-audience="adult">
         <div class="tag">健康診断・食事改善<br><span class="aud">成人</span></div>
         <div>
-          <h3><a href="/health-checkup-diet" style="text-decoration:none;">健康診断の数値を整える食事の考え方｜血糖・脂質・血圧・尿酸を横断して見る</a></h3>
+          <h3><a href="/health-checkup-diet" style="text-decoration:none;">健診で血糖・脂質・血圧・尿酸を指摘されたら｜数値を整える食事の考え方</a></h3>
           <div class="pdate">公開日：<time datetime="2026-12-26">2026.12.26</time></div>
           <p>数値ごとに制限を重ねる前に、体重・減塩・食物繊維・飲酒という共通の土台から食卓を整える考え方を管理栄養士が整理します。【広告を含みます】</p>
         </div>
@@ -406,7 +420,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
       <div class="post" data-audience="adult">
         <div class="tag">研究紹介<br><span class="aud">成人</span></div>
         <div>
-          <h3><a href="/protein-20g" style="text-decoration:none;">「たんぱく質は1食20gまで」はもう古い？近年の研究で見直された1食の「上限」</a></h3>
+          <h3><a href="/protein-20g" style="text-decoration:none;">たんぱく質は1食何gまで？「20g以上は無駄」の根拠と朝・昼・夕の配分</a></h3>
           <div class="pdate">公開日：<time datetime="2026-11-25">2026.11.25</time></div>
           <p>「20g以上は無駄になる」は本当か。消化吸収と筋たんぱく質合成（MPS）の違いから、1食の考え方と毎日の摂り方を整理します。</p>
         </div>
@@ -558,7 +572,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
       <div class="post" data-audience="adult">
         <div class="tag">実践<br><span class="aud">成人</span></div>
         <div>
-          <h3><a href="/convenience" style="text-decoration:none;">コンビニで主食・主菜・副菜をそろえる、一週間の組み合わせ例</a></h3>
+          <h3><a href="/convenience" style="text-decoration:none;">コンビニ昼食の組み合わせ例｜たんぱく質と食塩の表示を見て選ぶ1週間</a></h3>
           <div class="pdate">公開日：<time datetime="2026-10-08">2026.10.08</time></div>
           <p>忙しい平日でも続けられる、買い方と組み合わせの具体例。</p>
         </div>
@@ -570,7 +584,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
 
 <section style="max-width:960px;margin:0 auto;padding:0 24px 48px">
 <div style="border:1px solid #D98C5F;border-radius:14px;padding:24px 20px">
-<p style="font-size:12px;letter-spacing:.2em;color:#D98C5F;margin:0 0 8px;font-weight:700">NOTE 有料記事</p>
+<p style="font-size:12px;letter-spacing:.2em;color:#D98C5F;margin:0 0 8px;font-weight:700">NOTE 有料記事｜まずはこちら（入口）</p>
 <h2 style="font-size:19px;margin:0 0 8px;line-height:1.6">管理栄養士のダイエット実践ガイド｜4週間、日々の食卓から整える</h2>
 <p style="font-size:14px;line-height:1.8;margin:0 0 16px">4週間の進め方、献立例、買い物チェックリスト、停滞したときの見直し方まで、日々の食卓で使える形にまとめた実践ガイドです。まずは無料部分からご覧ください。</p>
 <p style="margin:0"><a href="https://note.com/andnutrition/n/na805f1f28e61" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#D98C5F;color:#fff;font-size:14px;font-weight:700;padding:11px 28px;border-radius:999px;text-decoration:none">noteで読む（780円）</a></p>
@@ -579,7 +593,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
 
 <section style="max-width:960px;margin:0 auto;padding:0 24px 48px">
 <div style="border:1px solid #D98C5F;border-radius:14px;padding:24px 20px">
-<p style="font-size:12px;letter-spacing:.2em;color:#D98C5F;margin:0 0 8px;font-weight:700">NOTE 有料記事</p>
+<p style="font-size:12px;letter-spacing:.2em;color:#D98C5F;margin:0 0 8px;font-weight:700">NOTE 有料記事｜入口の次に</p>
 <h2 style="font-size:19px;margin:0 0 8px;line-height:1.6">管理栄養士のダイエット科学・完全版｜脂肪が減る仕組みから日々の食卓まで</h2>
 <p style="font-size:14px;line-height:1.8;margin:0 0 16px">DIET第1章の全7章を、判定フローとチェックリスト付きで1冊に再構成しました。まずは無料部分からご覧ください。</p>
 <p style="margin:0"><a href="https://note.com/andnutrition/n/n2d4b2ed0869e" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#D98C5F;color:#fff;font-size:14px;font-weight:700;padding:11px 28px;border-radius:999px;text-decoration:none">noteで読む（1,480円）</a></p>
@@ -593,7 +607,7 @@ header .back{font-size:14px;font-weight:700;text-decoration:none;color:var(--apr
 <p style="font-size:17px;font-weight:700;margin:0 0 8px;color:#F4F4F2">記事が役に立ったら、応援してもらえると嬉しいです</p>
 <p style="font-size:13px;color:#A8ADB4;line-height:1.8;margin:0 0 16px">皆さまのお気持ちは、栄養に関する確かな情報を届ける活動の励みになります。ご支援は任意です。</p>
 <a href="https://ofuse.me/andnutrition" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#F2A34C;color:#0E1013;font-size:14px;font-weight:700;padding:11px 28px;border-radius:999px;text-decoration:none">OFUSEで応援する</a>
-<p style="font-size:12px;color:#A8ADB4;margin:14px 0 0">もっと深く学びたい方は <a href="/salon" style="color:#F2A34C;font-weight:700">&amp;NUTRITION CLUB</a> もご覧ください。noteでも発信しています（<a href="https://note.com/andnutrition" target="_blank" rel="noopener noreferrer" style="color:#F2A34C;font-weight:700">note</a>）。</p>
+<p style="font-size:12px;color:#A8ADB4;margin:14px 0 0">もっと深く学びたい方は、まずnote有料記事の入口「<a href="https://note.com/andnutrition/n/na805f1f28e61" target="_blank" rel="noopener noreferrer" style="color:#F2A34C;font-weight:700">ダイエット実践ガイド（780円）</a>」からどうぞ。</p>
 </div>
 </section>
 <footer>
